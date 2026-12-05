@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-01T18:50:32.035812+00:00",
+  "coverage": {
+    "cards": 217,
+    "chunks": 269,
+    "sources": {
+      "hackernews": 217
+    },
+    "niches": {
+      "other": 152,
+      "devtools": 29,
+      "ecommerce": 6,
+      "productivity": 3,
+      "creator-tools": 5,
+      "fintech": 3,
+      "education": 1,
+      "health": 1
+    },
+    "oldest_published_at": "2026-12-01T13:01:26",
+    "newest_published_at": "2026-12-01T18:48:05"
+  },
+  "verdict_counts": {},
+  "verdict_distribution": {},
+  "verdict_shift": {},
+  "alerts": [
+    {
+      "severity": "critical",
+      "code": "card_target",
+      "message": "Knowledge Base has fewer than 1,500 cards."
+    },
+    {
+      "severity": "critical",
+      "code": "source_target",
+      "message": "Knowledge Base has fewer than three source platforms."
+    }
+  ],
+  "baseline_compared": false
+}

@@ -1,0 +1,1815 @@
+[
+  {
+    "case_id": "holdout_01",
+    "source_form_sha256": "c3de55fa60122f844fedc69f64ae0a23a213a5eeb89a0ffc4e41838b19ece032",
+    "source_documents": 3,
+    "publisher_group_count_from_reviewed_form": 3,
+    "validation": {
+      "title": "Campus Pantry Stock Snapshot",
+      "description": "Local-only stock counts, item categories and a volunteer restock list; no student registration.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript"
+        ],
+        "hours_per_week": 28,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": []
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 3,
+        "estimated_build_hours": 110,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 1.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "pantry_survey"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Evidence requires independent reviewer interpretation; no score assigned.",
+          "rubric_version": "demand_pain@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 110,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "competition",
+          "score": 4.05,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "pantry_pantrysoft"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: A mature pantry management alternative exists.",
+          "rubric_version": "competition@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 110,
+            "competitor_count": 1,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "differentiation",
+          "score": 1.5,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "pantry_pantrysoft"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The proposed identity-free local ledger is narrower, but the value of that difference is untested.",
+          "rubric_version": "differentiation@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 110,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "pantry_survey",
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Inventory fields and the bounded local workflow are plausible within capacity; real workflow fit remains untested.",
+          "rubric_version": "feasibility@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 110,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "risk",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: privacy and food handling procedure unknown",
+          "rubric_version": "risk@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 3.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The local web ledger reinforces Abdullah's web role and gives Umar structured-data validation work.",
+          "rubric_version": "learning@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 110,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        }
+      ]
+    },
+    "human_verdict": "PIVOT",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (submitted consensus)",
+    "labelled_at": "2026-12-05",
+    "label_notes": "See archived Track B consensus and independent sheets."
+  },
+  {
+    "case_id": "holdout_02",
+    "source_form_sha256": "d29f2c48b0970aeaa1e6add1a672b6700d756bf4099dad978d4081b7f5866c89",
+    "source_documents": 4,
+    "publisher_group_count_from_reviewed_form": 3,
+    "validation": {
+      "title": "Single-Stop Transit Delay Card",
+      "description": "Show scheduled and real-time departures for one operator/stop with source timestamps.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript"
+        ],
+        "hours_per_week": 28,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": []
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 3,
+        "estimated_build_hours": 140,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: rider interviews absent",
+          "rubric_version": "demand_pain@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 4.05,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "transit_departures",
+            "transit_existing_app"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: An existing rider app already shows the core schedule-versus-realtime distinction.",
+          "rubric_version": "competition@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 140,
+            "competitor_count": 1,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "differentiation",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: useful gap versus existing display unknown",
+          "rubric_version": "differentiation@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.8,
+          "evidence_ids": [
+            "transit_feeds",
+            "transit_departures",
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The endpoint supports the bounded display and the team has capacity; feed coverage and licensing are external dependencies.",
+          "rubric_version": "feasibility@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 140,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "risk",
+          "score": 4.2,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "transit_feeds",
+            "transit_gtfs_quality"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Feed freshness and missing TripUpdates are material limitations.",
+          "rubric_version": "risk@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 140,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 1,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "learning",
+          "score": 3.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The project combines web UI work with API normalization and time-sensitive data validation.",
+          "rubric_version": "learning@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 140,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        }
+      ]
+    },
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (submitted consensus)",
+    "labelled_at": "2026-12-05",
+    "label_notes": "See archived Track B consensus and independent sheets."
+  },
+  {
+    "case_id": "holdout_03",
+    "source_form_sha256": "1d9e1263ca6ce5b092babf0fa79c64c30d66295fe258653fc3fccb4f3b6cfdd5",
+    "source_documents": 4,
+    "publisher_group_count_from_reviewed_form": 3,
+    "validation": {
+      "title": "Offline Utility Usage Trend",
+      "description": "Import one Green Button XML file, validate required fields and plot month-to-month usage locally.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript"
+        ],
+        "hours_per_week": 28,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": []
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 3,
+        "estimated_build_hours": 100,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: direct demand absent",
+          "rubric_version": "demand_pain@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 4.05,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "energy_existing"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Evidence requires independent reviewer interpretation; no score assigned.",
+          "rubric_version": "competition@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 1,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "differentiation",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: local-only value untested",
+          "rubric_version": "differentiation@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.9,
+          "evidence_ids": [
+            "energy_greenbutton",
+            "team_profile_confirmed",
+            "energy_alliance",
+            "energy_pge"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Standard XML and one utility implementation support a bounded import prototype.",
+          "rubric_version": "feasibility@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "risk",
+          "score": 4.2,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "energy_greenbutton",
+            "energy_pge"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Provider availability and customer-data handling limit the concept.",
+          "rubric_version": "risk@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 1,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "learning",
+          "score": 3.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Local parsing and visualization fit both confirmed roles and add privacy-aware data handling.",
+          "rubric_version": "learning@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        }
+      ]
+    },
+    "human_verdict": "GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (submitted consensus)",
+    "labelled_at": "2026-12-05",
+    "label_notes": "See archived Track B consensus and independent sheets."
+  },
+  {
+    "case_id": "holdout_04",
+    "source_form_sha256": "772b2063cfd3b63ec1e5ea6e4e3b6af8a2ee162695d1f07ada564be90e436933",
+    "source_documents": 2,
+    "publisher_group_count_from_reviewed_form": 1,
+    "validation": {
+      "title": "Step-Free Place Note",
+      "description": "A static, source-linked note for a small set of venues with last-verified date.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript"
+        ],
+        "hours_per_week": 28,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": []
+      },
+      "gates": {
+        "independent_sources": 1,
+        "platforms": 1,
+        "estimated_build_hours": 90,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 1.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "access_unknown"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Evidence requires independent reviewer interpretation; no score assigned.",
+          "rubric_version": "demand_pain@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 90,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "competition",
+          "score": 4.05,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "access_wheelmap"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Evidence requires independent reviewer interpretation; no score assigned.",
+          "rubric_version": "competition@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 90,
+            "competitor_count": 1,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "differentiation",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: usefulness of notes untested",
+          "rubric_version": "differentiation@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The static site is technically small, but field verification and maintenance are outside the software estimate.",
+          "rubric_version": "feasibility@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 90,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "risk",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: accuracy and liability process missing",
+          "rubric_version": "risk@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 3.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The project strongly supports accessible front-end practice and structured evidence handling.",
+          "rubric_version": "learning@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 90,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        }
+      ]
+    },
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (submitted consensus)",
+    "labelled_at": "2026-12-05",
+    "label_notes": "See archived Track B consensus and independent sheets."
+  },
+  {
+    "case_id": "holdout_05",
+    "source_form_sha256": "5bf8e067b4ee4840bf55b3c325b1fcdbe736804a499d756732f5c7f7b51326a1",
+    "source_documents": 3,
+    "publisher_group_count_from_reviewed_form": 3,
+    "validation": {
+      "title": "Lab Chemical Count Sheet",
+      "description": "Local inventory ledger with container ID, location, quantity and review date for a simulated lab.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript"
+        ],
+        "hours_per_week": 28,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": []
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 3,
+        "estimated_build_hours": 130,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 2.4,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "lab_osha",
+            "lab_princeton"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: A second institution documents practical inventory use, but local need remains unmeasured.",
+          "rubric_version": "demand_pain@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 130,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "competition",
+          "score": 4.05,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "lab_labguru"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Evidence requires independent reviewer interpretation; no score assigned.",
+          "rubric_version": "competition@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 130,
+            "competitor_count": 1,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "differentiation",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: lab-specific gap unknown",
+          "rubric_version": "differentiation@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.8,
+          "evidence_ids": [
+            "lab_osha",
+            "team_profile_confirmed",
+            "lab_princeton"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Inventory fields and review workflow are concrete; simulated scope remains necessary.",
+          "rubric_version": "feasibility@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 130,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "risk",
+          "score": 4.2,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "lab_osha"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Evidence requires independent reviewer interpretation; no score assigned.",
+          "rubric_version": "risk@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 130,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 1,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "learning",
+          "score": 3.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The ledger reinforces web engineering and adds auditable, safety-sensitive data validation.",
+          "rubric_version": "learning@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 130,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        }
+      ]
+    },
+    "human_verdict": "GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (submitted consensus)",
+    "labelled_at": "2026-12-05",
+    "label_notes": "See archived Track B consensus and independent sheets."
+  },
+  {
+    "case_id": "holdout_06",
+    "source_form_sha256": "2cf298491820a3f113f1895e7b501da07b7111c76ddc05476dd01cd7a2bf6dca",
+    "source_documents": 4,
+    "publisher_group_count_from_reviewed_form": 3,
+    "validation": {
+      "title": "Air Quality Activity Card",
+      "description": "Read current AQI from AirNow for one location and show timestamp and official category.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript"
+        ],
+        "hours_per_week": 28,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": []
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 3,
+        "estimated_build_hours": 75,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 2.4,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "air_app",
+            "air_lung"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Independent guidance supports why current air quality matters, not demand for this card.",
+          "rubric_version": "demand_pain@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 75,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "competition",
+          "score": 4.05,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "air_app",
+            "air_iqair"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: AirNow and AirVisual already cover the central display/forecast workflow.",
+          "rubric_version": "competition@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 75,
+            "competitor_count": 1,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "differentiation",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: distinct need unproven",
+          "rubric_version": "differentiation@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "air_api",
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Current AQI endpoints support the small card and the work is well within capacity; coverage remains external.",
+          "rubric_version": "feasibility@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 75,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "risk",
+          "score": 4.2,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "air_api",
+            "air_lung"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The card must avoid individual medical advice and show source/time limits.",
+          "rubric_version": "risk@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 75,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 1,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "learning",
+          "score": 3.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The small API card reinforces web integration and reliable data presentation, with limited AI-specific depth.",
+          "rubric_version": "learning@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 75,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        }
+      ]
+    },
+    "human_verdict": "NO-GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (submitted consensus)",
+    "labelled_at": "2026-12-05",
+    "label_notes": "See archived Track B consensus and independent sheets."
+  },
+  {
+    "case_id": "holdout_07",
+    "source_form_sha256": "fc075924ceb0d5e0942b97af16f40b288fa4ecf644f187dce7b4f4a6697bdd04",
+    "source_documents": 2,
+    "publisher_group_count_from_reviewed_form": 1,
+    "validation": {
+      "title": "Recent Earthquake Digest",
+      "description": "Load one official USGS GeoJSON summary feed, locally calculate distance from a user-entered location, filter recent events by radius and preserve original USGS event links.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript"
+        ],
+        "hours_per_week": 28,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": []
+      },
+      "gates": {
+        "independent_sources": 1,
+        "platforms": 1,
+        "estimated_build_hours": 90,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: direct demand absent",
+          "rubric_version": "demand_pain@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 4.05,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "quake_ens"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Evidence requires independent reviewer interpretation; no score assigned.",
+          "rubric_version": "competition@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 90,
+            "competitor_count": 1,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "differentiation",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: useful gap unshown",
+          "rubric_version": "differentiation@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "quake_feed",
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: USGS provides GeoJSON and the local filtering is bounded; the product must remain a retrospective digest, not an alert guarantee.",
+          "rubric_version": "feasibility@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 90,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "risk",
+          "score": 4.2,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "quake_feed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Evidence requires independent reviewer interpretation; no score assigned.",
+          "rubric_version": "risk@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 90,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 1,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "learning",
+          "score": 3.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The digest combines web presentation with structured/geospatial data handling and testing.",
+          "rubric_version": "learning@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 90,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        }
+      ]
+    },
+    "human_verdict": "PIVOT",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (submitted consensus)",
+    "labelled_at": "2026-12-05",
+    "label_notes": "See archived Track B consensus and independent sheets."
+  },
+  {
+    "case_id": "holdout_08",
+    "source_form_sha256": "a7707bcc5151c1740731f1e4e554611445ffa600c4c0f599954d854a0cb26eae",
+    "source_documents": 3,
+    "publisher_group_count_from_reviewed_form": 3,
+    "validation": {
+      "title": "DOI Retraction Lookup",
+      "description": "Enter one DOI, show Crossref update metadata and source links with an incomplete-data warning.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript"
+        ],
+        "hours_per_week": 28,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": []
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 3,
+        "estimated_build_hours": 100,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 2.4,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "retract_crossref",
+            "retract_library"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: An academic library identifies the citation-check task.",
+          "rubric_version": "demand_pain@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "competition",
+          "score": 4.05,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "retract_zotero"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Evidence requires independent reviewer interpretation; no score assigned.",
+          "rubric_version": "competition@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 1,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "differentiation",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: single-DOI gap untested",
+          "rubric_version": "differentiation@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "retract_crossref",
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Public JSON metadata and ample capacity support the lookup; coverage limitations must remain visible.",
+          "rubric_version": "feasibility@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "risk",
+          "score": 4.2,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "retract_crossref",
+            "retract_library"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The tool must link to source notices and avoid declaring an unchecked paper safe.",
+          "rubric_version": "risk@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 1,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "learning",
+          "score": 3.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The project fits both roles through API-backed web UI, validation and evidence-aware data handling.",
+          "rubric_version": "learning@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        }
+      ]
+    },
+    "human_verdict": "GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (submitted consensus)",
+    "labelled_at": "2026-12-05",
+    "label_notes": "See archived Track B consensus and independent sheets."
+  },
+  {
+    "case_id": "holdout_09",
+    "source_form_sha256": "6cef25d23bb6c05978457a6ae87a039a71152337bcbc554967cf8fdaf911b60f",
+    "source_documents": 4,
+    "publisher_group_count_from_reviewed_form": 3,
+    "validation": {
+      "title": "Volunteer Shift Card",
+      "description": "Manual local shift list and sign-up export for one event.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript"
+        ],
+        "hours_per_week": 28,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": []
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 3,
+        "estimated_build_hours": 100,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 1.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vol_idealist"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: One organization documents operational scheduling work, but broader pain is not measured.",
+          "rubric_version": "demand_pain@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "competition",
+          "score": 4.05,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "vol_point",
+            "vol_signupgenius"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: POINT and SignUpGenius already cover shift sign-up.",
+          "rubric_version": "competition@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 1,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "differentiation",
+          "score": 1.5,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vol_signupgenius"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The proposed local export is narrower, but a useful gap is not evidenced.",
+          "rubric_version": "differentiation@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "vol_point_help",
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Shift fields and ordering are concrete and technically small; actual nonprofit workflow fit is untested.",
+          "rubric_version": "feasibility@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "risk",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: volunteer-data handling unknown",
+          "rubric_version": "risk@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 3.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The project reinforces web forms and adds privacy-aware scheduling/export validation.",
+          "rubric_version": "learning@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        }
+      ]
+    },
+    "human_verdict": "NO-GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (submitted consensus)",
+    "labelled_at": "2026-12-05",
+    "label_notes": "See archived Track B consensus and independent sheets."
+  },
+  {
+    "case_id": "holdout_10",
+    "source_form_sha256": "6ed006735a5b31e6cd41c21ed547aa7abbba5ac409ea421d5202ce7c5732bf27",
+    "source_documents": 2,
+    "publisher_group_count_from_reviewed_form": 1,
+    "validation": {
+      "title": "Menu Allergen Warning Card",
+      "description": "Static internal demo that displays operator-entered allergen statements copied from a packaged-food label, links to a stored source-label reference and always requires manual operator verification.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript"
+        ],
+        "hours_per_week": 28,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": []
+      },
+      "gates": {
+        "independent_sources": 1,
+        "platforms": 1,
+        "estimated_build_hours": 80,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: operator need unmeasured",
+          "rubric_version": "demand_pain@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: alternatives unresearched",
+          "rubric_version": "competition@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: safe distinct workflow unknown",
+          "rubric_version": "differentiation@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The static demo is technically small, but reliable source-label transcription and operator verification are unresolved operational requirements.",
+          "rubric_version": "feasibility@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 80,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "risk",
+          "score": 4.2,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "allergen_fda"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Evidence requires independent reviewer interpretation; no score assigned.",
+          "rubric_version": "risk@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 80,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 1,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "learning",
+          "score": 3.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The demo develops safety-boundary and traceability skills across both roles, but must not be presented as a consumer safety tool.",
+          "rubric_version": "learning@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 80,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        }
+      ]
+    },
+    "human_verdict": "PIVOT",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (submitted consensus)",
+    "labelled_at": "2026-12-05",
+    "label_notes": "See archived Track B consensus and independent sheets."
+  },
+  {
+    "case_id": "holdout_11",
+    "source_form_sha256": "966c10baa338627036144797b5640480cf618426338e13f0137bc8cedc2a1125",
+    "source_documents": 2,
+    "publisher_group_count_from_reviewed_form": 1,
+    "validation": {
+      "title": "Open-Source License Explainer",
+      "description": "A static decision-tree learning exercise linking to original license texts.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript"
+        ],
+        "hours_per_week": 28,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": []
+      },
+      "gates": {
+        "independent_sources": 1,
+        "platforms": 1,
+        "estimated_build_hours": 75,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: user research absent",
+          "rubric_version": "demand_pain@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 4.05,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "license_choose"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Evidence requires independent reviewer interpretation; no score assigned.",
+          "rubric_version": "competition@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 75,
+            "competitor_count": 1,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "differentiation",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: gap unshown",
+          "rubric_version": "differentiation@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "license_choose",
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The learning exercise is technically small and within capacity; content review remains a legal-quality dependency.",
+          "rubric_version": "feasibility@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 75,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "risk",
+          "score": 4.2,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "license_no_permission"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Evidence requires independent reviewer interpretation; no score assigned.",
+          "rubric_version": "risk@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 75,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 1,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "learning",
+          "score": 3.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The project reinforces front-end decision flows and evidence-grounded explanation, with modest AI-stack depth.",
+          "rubric_version": "learning@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 75,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        }
+      ]
+    },
+    "human_verdict": "NO-GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (submitted consensus)",
+    "labelled_at": "2026-12-05",
+    "label_notes": "See archived Track B consensus and independent sheets."
+  },
+  {
+    "case_id": "holdout_12",
+    "source_form_sha256": "aff42d9b56866e6e7ecaeb088badeed6e76bfdcb3a5a47c670bd976949cb554b",
+    "source_documents": 3,
+    "publisher_group_count_from_reviewed_form": 3,
+    "validation": {
+      "title": "Offline Calendar Clash List",
+      "description": "Import two local iCalendar files and list overlapping time intervals.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript"
+        ],
+        "hours_per_week": 28,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": []
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 3,
+        "estimated_build_hours": 100,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: demand absent",
+          "rubric_version": "demand_pain@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 4.05,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "calendar_google",
+            "calendar_outlook"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Google and Outlook already combine calendars and manage event visibility.",
+          "rubric_version": "competition@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 1,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "differentiation",
+          "score": 1.5,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "calendar_outlook"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: Offline-only two-file output is a design difference whose value remains untested.",
+          "rubric_version": "differentiation@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5.0,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "calendar_rfc",
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The standard supports parsing and the bounded two-file workflow fits capacity; recurrence and time-zone edge cases need explicit limits.",
+          "rubric_version": "feasibility@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        },
+        {
+          "dimension": "risk",
+          "score": 0,
+          "confidence": 0,
+          "evidence_ids": [],
+          "reason": "No supporting evidence: calendar privacy procedure absent",
+          "rubric_version": "risk@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 3.7,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "team_profile_confirmed"
+          ],
+          "reason": "Rule fallback on cited support; form assessment: The project combines web presentation with interval logic, standards parsing and privacy-preserving local processing.",
+          "rubric_version": "learning@v1",
+          "model": "scorer-rule-fallback@v1",
+          "features": {
+            "available_hours": 672,
+            "estimated_hours": 100,
+            "competitor_count": 0,
+            "direct_duplicate_count": 0,
+            "gap_count": 0,
+            "unique_feature_count": 0,
+            "risk_signal_count": 0,
+            "new_skill_count": 2,
+            "portfolio_components": 2
+          }
+        }
+      ]
+    },
+    "human_verdict": "PIVOT",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (submitted consensus)",
+    "labelled_at": "2026-12-05",
+    "label_notes": "See archived Track B consensus and independent sheets."
+  }
+]

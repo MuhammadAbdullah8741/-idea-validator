@@ -1,0 +1,47 @@
+{
+  "cases": 3,
+  "agreement": 0.3333,
+  "false_go_count": 2,
+  "human_no_go_called_go": 0,
+  "confusion_matrix": {
+    "GO": {
+      "GO": 1,
+      "PIVOT": 0,
+      "NO-GO": 0,
+      "INSUFFICIENT_EVIDENCE": 0
+    },
+    "PIVOT": {
+      "GO": 2,
+      "PIVOT": 0,
+      "NO-GO": 0,
+      "INSUFFICIENT_EVIDENCE": 0
+    },
+    "NO-GO": {
+      "GO": 0,
+      "PIVOT": 0,
+      "NO-GO": 0,
+      "INSUFFICIENT_EVIDENCE": 0
+    },
+    "INSUFFICIENT_EVIDENCE": {
+      "GO": 0,
+      "PIVOT": 0,
+      "NO-GO": 0,
+      "INSUFFICIENT_EVIDENCE": 0
+    }
+  },
+  "mismatches": [
+    {
+      "case_id": "real_001_ci_waste_lens",
+      "human": "PIVOT",
+      "system": "GO"
+    },
+    {
+      "case_id": "real_002_decision_ledger_lite",
+      "human": "PIVOT",
+      "system": "GO"
+    }
+  ],
+  "human_labels_by": {
+    "M Abdullah and M Umar (consensus)": 3
+  }
+}

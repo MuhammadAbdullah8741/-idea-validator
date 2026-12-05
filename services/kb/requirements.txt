@@ -1,0 +1,5 @@
+fastapi==0.165.0
+pydantic==2.12.5
+SQLAlchemy==2.0.44
+psycopg[binary]==3.2.13
+uvicorn[standard]==0.38.0

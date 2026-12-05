@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://idea-validator.local/schemas/idea-card.schema.json",
+  "title": "Idea Card",
+  "type": "object",
+  "required": ["id", "name", "summary", "source", "url", "fetched_at", "text"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "summary": { "type": "string" },
+    "problem": { "type": "string" },
+    "customer": { "type": "string" },
+    "niche_tags": { "type": "array", "items": { "type": "string" } },
+    "stage": { "type": "string" },
+    "funding_usd": { "type": ["number", "null"] },
+    "source": { "type": "string" },
+    "url": { "type": "string", "format": "uri" },
+    "published_at": { "type": ["string", "null"], "format": "date-time" },
+    "fetched_at": { "type": "string", "format": "date-time" },
+    "text": { "type": "string" }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,23 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - namespace.yaml
+  - configmap.yaml
+  - api.yaml
+  - ui.yaml
+  - tool-layer.yaml
+  - kb.yaml
+  - analyst.yaml
+  - orchestrator.yaml
+  - validation.yaml
+  - agenticops.yaml
+  - critic.yaml
+  - scout-hn.yaml
+  - scout-github.yaml
+  - scout-reddit.yaml
+  - scout-devto.yaml
+  - scout-stackexchange.yaml
+  - network-policy.yaml
+  - storage.yaml
+  - entry-and-scaling.yaml
+  - evaluation-job.yaml

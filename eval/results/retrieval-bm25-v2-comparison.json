@@ -1,0 +1,192 @@
+{
+  "capture": "eval\\results\\retrieval-top5-bm25-v2.json",
+  "queries": 20,
+  "niche_hit_rate_at_5": 0.85,
+  "judged_yes_in_new_top_five": 3,
+  "judged_no_in_new_top_five": 21,
+  "unjudged_in_new_top_five": 75,
+  "all_top_five_cards_unique": true,
+  "note": "Old labels cover only old result evidence IDs. Unjudged new results need fresh human review; this is not an updated human relevance score.",
+  "per_query": [
+    {
+      "query": "students struggle to find study groups",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 0,
+      "judged_unsure": 0,
+      "unjudged": 5,
+      "unique_cards": 5
+    },
+    {
+      "query": "tools for planning university assignments",
+      "niche_hit": false,
+      "judged_yes": 0,
+      "judged_no": 0,
+      "judged_unsure": 0,
+      "unjudged": 5,
+      "unique_cards": 5
+    },
+    {
+      "query": "teachers need faster feedback workflows",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5
+    },
+    {
+      "query": "developers complain about slow CI pipelines",
+      "niche_hit": true,
+      "judged_yes": 1,
+      "judged_no": 0,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5
+    },
+    {
+      "query": "container image vulnerability scanning",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 2,
+      "judged_unsure": 0,
+      "unjudged": 3,
+      "unique_cards": 5
+    },
+    {
+      "query": "API debugging and request inspection",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5
+    },
+    {
+      "query": "small businesses need invoice automation",
+      "niche_hit": true,
+      "judged_yes": 1,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 3,
+      "unique_cards": 5
+    },
+    {
+      "query": "freelancers tracking late payments",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 3,
+      "judged_unsure": 0,
+      "unjudged": 2,
+      "unique_cards": 5
+    },
+    {
+      "query": "personal expense categorisation problems",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 0,
+      "judged_unsure": 0,
+      "unjudged": 5,
+      "unique_cards": 5
+    },
+    {
+      "query": "remote teams lose decisions in chat",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 0,
+      "judged_unsure": 1,
+      "unjudged": 4,
+      "unique_cards": 5
+    },
+    {
+      "query": "meeting notes and action item tracking",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5
+    },
+    {
+      "query": "focus tools for distracted knowledge workers",
+      "niche_hit": true,
+      "judged_yes": 1,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 3,
+      "unique_cards": 5
+    },
+    {
+      "query": "patients forget medication schedules",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5
+    },
+    {
+      "query": "clinics need appointment reminder systems",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 0,
+      "judged_unsure": 0,
+      "unjudged": 5,
+      "unique_cards": 5
+    },
+    {
+      "query": "fitness coaching accountability application",
+      "niche_hit": false,
+      "judged_yes": 0,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5
+    },
+    {
+      "query": "online sellers manage returns manually",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 3,
+      "judged_unsure": 0,
+      "unjudged": 2,
+      "unique_cards": 5
+    },
+    {
+      "query": "product description generation for stores",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 0,
+      "judged_unsure": 0,
+      "unjudged": 5,
+      "unique_cards": 5
+    },
+    {
+      "query": "inventory alerts for small retailers",
+      "niche_hit": false,
+      "judged_yes": 0,
+      "judged_no": 2,
+      "judged_unsure": 0,
+      "unjudged": 3,
+      "unique_cards": 5
+    },
+    {
+      "query": "creators analyse audience engagement",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 3,
+      "judged_unsure": 0,
+      "unjudged": 2,
+      "unique_cards": 5
+    },
+    {
+      "query": "podcasters repurpose long recordings",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5
+    }
+  ]
+}

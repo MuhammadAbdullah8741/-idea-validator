@@ -1,0 +1,435 @@
+{
+  "capture": "eval\\results\\retrieval-top5-bm25-v2.json",
+  "queries": 20,
+  "niche_hit_rate_at_5": 0.85,
+  "judged_yes_in_new_top_five": 3,
+  "judged_no_in_new_top_five": 21,
+  "unjudged_in_new_top_five": 0,
+  "all_top_five_cards_unique": true,
+  "note": "All 75 new evidence IDs were independently reviewed and reconciled. Niche hit-rate remains separate from human relevance.",
+  "per_query": [
+    {
+      "query": "students struggle to find study groups",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 0,
+      "judged_unsure": 0,
+      "unjudged": 5,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "tools for planning university assignments",
+      "niche_hit": false,
+      "judged_yes": 0,
+      "judged_no": 0,
+      "judged_unsure": 0,
+      "unjudged": 5,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "teachers need faster feedback workflows",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 4,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "developers complain about slow CI pipelines",
+      "niche_hit": true,
+      "judged_yes": 1,
+      "judged_no": 0,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 4,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 1,
+        "no": 4,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "container image vulnerability scanning",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 2,
+      "judged_unsure": 0,
+      "unjudged": 3,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 3,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "API debugging and request inspection",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 1,
+        "no": 2,
+        "unsure": 1
+      },
+      "combined_human_labels": {
+        "yes": 1,
+        "no": 3,
+        "unsure": 1
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "small businesses need invoice automation",
+      "niche_hit": true,
+      "judged_yes": 1,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 3,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 1,
+        "no": 2,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 2,
+        "no": 3,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "freelancers tracking late payments",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 3,
+      "judged_unsure": 0,
+      "unjudged": 2,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 2,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "personal expense categorisation problems",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 0,
+      "judged_unsure": 0,
+      "unjudged": 5,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "remote teams lose decisions in chat",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 0,
+      "judged_unsure": 1,
+      "unjudged": 4,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 4,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 0,
+        "no": 4,
+        "unsure": 1
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "meeting notes and action item tracking",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 4,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "focus tools for distracted knowledge workers",
+      "niche_hit": true,
+      "judged_yes": 1,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 3,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 3,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 1,
+        "no": 4,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "patients forget medication schedules",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 2,
+        "no": 2,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 2,
+        "no": 3,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "clinics need appointment reminder systems",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 0,
+      "judged_unsure": 0,
+      "unjudged": 5,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "fitness coaching accountability application",
+      "niche_hit": false,
+      "judged_yes": 0,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 4,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "online sellers manage returns manually",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 3,
+      "judged_unsure": 0,
+      "unjudged": 2,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 2,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "product description generation for stores",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 0,
+      "judged_unsure": 0,
+      "unjudged": 5,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "inventory alerts for small retailers",
+      "niche_hit": false,
+      "judged_yes": 0,
+      "judged_no": 2,
+      "judged_unsure": 0,
+      "unjudged": 3,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 0,
+        "no": 3,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 0,
+        "no": 5,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "creators analyse audience engagement",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 3,
+      "judged_unsure": 0,
+      "unjudged": 2,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 1,
+        "no": 1,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 1,
+        "no": 4,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    },
+    {
+      "query": "podcasters repurpose long recordings",
+      "niche_hit": true,
+      "judged_yes": 0,
+      "judged_no": 1,
+      "judged_unsure": 0,
+      "unjudged": 4,
+      "unique_cards": 5,
+      "new_human_labels": {
+        "yes": 1,
+        "no": 3,
+        "unsure": 0
+      },
+      "combined_human_labels": {
+        "yes": 1,
+        "no": 4,
+        "unsure": 0
+      },
+      "unjudged_after_review": 0
+    }
+  ],
+  "quality_review": {
+    "status": "complete_for_all_100_top_five_results",
+    "newly_reviewed": 75,
+    "new_labels": {
+      "yes": 6,
+      "no": 68,
+      "unsure": 1
+    },
+    "combined_top_100": {
+      "yes": 9,
+      "no": 89,
+      "unsure": 2,
+      "unjudged": 0
+    },
+    "human_relevance": {
+      "relevant_queries_at_5": 7,
+      "hit_rate_at_5": 0.35,
+      "precision_at_5": 0.09,
+      "mrr": null,
+      "mrr_note": "Cannot be recomputed from the supplied focused sheet and aggregate comparison because ranks of the 25 reused labels are absent. Use the full ranked retrieval-top5-bm25-v2.json capture."
+    },
+    "distinction": "niche_hit_rate_at_5 is taxonomy coverage, not human relevance. Human hit-rate counts queries with at least one agreed Yes."
+  }
+}

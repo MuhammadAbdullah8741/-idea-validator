@@ -1,0 +1,15 @@
+{
+  "artifact_id": "artifact_run_1551ad67df7f_a1",
+  "content_hash": "412a0220448006b4e18ffc7598b12add0062d96e9718b79528fa045126fe23a1",
+  "workflow": "discover",
+  "workflow_version": "orchestrator-discover@v1",
+  "source_commit": null,
+  "original_operational_hash": "cdc7d04a75832ae12167200775f66d11a5d5827b21e9818cdee514c4acbf30cf",
+  "original_functional_hash": "ca775c6600ae68f777102c14a06f8b0c11f69f6e86fb05e2a0d0455af55a9986",
+  "executed": true,
+  "replay_run_id": "run_2a732f60d6be",
+  "replay_operational_hash": "cdc7d04a75832ae12167200775f66d11a5d5827b21e9818cdee514c4acbf30cf",
+  "replay_functional_hash": "ca775c6600ae68f777102c14a06f8b0c11f69f6e86fb05e2a0d0455af55a9986",
+  "operational_drift": false,
+  "functional_drift": false
+}

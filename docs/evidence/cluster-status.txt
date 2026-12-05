@@ -1,0 +1,75 @@
+﻿Cluster status 2026-12-04T16:22:17.5373703+05:00
+kubectl -n idea-validator get deployments,statefulsets,job,hpa,ingress,pvc:
+NAME                           READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/agenticops     1/1     1            1           20m
+deployment.apps/analyst        1/1     1            1           20m
+deployment.apps/api            2/2     2            2           20m
+deployment.apps/critic         1/1     1            1           20m
+deployment.apps/kb             1/1     1            1           20m
+deployment.apps/orchestrator   1/1     1            1           20m
+deployment.apps/scorer         1/1     1            1           20m
+deployment.apps/tool-layer     1/1     1            1           20m
+deployment.apps/ui             1/1     1            1           20m
+deployment.apps/validators     1/1     1            1           20m
+deployment.apps/verdict        2/2     2            2           20m
+
+NAME                        READY   AGE
+statefulset.apps/postgres   1/1     20m
+statefulset.apps/redis      1/1     20m
+
+NAME                            STATUS     COMPLETIONS   DURATION   AGE
+job.batch/platform-evaluation   Complete   1/1           12s        17m
+
+NAME                                      REFERENCE        TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/api   Deployment/api   cpu: 3%/70%   2         5         2          20m
+
+NAME                                       CLASS   HOSTS                  ADDRESS        PORTS   AGE
+ingress.networking.k8s.io/idea-validator   nginx   idea-validator.local   192.168.49.2   80      3m53s
+
+NAME                                             STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+persistentvolumeclaim/postgres-data-postgres-0   Bound    pvc-cedac88d-a924-467a-8874-f2a1165144e2   5Gi        RWO            standard       <unset>                 20m
+persistentvolumeclaim/redis-data-redis-0         Bound    pvc-da2c9155-c83c-4dcb-8003-fc8d07f168c7   1Gi        RWO            standard       <unset>                 20m
+Ingress route checks: UI HTTP 200; /api/health alive (via 18080 port-forward and Host: idea-validator.local)
+Evaluation Job:
+{
+  "queries": 20,
+  "niche_hit_rate_at_5": 0.25,
+  "mean_reciprocal_rank": 0.25,
+  "baseline_hit_rate_at_5": 0.05,
+  "gate_passed": true
+}
+{"passed":true,"failures":[],"results":{"api":{"status":"ready","database":"ready","redis":"ready"},"kb":{"cards":602,"chunks":973,"sources":{"hackernews":602},"niches":{"devtools":126,"other":412,"education":10,"fintech":10,"productivity":19,"creator-tools":12,"ecommerce":11,"health":2},"oldest_published_at":"2026-11-24T02:31:21Z","newest_published_at":"2026-12-04T10:40:54Z"},"agenticops":{"runs_total":0,"events_total":0,"errors_total":0,"cost_usd_total":0,"latency_ms_total":0,"retries_total":0,"cache_hits_total":0,"approvals_total":0,"tool_calls_total":0}}}
+
+Updated-code deployment smoke 2026-12-05T12:23:26.9962530+05:00
+kubectl -n idea-validator get deployments:
+NAME           READY   UP-TO-DATE   AVAILABLE   AGE
+agenticops     1/1     1            1           20h
+analyst        1/1     1            1           20h
+api            2/2     2            2           20h
+critic         1/1     1            1           20h
+kb             1/1     1            1           20h
+orchestrator   1/1     1            1           20h
+scorer         1/1     1            1           20h
+tool-layer     1/1     1            1           20h
+ui             1/1     1            1           20h
+validators     1/1     1            1           20h
+verdict        2/2     2            2           20h
+API readiness: ready; database: ready; redis: ready
+Discover start through Kubernetes API: initial=running; final=completed; traced_steps=8; ideas=2; cost_usd=0.009
+kubectl -n idea-validator top pods --containers:
+POD                             NAME           CPU(cores)   MEMORY(bytes)
+agenticops-569c864b6d-hxbfp     agenticops     4m           74Mi
+analyst-59bb77698-99npc         analyst        12m          49Mi
+api-689df7b79-2zknp             api            13m          76Mi
+api-689df7b79-6fx4f             api            3m           68Mi
+critic-7bcfd8cb54-2z98w         critic         3m           43Mi
+kb-8497746656-6wxsm             kb             71m          252Mi
+orchestrator-54c569b9f6-lbjqr   orchestrator   5m           49Mi
+postgres-0                      postgres       27m          61Mi
+redis-0                         redis          8m           9Mi
+scorer-7559559cb7-brl2g         scorer         4m           43Mi
+tool-layer-5cb4999659-gwz9k     tool-layer     3m           43Mi
+ui-7477d69579-rp4w4             ui             0m           7Mi
+validators-85ff59756c-9pstz     validators     4m           43Mi
+verdict-5f5878d47c-jv7th        verdict        2m           40Mi
+verdict-5f5878d47c-nmjtl        verdict        3m           46Mi

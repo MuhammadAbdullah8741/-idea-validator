@@ -1,0 +1,11 @@
+# Mandatory-only completion status (2026-12-05)
+
+The user directed that no further model training or optional scorer quality rounds be run. The existing TinyLlama v1 through v4 experiments and the fixed-test results are frozen. V4 is the best score-only experiment (11/11 parsed, 4/11 exact, MAE 1.0909) but does not produce the full evidence-cited service response. The current scoring service retains its validated deterministic fallback and does not enable this adapter for automatic scoring.
+
+The supplied `scorer-independent-holdout-v1-human-reviewed.zip` and `first-submission-scorer-and-track-B-sources.zip` both passed ZIP integrity and were archived with SHA-256 provenance under `outputs/human-review-next/`. The human-reviewed scorer sheets are preserved as received; they were **not** added to training, and no new scorer evaluation was run because the user stopped optional quality rounds.
+
+The submitted Track B source forms passed the project structural audit: twelve cases, 36 external source documents, eight possible evidence-gate passes and four lower-evidence cases; zero structural errors. The member-checked forms retain unknown local demand, permission and feed availability. Twelve unlabelled M11 inputs were derived from those frozen forms with the deployed deterministic scorer fallback and conservative, explicit feature assumptions. They are stored in `eval/track_b_inputs_locked.json`, SHA-256 `2e78f538964e8200fa6ed6c664b7d642d4247b8fbf1d0654e049dc77aa5bd645`. No human verdict or M11 prediction appears in the reviewer packet.
+
+The Track B independent sheets and consensus have now been submitted and audited. The same locked M11 inputs gave 2/12 agreement at both GO thresholds 70 and 80, zero false GO calls, and no changed verdict. Threshold 70 remains deployed. See `docs/track-b-verdict-results-2026-12-05.md`. No retraining is needed.
+
+The other submission conditions remain team-owned: actual GitHub protected-branch/PR/Actions evidence, real Jenkins run evidence if required by the marker, contribution signatures, actual hosted-account billing check, final report update with the Track B result, and GCR upload. Automated `scripts.completion_status` currently reports all seven objective repository gates PASS, but it does not attest these external and human actions.

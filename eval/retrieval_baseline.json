@@ -1,0 +1,9 @@
+{
+  "dataset": "retrieval_queries@v1",
+  "measured_on": "2026-12-04",
+  "cards": 1555,
+  "sources": 3,
+  "niche_hit_rate_at_5": 0.6,
+  "mean_reciprocal_rank": 0.435,
+  "note": "Reviewed 20 query-niche labels on the three-source corpus. This is a niche-tag match baseline, not human relevance. Strict reviewed relevance: hit-rate@5 0.20, MRR 0.15, precision@5 0.06; see results/retrieval-human-evaluation.json. The 67-card pilot baseline is archived in results/retrieval-baseline-pilot.json."
+}

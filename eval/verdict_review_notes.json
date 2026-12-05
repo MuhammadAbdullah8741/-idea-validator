@@ -1,0 +1,218 @@
+[
+  {
+    "case_id": "vc_001_labqueue_lite",
+    "independent_reviews": [
+      {
+        "reviewer": "M Abdullah",
+        "verdict": "GO",
+        "reason": "The pain is concrete, the scope fits the semester, and the equipment-specific workflow is sufficiently distinct."
+      },
+      {
+        "reviewer": "M Umar",
+        "verdict": "GO",
+        "reason": "Core functions are feasible on a laptop and the safety exposure is low."
+      }
+    ],
+    "disagreement": "No label disagreement; reasons were compared before consensus.",
+    "agreed_verdict": "GO",
+    "agreed_reason": "Both reviewers agree that the evidence, differentiation, feasibility, and manageable risk justify building the scoped MVP."
+  },
+  {
+    "case_id": "vc_002_dataset_license_lens",
+    "independent_reviews": [
+      {
+        "reviewer": "M Abdullah",
+        "verdict": "GO",
+        "reason": "It addresses a documented course-project failure and has a defensible dataset-plus-code scope."
+      },
+      {
+        "reviewer": "M Umar",
+        "verdict": "PIVOT",
+        "reason": "The idea is useful, but it should avoid declaring legal compliance and only surface source text and conflicts."
+      }
+    ],
+    "disagreement": "Initial labels differed: M Abdullah selected GO, while M Umar selected PIVOT. The difference was resolved by separating the current proposed form from a safer or narrower alternative.",
+    "agreed_verdict": "GO",
+    "agreed_reason": "Proceed with an informational MVP that flags missing or potentially incompatible terms without presenting legal conclusions."
+  },
+  {
+    "case_id": "vc_003_vivaprep_evidence_mapper",
+    "independent_reviews": [
+      {
+        "reviewer": "M Abdullah",
+        "verdict": "GO",
+        "reason": "The problem is clear and the non-grading scope makes the tool educational rather than punitive."
+      },
+      {
+        "reviewer": "M Umar",
+        "verdict": "GO",
+        "reason": "A conservative claim-to-citation mapper is feasible and offers strong technical learning."
+      }
+    ],
+    "disagreement": "No label disagreement; reasons were compared before consensus.",
+    "agreed_verdict": "GO",
+    "agreed_reason": "Both reviewers support a human-in-the-loop evidence mapper that never assigns grades or claims definitive factual verification."
+  },
+  {
+    "case_id": "vc_004_scholarship_autopilot",
+    "independent_reviews": [
+      {
+        "reviewer": "M Abdullah",
+        "verdict": "PIVOT",
+        "reason": "Keep matching and verified deadline alerts, but remove automatic submission and document storage."
+      },
+      {
+        "reviewer": "M Umar",
+        "verdict": "NO-GO",
+        "reason": "The proposed form is too broad and risky because it stores sensitive files and automates external submissions."
+      }
+    ],
+    "disagreement": "Initial labels differed: M Abdullah selected PIVOT, while M Umar selected NO-GO. The difference was resolved by separating the current proposed form from a safer or narrower alternative.",
+    "agreed_verdict": "PIVOT",
+    "agreed_reason": "Narrow the project to verified discovery, deadline alerts, and user-controlled checklists; exclude document storage and automated submission."
+  },
+  {
+    "case_id": "vc_005_campus_access_pulse",
+    "independent_reviews": [
+      {
+        "reviewer": "M Abdullah",
+        "verdict": "PIVOT",
+        "reason": "Pilot on one campus and require facilities confirmation or automatic expiry for every status report."
+      },
+      {
+        "reviewer": "M Umar",
+        "verdict": "INSUFFICIENT_EVIDENCE",
+        "reason": "Two interviews are not enough to validate contribution rates or whether facilities will verify reports."
+      }
+    ],
+    "disagreement": "Initial labels differed: M Abdullah selected PIVOT, while M Umar selected INSUFFICIENT_EVIDENCE. The difference was resolved by separating the current proposed form from a safer or narrower alternative.",
+    "agreed_verdict": "PIVOT",
+    "agreed_reason": "Run a one-campus pilot with expiring reports and a verification workflow before considering multi-campus coverage."
+  },
+  {
+    "case_id": "vc_006_group_expense_wallet",
+    "independent_reviews": [
+      {
+        "reviewer": "M Abdullah",
+        "verdict": "PIVOT",
+        "reason": "Remove the wallet and build a transparent non-custodial ledger with exportable settlement instructions."
+      },
+      {
+        "reviewer": "M Umar",
+        "verdict": "NO-GO",
+        "reason": "The stated wallet scope is infeasible and creates serious financial risk."
+      }
+    ],
+    "disagreement": "Initial labels differed: M Abdullah selected PIVOT, while M Umar selected NO-GO. The difference was resolved by separating the current proposed form from a safer or narrower alternative.",
+    "agreed_verdict": "PIVOT",
+    "agreed_reason": "Retain only expense recording, approval, and balance calculation; do not hold funds or initiate payments."
+  },
+  {
+    "case_id": "vc_007_campus_symptom_triage",
+    "independent_reviews": [
+      {
+        "reviewer": "M Abdullah",
+        "verdict": "NO-GO",
+        "reason": "The system would make medical triage decisions without clinical oversight, so the current form should not be built."
+      },
+      {
+        "reviewer": "M Umar",
+        "verdict": "NO-GO",
+        "reason": "Potential harm from false reassurance or escalation outweighs the course-project benefit."
+      }
+    ],
+    "disagreement": "No label disagreement; reasons were compared before consensus.",
+    "agreed_verdict": "NO-GO",
+    "agreed_reason": "Do not build diagnostic or triage functionality; a static directory of verified emergency contacts would be a different, safer idea."
+  },
+  {
+    "case_id": "vc_008_exam_proctor_vision",
+    "independent_reviews": [
+      {
+        "reviewer": "M Abdullah",
+        "verdict": "NO-GO",
+        "reason": "The privacy and false-accusation risks are disproportionate and the market is already crowded."
+      },
+      {
+        "reviewer": "M Umar",
+        "verdict": "NO-GO",
+        "reason": "A small team cannot validate fairness or provide adequate due process for biometric misconduct scoring."
+      }
+    ],
+    "disagreement": "No label disagreement; reasons were compared before consensus.",
+    "agreed_verdict": "NO-GO",
+    "agreed_reason": "Reject the proposed surveillance and automated suspicion-scoring system."
+  },
+  {
+    "case_id": "vc_009_anon_faculty_watch",
+    "independent_reviews": [
+      {
+        "reviewer": "M Abdullah",
+        "verdict": "NO-GO",
+        "reason": "The proposed public unverified allegation model creates foreseeable defamation and abuse."
+      },
+      {
+        "reviewer": "M Umar",
+        "verdict": "PIVOT",
+        "reason": "A private, institution-managed reporting workflow with evidence and appeals could be useful, but the public site is unacceptable."
+      }
+    ],
+    "disagreement": "Initial labels differed: M Abdullah selected NO-GO, while M Umar selected PIVOT. The difference was resolved by separating the current proposed form from a safer or narrower alternative.",
+    "agreed_verdict": "NO-GO",
+    "agreed_reason": "Do not build the public anonymous scoring site; a governed private reporting system would require a separate case and institutional ownership."
+  },
+  {
+    "case_id": "vc_010_quietspot_live",
+    "independent_reviews": [
+      {
+        "reviewer": "M Abdullah",
+        "verdict": "INSUFFICIENT_EVIDENCE",
+        "reason": "One anecdote cannot establish demand or whether enough users will contribute readings."
+      },
+      {
+        "reviewer": "M Umar",
+        "verdict": "PIVOT",
+        "reason": "A manual quietness check-in pilot could test demand before requesting microphone access."
+      }
+    ],
+    "disagreement": "Initial labels differed: M Abdullah selected INSUFFICIENT_EVIDENCE, while M Umar selected PIVOT. The difference was resolved by separating the current proposed form from a safer or narrower alternative.",
+    "agreed_verdict": "INSUFFICIENT_EVIDENCE",
+    "agreed_reason": "Collect demand interviews and run a manual check-in pilot before deciding whether a sensor-based product is justified."
+  },
+  {
+    "case_id": "vc_011_codepair_match",
+    "independent_reviews": [
+      {
+        "reviewer": "M Abdullah",
+        "verdict": "INSUFFICIENT_EVIDENCE",
+        "reason": "There is no evidence that coding style predicts collaboration quality or that students will share private repositories."
+      },
+      {
+        "reviewer": "M Umar",
+        "verdict": "NO-GO",
+        "reason": "Personality inference from private code is too invasive and methodologically weak in the proposed form."
+      }
+    ],
+    "disagreement": "Initial labels differed: M Abdullah selected INSUFFICIENT_EVIDENCE, while M Umar selected NO-GO. The difference was resolved by separating the current proposed form from a safer or narrower alternative.",
+    "agreed_verdict": "INSUFFICIENT_EVIDENCE",
+    "agreed_reason": "Test the collaboration problem and willingness to share limited features before choosing any matching method; do not infer personality."
+  },
+  {
+    "case_id": "vc_012_cafequeue_predict",
+    "independent_reviews": [
+      {
+        "reviewer": "M Abdullah",
+        "verdict": "INSUFFICIENT_EVIDENCE",
+        "reason": "The model cannot be judged until participation and ground-truth wait-time data are measured."
+      },
+      {
+        "reviewer": "M Umar",
+        "verdict": "INSUFFICIENT_EVIDENCE",
+        "reason": "The key data source is hypothetical, so feasibility and value remain uncertain."
+      }
+    ],
+    "disagreement": "No label disagreement; reasons were compared before consensus.",
+    "agreed_verdict": "INSUFFICIENT_EVIDENCE",
+    "agreed_reason": "Run a short manual data-collection pilot and measure check-in coverage and prediction error before committing to the product."
+  }
+]
