@@ -1,0 +1,713 @@
+﻿Started by user unknown or anonymous
+Checking out git https://github.com/MuhammadAbdullah8741/-idea-validator.git into /var/jenkins_home/workspace/scd-project-pipeline@script/635fa97d10113f6c2afb367e9afc3afe2f535c2e75646cf35fa7ba40db004f78 to read Jenkinsfile
+The recommended git tool is: NONE
+No credentials specified
+Cloning the remote Git repository
+Cloning repository https://github.com/MuhammadAbdullah8741/-idea-validator.git
+ > git init /var/jenkins_home/workspace/scd-project-pipeline@script/635fa97d10113f6c2afb367e9afc3afe2f535c2e75646cf35fa7ba40db004f78 # timeout=10
+Fetching upstream changes from https://github.com/MuhammadAbdullah8741/-idea-validator.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+ > git fetch --tags --force --progress -- https://github.com/MuhammadAbdullah8741/-idea-validator.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git config remote.origin.url https://github.com/MuhammadAbdullah8741/-idea-validator.git # timeout=10
+ > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision e2a261045d4785287111cabeda47ea8ebbb92ea3 (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f e2a261045d4785287111cabeda47ea8ebbb92ea3 # timeout=10
+Commit message: "Merge pull request #22 from MuhammadAbdullah8741/docs/resolve-readme-conflict"
+First time build. Skipping changelog.
+[Pipeline] Start of Pipeline
+[Pipeline] node
+Running on Jenkins in /var/jenkins_home/workspace/scd-project-pipeline
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Declarative: Checkout SCM)
+[Pipeline] checkout
+The recommended git tool is: NONE
+No credentials specified
+Cloning the remote Git repository
+Cloning repository https://github.com/MuhammadAbdullah8741/-idea-validator.git
+ > git init /var/jenkins_home/workspace/scd-project-pipeline # timeout=10
+Fetching upstream changes from https://github.com/MuhammadAbdullah8741/-idea-validator.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+ > git fetch --tags --force --progress -- https://github.com/MuhammadAbdullah8741/-idea-validator.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git config remote.origin.url https://github.com/MuhammadAbdullah8741/-idea-validator.git # timeout=10
+ > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision e2a261045d4785287111cabeda47ea8ebbb92ea3 (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f e2a261045d4785287111cabeda47ea8ebbb92ea3 # timeout=10
+Commit message: "Merge pull request #22 from MuhammadAbdullah8741/docs/resolve-readme-conflict"
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] withEnv
+[Pipeline] {
+[Pipeline] withEnv
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Test)
+[Pipeline] script
+[Pipeline] {
+[Pipeline] sh
++ git rev-parse HEAD
+[Pipeline] }
+[Pipeline] // script
+[Pipeline] sh
++ python -m pip install -r services/api/requirements-dev.txt
+Collecting fastapi==0.165.0 (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 1))
+  Downloading fastapi-0.165.0-py3-none-any.whl.metadata (27 kB)
+Collecting httpx==0.28.1 (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 2))
+  Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting pydantic==2.12.5 (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 3))
+  Downloading pydantic-2.12.5-py3-none-any.whl.metadata (90 kB)
+Collecting email-validator==2.3.0 (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 4))
+  Downloading email_validator-2.3.0-py3-none-any.whl.metadata (26 kB)
+Collecting SQLAlchemy==2.0.44 (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 5))
+  Downloading sqlalchemy-2.0.44-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.5 kB)
+Collecting psycopg==3.2.13 (from psycopg[binary]==3.2.13->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 6))
+  Downloading psycopg-3.2.13-py3-none-any.whl.metadata (4.5 kB)
+Collecting redis==7.1.0 (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 7))
+  Downloading redis-7.1.0-py3-none-any.whl.metadata (12 kB)
+Collecting alembic==1.17.2 (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 8))
+  Downloading alembic-1.17.2-py3-none-any.whl.metadata (7.2 kB)
+Collecting uvicorn==0.38.0 (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 9))
+  Downloading uvicorn-0.38.0-py3-none-any.whl.metadata (6.8 kB)
+Collecting pytest==9.0.1 (from -r services/api/requirements-dev.txt (line 2))
+  Downloading pytest-9.0.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting ruff==0.14.7 (from -r services/api/requirements-dev.txt (line 3))
+  Downloading ruff-0.14.7-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (25 kB)
+Collecting starlette>=1.6.0 (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 1))
+  Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting anyio>=4.1.0 (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 1))
+  Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting typing-extensions>=4.8.0 (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 1))
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting typing-inspection>=0.4.2 (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 1))
+  Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Collecting annotated-doc>=0.0.2 (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 1))
+  Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+Collecting opentelemetry-api>=1.44.0 (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 1))
+  Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
+Collecting certifi (from httpx==0.28.1->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 2))
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting httpcore==1.* (from httpx==0.28.1->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 2))
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting idna (from httpx==0.28.1->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 2))
+  Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+Collecting annotated-types>=0.6.0 (from pydantic==2.12.5->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 3))
+  Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.41.5 (from pydantic==2.12.5->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 3))
+  Downloading pydantic_core-2.41.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+Collecting dnspython>=2.0.0 (from email-validator==2.3.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 4))
+  Downloading dnspython-2.9.2-py3-none-any.whl.metadata (5.8 kB)
+Collecting greenlet>=1 (from SQLAlchemy==2.0.44->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 5))
+  Downloading greenlet-3.5.6-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+Collecting Mako (from alembic==1.17.2->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 8))
+  Downloading mako-1.4.3-py3-none-any.whl.metadata (2.9 kB)
+Collecting click>=7.0 (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 9))
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting h11>=0.8 (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 9))
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting iniconfig>=1.0.1 (from pytest==9.0.1->-r services/api/requirements-dev.txt (line 2))
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=22 (from pytest==9.0.1->-r services/api/requirements-dev.txt (line 2))
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.5 (from pytest==9.0.1->-r services/api/requirements-dev.txt (line 2))
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.7.2 (from pytest==9.0.1->-r services/api/requirements-dev.txt (line 2))
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting psycopg-binary==3.2.13 (from psycopg[binary]==3.2.13->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 6))
+  Downloading psycopg_binary-3.2.13-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.9 kB)
+Collecting httptools>=0.6.3 (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 9))
+  Downloading httptools-0.9.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+Collecting python-dotenv>=0.13 (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 9))
+  Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+Collecting pyyaml>=5.1 (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 9))
+  Downloading pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+Collecting uvloop>=0.15.1 (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 9))
+  Downloading uvloop-0.23.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.1 kB)
+Collecting watchfiles>=0.13 (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 9))
+  Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+Collecting websockets>=10.4 (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 9))
+  Downloading websockets-17.4-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+Collecting MarkupSafe>=2.0 (from Mako->alembic==1.17.2->-r /var/jenkins_home/workspace/scd-project-pipeline/services/api/requirements.txt (line 8))
+  Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Downloading fastapi-0.165.0-py3-none-any.whl (159 kB)
+Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+Downloading pydantic-2.12.5-py3-none-any.whl (463 kB)
+Downloading email_validator-2.3.0-py3-none-any.whl (35 kB)
+Downloading sqlalchemy-2.0.44-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 4.4 MB/s eta 0:00:00
+Downloading psycopg-3.2.13-py3-none-any.whl (206 kB)
+Downloading redis-7.1.0-py3-none-any.whl (354 kB)
+Downloading alembic-1.17.2-py3-none-any.whl (248 kB)
+Downloading uvicorn-0.38.0-py3-none-any.whl (68 kB)
+Downloading pytest-9.0.1-py3-none-any.whl (373 kB)
+Downloading ruff-0.14.7-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (14.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.1/14.1 MB 4.7 MB/s eta 0:00:00
+Downloading psycopg_binary-3.2.13-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 4.3 MB/s eta 0:00:00
+Downloading pydantic_core-2.41.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 4.3 MB/s eta 0:00:00
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Downloading dnspython-2.9.2-py3-none-any.whl (360 kB)
+Downloading greenlet-3.5.6-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (623 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 623.8/623.8 kB 4.3 MB/s eta 0:00:00
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading httptools-0.9.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (520 kB)
+Downloading idna-3.21-py3-none-any.whl (69 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 4.0 MB/s eta 0:00:00
+Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+Downloading pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (838 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 838.5/838.5 kB 4.4 MB/s eta 0:00:00
+Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Downloading uvloop-0.23.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 4.7 MB/s eta 0:00:00
+Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+Downloading websockets-17.4-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Downloading mako-1.4.3-py3-none-any.whl (80 kB)
+Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+Installing collected packages: websockets, uvloop, typing-extensions, ruff, redis, pyyaml, python-dotenv, pygments, psycopg-binary, psycopg, pluggy, packaging, MarkupSafe, iniconfig, idna, httptools, h11, greenlet, dnspython, click, certifi, annotated-types, annotated-doc, uvicorn, typing-inspection, SQLAlchemy, pytest, pydantic-core, opentelemetry-api, Mako, httpcore, email-validator, anyio, watchfiles, starlette, pydantic, httpx, alembic, fastapi
+
+Successfully installed Mako-1.4.3 MarkupSafe-3.0.4 SQLAlchemy-2.0.44 alembic-1.17.2 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 certifi-2026.11.20 click-8.5.1 dnspython-2.9.2 email-validator-2.3.0 fastapi-0.165.0 greenlet-3.5.6 h11-0.16.0 httpcore-1.0.9 httptools-0.9.0 httpx-0.28.1 idna-3.21 iniconfig-2.3.1 opentelemetry-api-1.46.1 packaging-26.4 pluggy-1.7.0 psycopg-3.2.13 psycopg-binary-3.2.13 pydantic-2.12.5 pydantic-core-2.41.5 pygments-2.21.0 pytest-9.0.1 python-dotenv-1.2.4 pyyaml-6.0.4 redis-7.1.0 ruff-0.14.7 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.38.0 uvloop-0.23.0 watchfiles-1.3.0 websockets-17.4
+[Pipeline] sh
++ PYTHONPATH=services/api pytest services/api/tests -q
+...........                                                              [100%]
+=============================== warnings summary ===============================
+../../../../opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10
+  /opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+../../../../opt/jenkins-venv/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /opt/jenkins-venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+11 passed, 2 warnings in 1.05s
+[Pipeline] sh
++ PYTHONPATH=services/tool_layer pytest services/tool_layer/tests -q
+........                                                                 [100%]
+=============================== warnings summary ===============================
+../../../../opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10
+  /opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+8 passed, 1 warning in 0.44s
+[Pipeline] sh
++ PYTHONPATH=services/scouts pytest services/scouts/tests -q
+...........                                                              [100%]
+11 passed in 0.15s
+[Pipeline] sh
++ python -m pip install -r services/kb/requirements-dev.txt
+Requirement already satisfied: fastapi==0.165.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 1)) (0.165.0)
+Requirement already satisfied: pydantic==2.12.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 2)) (2.12.5)
+Requirement already satisfied: SQLAlchemy==2.0.44 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 3)) (2.0.44)
+Requirement already satisfied: psycopg==3.2.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from psycopg[binary]==3.2.13->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 4)) (3.2.13)
+Requirement already satisfied: uvicorn==0.38.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 5)) (0.38.0)
+Requirement already satisfied: httpx==0.28.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/kb/requirements-dev.txt (line 2)) (0.28.1)
+Requirement already satisfied: pytest==9.0.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/kb/requirements-dev.txt (line 3)) (9.0.1)
+Requirement already satisfied: ruff==0.14.7 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/kb/requirements-dev.txt (line 4)) (0.14.7)
+Requirement already satisfied: starlette>=1.6.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 1)) (1.10.0)
+Requirement already satisfied: anyio>=4.1.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: typing-extensions>=4.8.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: typing-inspection>=0.4.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 1)) (0.4.5)
+Requirement already satisfied: annotated-doc>=0.0.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 1)) (0.0.7)
+Requirement already satisfied: opentelemetry-api>=1.44.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 1)) (1.46.1)
+Requirement already satisfied: annotated-types>=0.6.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.12.5->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 2)) (0.8.0)
+Requirement already satisfied: pydantic-core==2.41.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.12.5->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 2)) (2.41.5)
+Requirement already satisfied: greenlet>=1 in /opt/jenkins-venv/lib/python3.13/site-packages (from SQLAlchemy==2.0.44->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 3)) (3.5.6)
+Requirement already satisfied: click>=7.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 5)) (8.5.1)
+Requirement already satisfied: h11>=0.8 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 5)) (0.16.0)
+Requirement already satisfied: certifi in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/kb/requirements-dev.txt (line 2)) (2026.11.20)
+Requirement already satisfied: httpcore==1.* in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/kb/requirements-dev.txt (line 2)) (1.0.9)
+Requirement already satisfied: idna in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/kb/requirements-dev.txt (line 2)) (3.21)
+Requirement already satisfied: iniconfig>=1.0.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/kb/requirements-dev.txt (line 3)) (2.3.1)
+Requirement already satisfied: packaging>=22 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/kb/requirements-dev.txt (line 3)) (26.4)
+Requirement already satisfied: pluggy<2,>=1.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/kb/requirements-dev.txt (line 3)) (1.7.0)
+Requirement already satisfied: pygments>=2.7.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/kb/requirements-dev.txt (line 3)) (2.21.0)
+Requirement already satisfied: psycopg-binary==3.2.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from psycopg[binary]==3.2.13->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 4)) (3.2.13)
+Requirement already satisfied: httptools>=0.6.3 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 5)) (0.9.0)
+Requirement already satisfied: python-dotenv>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 5)) (1.2.4)
+Requirement already satisfied: pyyaml>=5.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 5)) (6.0.4)
+Requirement already satisfied: uvloop>=0.15.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 5)) (0.23.0)
+Requirement already satisfied: watchfiles>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 5)) (1.3.0)
+Requirement already satisfied: websockets>=10.4 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/kb/requirements.txt (line 5)) (17.4)
+[Pipeline] sh
++ PYTHONPATH=services/kb pytest services/kb/tests -q
+.........                                                                [100%]
+=============================== warnings summary ===============================
+../../../../opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10
+  /opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+../../../../opt/jenkins-venv/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /opt/jenkins-venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+9 passed, 2 warnings in 0.76s
+[Pipeline] sh
++ python -m pip install -r services/analyst/requirements.txt
+Requirement already satisfied: fastapi==0.165.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/analyst/requirements.txt (line 1)) (0.165.0)
+Requirement already satisfied: httpx==0.28.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/analyst/requirements.txt (line 2)) (0.28.1)
+Requirement already satisfied: pydantic==2.12.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/analyst/requirements.txt (line 3)) (2.12.5)
+Requirement already satisfied: uvicorn==0.38.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r services/analyst/requirements.txt (line 4)) (0.38.0)
+Requirement already satisfied: starlette>=1.6.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r services/analyst/requirements.txt (line 1)) (1.10.0)
+Requirement already satisfied: anyio>=4.1.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r services/analyst/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: typing-extensions>=4.8.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r services/analyst/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: typing-inspection>=0.4.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r services/analyst/requirements.txt (line 1)) (0.4.5)
+Requirement already satisfied: annotated-doc>=0.0.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r services/analyst/requirements.txt (line 1)) (0.0.7)
+Requirement already satisfied: opentelemetry-api>=1.44.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r services/analyst/requirements.txt (line 1)) (1.46.1)
+Requirement already satisfied: certifi in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/analyst/requirements.txt (line 2)) (2026.11.20)
+Requirement already satisfied: httpcore==1.* in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/analyst/requirements.txt (line 2)) (1.0.9)
+Requirement already satisfied: idna in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/analyst/requirements.txt (line 2)) (3.21)
+Requirement already satisfied: annotated-types>=0.6.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.12.5->-r services/analyst/requirements.txt (line 3)) (0.8.0)
+Requirement already satisfied: pydantic-core==2.41.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.12.5->-r services/analyst/requirements.txt (line 3)) (2.41.5)
+Requirement already satisfied: click>=7.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r services/analyst/requirements.txt (line 4)) (8.5.1)
+Requirement already satisfied: h11>=0.8 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r services/analyst/requirements.txt (line 4)) (0.16.0)
+Requirement already satisfied: httptools>=0.6.3 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r services/analyst/requirements.txt (line 4)) (0.9.0)
+Requirement already satisfied: python-dotenv>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r services/analyst/requirements.txt (line 4)) (1.2.4)
+Requirement already satisfied: pyyaml>=5.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r services/analyst/requirements.txt (line 4)) (6.0.4)
+Requirement already satisfied: uvloop>=0.15.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r services/analyst/requirements.txt (line 4)) (0.23.0)
+Requirement already satisfied: watchfiles>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r services/analyst/requirements.txt (line 4)) (1.3.0)
+Requirement already satisfied: websockets>=10.4 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r services/analyst/requirements.txt (line 4)) (17.4)
+[Pipeline] sh
++ PYTHONPATH=services/analyst pytest services/analyst/tests -q
+...                                                                      [100%]
+3 passed in 0.10s
+[Pipeline] sh
++ python -m pip install -r services/orchestrator/requirements-dev.txt
+Requirement already satisfied: fastapi==0.165.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 1)) (0.165.0)
+Requirement already satisfied: httpx==0.28.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 2)) (0.28.1)
+Requirement already satisfied: pydantic==2.12.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 3)) (2.12.5)
+Requirement already satisfied: uvicorn==0.38.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 4)) (0.38.0)
+Requirement already satisfied: pytest==9.0.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/orchestrator/requirements-dev.txt (line 2)) (9.0.1)
+Requirement already satisfied: ruff==0.14.7 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/orchestrator/requirements-dev.txt (line 3)) (0.14.7)
+Requirement already satisfied: starlette>=1.6.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 1)) (1.10.0)
+Requirement already satisfied: anyio>=4.1.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: typing-extensions>=4.8.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: typing-inspection>=0.4.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 1)) (0.4.5)
+Requirement already satisfied: annotated-doc>=0.0.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 1)) (0.0.7)
+Requirement already satisfied: opentelemetry-api>=1.44.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 1)) (1.46.1)
+Requirement already satisfied: certifi in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 2)) (2026.11.20)
+Requirement already satisfied: httpcore==1.* in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 2)) (1.0.9)
+Requirement already satisfied: idna in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 2)) (3.21)
+Requirement already satisfied: annotated-types>=0.6.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.12.5->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 3)) (0.8.0)
+Requirement already satisfied: pydantic-core==2.41.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.12.5->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 3)) (2.41.5)
+Requirement already satisfied: click>=7.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 4)) (8.5.1)
+Requirement already satisfied: h11>=0.8 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 4)) (0.16.0)
+Requirement already satisfied: iniconfig>=1.0.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/orchestrator/requirements-dev.txt (line 2)) (2.3.1)
+Requirement already satisfied: packaging>=22 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/orchestrator/requirements-dev.txt (line 2)) (26.4)
+Requirement already satisfied: pluggy<2,>=1.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/orchestrator/requirements-dev.txt (line 2)) (1.7.0)
+Requirement already satisfied: pygments>=2.7.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/orchestrator/requirements-dev.txt (line 2)) (2.21.0)
+Requirement already satisfied: httptools>=0.6.3 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 4)) (0.9.0)
+Requirement already satisfied: python-dotenv>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 4)) (1.2.4)
+Requirement already satisfied: pyyaml>=5.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 4)) (6.0.4)
+Requirement already satisfied: uvloop>=0.15.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 4)) (0.23.0)
+Requirement already satisfied: watchfiles>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 4)) (1.3.0)
+Requirement already satisfied: websockets>=10.4 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/orchestrator/requirements.txt (line 4)) (17.4)
+[Pipeline] sh
++ PYTHONPATH=services/orchestrator pytest services/orchestrator/tests -q
+........                                                                 [100%]
+=============================== warnings summary ===============================
+../../../../opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10
+  /opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+8 passed, 1 warning in 0.43s
+[Pipeline] sh
++ python -m pip install -r services/scorer/requirements-dev.txt
+Requirement already satisfied: fastapi==0.165.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 1)) (0.165.0)
+Requirement already satisfied: httpx==0.28.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 2)) (0.28.1)
+Requirement already satisfied: pydantic==2.12.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 3)) (2.12.5)
+Requirement already satisfied: PyYAML==6.0.4 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 4)) (6.0.4)
+Requirement already satisfied: uvicorn==0.38.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 5)) (0.38.0)
+Requirement already satisfied: pytest==9.0.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/scorer/requirements-dev.txt (line 2)) (9.0.1)
+Requirement already satisfied: ruff==0.14.7 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/scorer/requirements-dev.txt (line 3)) (0.14.7)
+Requirement already satisfied: starlette>=1.6.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 1)) (1.10.0)
+Requirement already satisfied: anyio>=4.1.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: typing-extensions>=4.8.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: typing-inspection>=0.4.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 1)) (0.4.5)
+Requirement already satisfied: annotated-doc>=0.0.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 1)) (0.0.7)
+Requirement already satisfied: opentelemetry-api>=1.44.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 1)) (1.46.1)
+Requirement already satisfied: certifi in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 2)) (2026.11.20)
+Requirement already satisfied: httpcore==1.* in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 2)) (1.0.9)
+Requirement already satisfied: idna in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 2)) (3.21)
+Requirement already satisfied: annotated-types>=0.6.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.12.5->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 3)) (0.8.0)
+Requirement already satisfied: pydantic-core==2.41.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.12.5->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 3)) (2.41.5)
+Requirement already satisfied: click>=7.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 5)) (8.5.1)
+Requirement already satisfied: h11>=0.8 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 5)) (0.16.0)
+Requirement already satisfied: iniconfig>=1.0.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/scorer/requirements-dev.txt (line 2)) (2.3.1)
+Requirement already satisfied: packaging>=22 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/scorer/requirements-dev.txt (line 2)) (26.4)
+Requirement already satisfied: pluggy<2,>=1.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/scorer/requirements-dev.txt (line 2)) (1.7.0)
+Requirement already satisfied: pygments>=2.7.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/scorer/requirements-dev.txt (line 2)) (2.21.0)
+Requirement already satisfied: httptools>=0.6.3 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 5)) (0.9.0)
+Requirement already satisfied: python-dotenv>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 5)) (1.2.4)
+Requirement already satisfied: uvloop>=0.15.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 5)) (0.23.0)
+Requirement already satisfied: watchfiles>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 5)) (1.3.0)
+Requirement already satisfied: websockets>=10.4 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/scorer/requirements.txt (line 5)) (17.4)
+[Pipeline] sh
++ PYTHONPATH=services/scorer pytest services/scorer/tests -q
+............                                                             [100%]
+12 passed in 0.25s
+[Pipeline] sh
++ PYTHONPATH=services/model_server pytest services/model_server/tests -q
+...                                                                      [100%]
+=============================== warnings summary ===============================
+../../../../opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10
+  /opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+../../../../opt/jenkins-venv/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /opt/jenkins-venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+3 passed, 2 warnings in 0.45s
+[Pipeline] sh
++ python -m pip install -r services/agenticops/requirements-dev.txt
+Collecting fastapi==0.115.6 (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 1))
+  Downloading fastapi-0.115.6-py3-none-any.whl.metadata (27 kB)
+Collecting cryptography==50.0.2 (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 2))
+  Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.4 kB)
+Collecting psycopg==3.2.3 (from psycopg[binary]==3.2.3->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 3))
+  Downloading psycopg-3.2.3-py3-none-any.whl.metadata (4.3 kB)
+Collecting pydantic==2.10.4 (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 4))
+  Downloading pydantic-2.10.4-py3-none-any.whl.metadata (29 kB)
+Collecting SQLAlchemy==2.0.36 (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 5))
+  Downloading SQLAlchemy-2.0.36-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.7 kB)
+Collecting uvicorn==0.34.0 (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 6))
+  Downloading uvicorn-0.34.0-py3-none-any.whl.metadata (6.5 kB)
+Requirement already satisfied: httpx==0.28.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/agenticops/requirements-dev.txt (line 2)) (0.28.1)
+Collecting pytest==8.3.4 (from -r services/agenticops/requirements-dev.txt (line 3))
+  Downloading pytest-8.3.4-py3-none-any.whl.metadata (7.5 kB)
+Collecting ruff==0.8.4 (from -r services/agenticops/requirements-dev.txt (line 4))
+  Downloading ruff-0.8.4-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (25 kB)
+Collecting starlette<0.42.0,>=0.40.0 (from fastapi==0.115.6->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 1))
+  Downloading starlette-0.41.3-py3-none-any.whl.metadata (6.0 kB)
+Requirement already satisfied: typing-extensions>=4.8.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.115.6->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: annotated-types>=0.6.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.10.4->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 4)) (0.8.0)
+Collecting pydantic-core==2.27.2 (from pydantic==2.10.4->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 4))
+  Downloading pydantic_core-2.27.2-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.6 kB)
+Collecting cffi>=2.0.0 (from cryptography==50.0.2->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 2))
+  Downloading cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+Requirement already satisfied: click>=7.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.34.0->uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 6)) (8.5.1)
+Requirement already satisfied: h11>=0.8 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.34.0->uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 6)) (0.16.0)
+Requirement already satisfied: anyio in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/agenticops/requirements-dev.txt (line 2)) (4.16.0)
+Requirement already satisfied: certifi in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/agenticops/requirements-dev.txt (line 2)) (2026.11.20)
+Requirement already satisfied: httpcore==1.* in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/agenticops/requirements-dev.txt (line 2)) (1.0.9)
+Requirement already satisfied: idna in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/agenticops/requirements-dev.txt (line 2)) (3.21)
+Requirement already satisfied: iniconfig in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==8.3.4->-r services/agenticops/requirements-dev.txt (line 3)) (2.3.1)
+Requirement already satisfied: packaging in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==8.3.4->-r services/agenticops/requirements-dev.txt (line 3)) (26.4)
+Requirement already satisfied: pluggy<2,>=1.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==8.3.4->-r services/agenticops/requirements-dev.txt (line 3)) (1.7.0)
+Collecting psycopg-binary==3.2.3 (from psycopg[binary]==3.2.3->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 3))
+  Downloading psycopg_binary-3.2.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.8 kB)
+Requirement already satisfied: httptools>=0.6.3 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 6)) (0.9.0)
+Requirement already satisfied: python-dotenv>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 6)) (1.2.4)
+Requirement already satisfied: pyyaml>=5.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 6)) (6.0.4)
+Requirement already satisfied: uvloop!=0.15.0,!=0.15.1,>=0.14.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 6)) (0.23.0)
+Requirement already satisfied: watchfiles>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 6)) (1.3.0)
+Requirement already satisfied: websockets>=10.4 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 6)) (17.4)
+Collecting pycparser (from cffi>=2.0.0->cryptography==50.0.2->-r /var/jenkins_home/workspace/scd-project-pipeline/services/agenticops/requirements.txt (line 2))
+  Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Downloading fastapi-0.115.6-py3-none-any.whl (94 kB)
+Downloading pydantic-2.10.4-py3-none-any.whl (431 kB)
+Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl (4.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.8/4.8 MB 4.3 MB/s eta 0:00:00
+Downloading psycopg-3.2.3-py3-none-any.whl (197 kB)
+Downloading SQLAlchemy-2.0.36-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 4.9 MB/s eta 0:00:00
+Downloading uvicorn-0.34.0-py3-none-any.whl (62 kB)
+Downloading pytest-8.3.4-py3-none-any.whl (343 kB)
+Downloading ruff-0.8.4-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (11.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.2/11.2 MB 4.6 MB/s eta 0:00:00
+Downloading psycopg_binary-3.2.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.2/4.2 MB 4.6 MB/s eta 0:00:00
+Downloading pydantic_core-2.27.2-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 5.0 MB/s eta 0:00:00
+Downloading starlette-0.41.3-py3-none-any.whl (73 kB)
+Downloading cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Installing collected packages: uvicorn, SQLAlchemy, ruff, pytest, pydantic-core, pycparser, psycopg-binary, psycopg, starlette, pydantic, cffi, fastapi, cryptography
+  Attempting uninstall: uvicorn
+    Found existing installation: uvicorn 0.38.0
+    Uninstalling uvicorn-0.38.0:
+      Successfully uninstalled uvicorn-0.38.0
+  Attempting uninstall: SQLAlchemy
+    Found existing installation: SQLAlchemy 2.0.44
+    Uninstalling SQLAlchemy-2.0.44:
+      Successfully uninstalled SQLAlchemy-2.0.44
+  Attempting uninstall: ruff
+    Found existing installation: ruff 0.14.7
+    Uninstalling ruff-0.14.7:
+      Successfully uninstalled ruff-0.14.7
+  Attempting uninstall: pytest
+    Found existing installation: pytest 9.0.1
+    Uninstalling pytest-9.0.1:
+      Successfully uninstalled pytest-9.0.1
+  Attempting uninstall: pydantic-core
+    Found existing installation: pydantic_core 2.41.5
+    Uninstalling pydantic_core-2.41.5:
+      Successfully uninstalled pydantic_core-2.41.5
+  Attempting uninstall: psycopg-binary
+    Found existing installation: psycopg-binary 3.2.13
+    Uninstalling psycopg-binary-3.2.13:
+      Successfully uninstalled psycopg-binary-3.2.13
+  Attempting uninstall: psycopg
+    Found existing installation: psycopg 3.2.13
+    Uninstalling psycopg-3.2.13:
+      Successfully uninstalled psycopg-3.2.13
+  Attempting uninstall: starlette
+    Found existing installation: starlette 1.10.0
+    Uninstalling starlette-1.10.0:
+      Successfully uninstalled starlette-1.10.0
+  Attempting uninstall: pydantic
+    Found existing installation: pydantic 2.12.5
+    Uninstalling pydantic-2.12.5:
+      Successfully uninstalled pydantic-2.12.5
+  Attempting uninstall: fastapi
+    Found existing installation: fastapi 0.165.0
+    Uninstalling fastapi-0.165.0:
+      Successfully uninstalled fastapi-0.165.0
+
+Successfully installed SQLAlchemy-2.0.36 cffi-2.1.1 cryptography-50.0.2 fastapi-0.115.6 psycopg-3.2.3 psycopg-binary-3.2.3 pycparser-3.12 pydantic-2.10.4 pydantic-core-2.27.2 pytest-8.3.4 ruff-0.8.4 starlette-0.41.3 uvicorn-0.34.0
+[Pipeline] sh
++ PYTHONPATH=services/agenticops pytest services/agenticops/tests -q
+.......                                                                  [100%]
+=============================== warnings summary ===============================
+../../../../opt/jenkins-venv/lib/python3.13/site-packages/starlette/testclient.py:40
+  /opt/jenkins-venv/lib/python3.13/site-packages/starlette/testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+7 passed, 1 warning in 0.83s
+[Pipeline] sh
++ python -m pip install -r services/critic/requirements-dev.txt
+Requirement already satisfied: fastapi==0.115.6 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 1)) (0.115.6)
+Requirement already satisfied: pydantic==2.10.4 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 2)) (2.10.4)
+Requirement already satisfied: uvicorn==0.34.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 3)) (0.34.0)
+Requirement already satisfied: httpx==0.28.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/critic/requirements-dev.txt (line 2)) (0.28.1)
+Requirement already satisfied: pytest==8.3.4 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/critic/requirements-dev.txt (line 3)) (8.3.4)
+Requirement already satisfied: ruff==0.8.4 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/critic/requirements-dev.txt (line 4)) (0.8.4)
+Requirement already satisfied: starlette<0.42.0,>=0.40.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.115.6->-r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 1)) (0.41.3)
+Requirement already satisfied: typing-extensions>=4.8.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.115.6->-r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: annotated-types>=0.6.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.10.4->-r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 2)) (0.8.0)
+Requirement already satisfied: pydantic-core==2.27.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.10.4->-r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 2)) (2.27.2)
+Requirement already satisfied: click>=7.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.34.0->uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 3)) (8.5.1)
+Requirement already satisfied: h11>=0.8 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.34.0->uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 3)) (0.16.0)
+Requirement already satisfied: anyio in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/critic/requirements-dev.txt (line 2)) (4.16.0)
+Requirement already satisfied: certifi in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/critic/requirements-dev.txt (line 2)) (2026.11.20)
+Requirement already satisfied: httpcore==1.* in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/critic/requirements-dev.txt (line 2)) (1.0.9)
+Requirement already satisfied: idna in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r services/critic/requirements-dev.txt (line 2)) (3.21)
+Requirement already satisfied: iniconfig in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==8.3.4->-r services/critic/requirements-dev.txt (line 3)) (2.3.1)
+Requirement already satisfied: packaging in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==8.3.4->-r services/critic/requirements-dev.txt (line 3)) (26.4)
+Requirement already satisfied: pluggy<2,>=1.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==8.3.4->-r services/critic/requirements-dev.txt (line 3)) (1.7.0)
+Requirement already satisfied: httptools>=0.6.3 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 3)) (0.9.0)
+Requirement already satisfied: python-dotenv>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 3)) (1.2.4)
+Requirement already satisfied: pyyaml>=5.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 3)) (6.0.4)
+Requirement already satisfied: uvloop!=0.15.0,!=0.15.1,>=0.14.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 3)) (0.23.0)
+Requirement already satisfied: watchfiles>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 3)) (1.3.0)
+Requirement already satisfied: websockets>=10.4 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.34.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/critic/requirements.txt (line 3)) (17.4)
+[Pipeline] sh
++ PYTHONPATH=services/critic pytest services/critic/tests -q
+....                                                                     [100%]
+=============================== warnings summary ===============================
+../../../../opt/jenkins-venv/lib/python3.13/site-packages/starlette/testclient.py:40
+  /opt/jenkins-venv/lib/python3.13/site-packages/starlette/testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+4 passed, 1 warning in 0.40s
+[Pipeline] sh
++ python -m pip install -r services/verdict/requirements.txt
+Collecting fastapi==0.165.0 (from -r services/verdict/requirements.txt (line 1))
+  Using cached fastapi-0.165.0-py3-none-any.whl.metadata (27 kB)
+Collecting pydantic==2.12.5 (from -r services/verdict/requirements.txt (line 2))
+  Using cached pydantic-2.12.5-py3-none-any.whl.metadata (90 kB)
+Requirement already satisfied: email-validator==2.3.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r services/verdict/requirements.txt (line 3)) (2.3.0)
+Collecting uvicorn==0.38.0 (from uvicorn[standard]==0.38.0->-r services/verdict/requirements.txt (line 4))
+  Using cached uvicorn-0.38.0-py3-none-any.whl.metadata (6.8 kB)
+Collecting starlette>=1.6.0 (from fastapi==0.165.0->-r services/verdict/requirements.txt (line 1))
+  Using cached starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+Requirement already satisfied: anyio>=4.1.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r services/verdict/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: typing-extensions>=4.8.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r services/verdict/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: typing-inspection>=0.4.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r services/verdict/requirements.txt (line 1)) (0.4.5)
+Requirement already satisfied: annotated-doc>=0.0.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r services/verdict/requirements.txt (line 1)) (0.0.7)
+Requirement already satisfied: opentelemetry-api>=1.44.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r services/verdict/requirements.txt (line 1)) (1.46.1)
+Requirement already satisfied: annotated-types>=0.6.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.12.5->-r services/verdict/requirements.txt (line 2)) (0.8.0)
+Collecting pydantic-core==2.41.5 (from pydantic==2.12.5->-r services/verdict/requirements.txt (line 2))
+  Using cached pydantic_core-2.41.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+Requirement already satisfied: dnspython>=2.0.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from email-validator==2.3.0->-r services/verdict/requirements.txt (line 3)) (2.9.2)
+Requirement already satisfied: idna>=2.0.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from email-validator==2.3.0->-r services/verdict/requirements.txt (line 3)) (3.21)
+Requirement already satisfied: click>=7.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r services/verdict/requirements.txt (line 4)) (8.5.1)
+Requirement already satisfied: h11>=0.8 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r services/verdict/requirements.txt (line 4)) (0.16.0)
+Requirement already satisfied: httptools>=0.6.3 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r services/verdict/requirements.txt (line 4)) (0.9.0)
+Requirement already satisfied: python-dotenv>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r services/verdict/requirements.txt (line 4)) (1.2.4)
+Requirement already satisfied: pyyaml>=5.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r services/verdict/requirements.txt (line 4)) (6.0.4)
+Requirement already satisfied: uvloop>=0.15.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r services/verdict/requirements.txt (line 4)) (0.23.0)
+Requirement already satisfied: watchfiles>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r services/verdict/requirements.txt (line 4)) (1.3.0)
+Requirement already satisfied: websockets>=10.4 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r services/verdict/requirements.txt (line 4)) (17.4)
+Using cached fastapi-0.165.0-py3-none-any.whl (159 kB)
+Using cached pydantic-2.12.5-py3-none-any.whl (463 kB)
+Using cached uvicorn-0.38.0-py3-none-any.whl (68 kB)
+Using cached pydantic_core-2.41.5-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+Using cached starlette-1.10.0-py3-none-any.whl (80 kB)
+Installing collected packages: uvicorn, pydantic-core, starlette, pydantic, fastapi
+  Attempting uninstall: uvicorn
+    Found existing installation: uvicorn 0.34.0
+    Uninstalling uvicorn-0.34.0:
+      Successfully uninstalled uvicorn-0.34.0
+  Attempting uninstall: pydantic-core
+    Found existing installation: pydantic_core 2.27.2
+    Uninstalling pydantic_core-2.27.2:
+      Successfully uninstalled pydantic_core-2.27.2
+  Attempting uninstall: starlette
+    Found existing installation: starlette 0.41.3
+    Uninstalling starlette-0.41.3:
+      Successfully uninstalled starlette-0.41.3
+  Attempting uninstall: pydantic
+    Found existing installation: pydantic 2.10.4
+    Uninstalling pydantic-2.10.4:
+      Successfully uninstalled pydantic-2.10.4
+  Attempting uninstall: fastapi
+    Found existing installation: fastapi 0.115.6
+    Uninstalling fastapi-0.115.6:
+      Successfully uninstalled fastapi-0.115.6
+
+Successfully installed fastapi-0.165.0 pydantic-2.12.5 pydantic-core-2.41.5 starlette-1.10.0 uvicorn-0.38.0
+[Pipeline] sh
++ PYTHONPATH=services/verdict:. pytest services/verdict/tests -q
+.                                                                        [100%]
+=============================== warnings summary ===============================
+../../../../opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10
+  /opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+1 passed, 1 warning in 0.28s
+[Pipeline] sh
++ python -m pip install -r services/validators/requirements-dev.txt
+Requirement already satisfied: fastapi==0.165.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 1)) (0.165.0)
+Requirement already satisfied: httpx==0.28.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 2)) (0.28.1)
+Requirement already satisfied: pydantic==2.12.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from -r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 3)) (2.12.5)
+Requirement already satisfied: uvicorn==0.38.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 4)) (0.38.0)
+Collecting pytest==9.0.1 (from -r services/validators/requirements-dev.txt (line 2))
+  Using cached pytest-9.0.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting ruff==0.14.7 (from -r services/validators/requirements-dev.txt (line 3))
+  Using cached ruff-0.14.7-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (25 kB)
+Requirement already satisfied: starlette>=1.6.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 1)) (1.10.0)
+Requirement already satisfied: anyio>=4.1.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: typing-extensions>=4.8.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: typing-inspection>=0.4.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 1)) (0.4.5)
+Requirement already satisfied: annotated-doc>=0.0.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 1)) (0.0.7)
+Requirement already satisfied: opentelemetry-api>=1.44.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from fastapi==0.165.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 1)) (1.46.1)
+Requirement already satisfied: certifi in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 2)) (2026.11.20)
+Requirement already satisfied: httpcore==1.* in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 2)) (1.0.9)
+Requirement already satisfied: idna in /opt/jenkins-venv/lib/python3.13/site-packages (from httpx==0.28.1->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 2)) (3.21)
+Requirement already satisfied: annotated-types>=0.6.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.12.5->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 3)) (0.8.0)
+Requirement already satisfied: pydantic-core==2.41.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from pydantic==2.12.5->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 3)) (2.41.5)
+Requirement already satisfied: click>=7.0 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 4)) (8.5.1)
+Requirement already satisfied: h11>=0.8 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn==0.38.0->uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 4)) (0.16.0)
+Requirement already satisfied: iniconfig>=1.0.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/validators/requirements-dev.txt (line 2)) (2.3.1)
+Requirement already satisfied: packaging>=22 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/validators/requirements-dev.txt (line 2)) (26.4)
+Requirement already satisfied: pluggy<2,>=1.5 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/validators/requirements-dev.txt (line 2)) (1.7.0)
+Requirement already satisfied: pygments>=2.7.2 in /opt/jenkins-venv/lib/python3.13/site-packages (from pytest==9.0.1->-r services/validators/requirements-dev.txt (line 2)) (2.21.0)
+Requirement already satisfied: httptools>=0.6.3 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 4)) (0.9.0)
+Requirement already satisfied: python-dotenv>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 4)) (1.2.4)
+Requirement already satisfied: pyyaml>=5.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 4)) (6.0.4)
+Requirement already satisfied: uvloop>=0.15.1 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 4)) (0.23.0)
+Requirement already satisfied: watchfiles>=0.13 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 4)) (1.3.0)
+Requirement already satisfied: websockets>=10.4 in /opt/jenkins-venv/lib/python3.13/site-packages (from uvicorn[standard]==0.38.0->-r /var/jenkins_home/workspace/scd-project-pipeline/services/validators/requirements.txt (line 4)) (17.4)
+Using cached pytest-9.0.1-py3-none-any.whl (373 kB)
+Using cached ruff-0.14.7-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (14.1 MB)
+Installing collected packages: ruff, pytest
+  Attempting uninstall: ruff
+    Found existing installation: ruff 0.8.4
+    Uninstalling ruff-0.8.4:
+      Successfully uninstalled ruff-0.8.4
+  Attempting uninstall: pytest
+    Found existing installation: pytest 8.3.4
+    Uninstalling pytest-8.3.4:
+      Successfully uninstalled pytest-8.3.4
+
+Successfully installed pytest-9.0.1 ruff-0.14.7
+[Pipeline] sh
++ PYTHONPATH=services/validators pytest services/validators/tests -q
+....                                                                     [100%]
+=============================== warnings summary ===============================
+../../../../opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10
+  /opt/jenkins-venv/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+4 passed, 1 warning in 0.38s
+[Pipeline] sh
++ PYTHONPATH=. pytest jobs/finetune/tests eval/tests scripts/tests services/ui/tests -q
+........................                                                 [100%]
+24 passed in 0.14s
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Build)
+[Pipeline] sh
++ docker build -t idea-validator/api:e2a261045d4785287111cabeda47ea8ebbb92ea3 services/api
+/var/jenkins_home/workspace/scd-project-pipeline@tmp/durable-81a6606a/script.sh.copy: 1: docker: not found
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Manifest validation)
+Stage "Manifest validation" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Publish images)
+Stage "Publish images" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Deploy test)
+Stage "Deploy test" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Nightly retrieval evaluation)
+Stage "Nightly retrieval evaluation" skipped due to earlier failure(s)
+[Pipeline] getContext
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Declarative: Post Actions)
+[Pipeline] echo
+Check the failed stage and test-cluster rollout status.
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // withEnv
+[Pipeline] }
+[Pipeline] // withEnv
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+ERROR: script returned exit code 127
+Finished: FAILURE

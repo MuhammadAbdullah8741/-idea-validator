@@ -1,0 +1,77 @@
+﻿Started by user unknown or anonymous
+[Pipeline] Start of Pipeline
+[Pipeline] node
+Running on Jenkins in /var/jenkins_home/workspace/scd-project-validation
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Checkout main)
+[Pipeline] git
+The recommended git tool is: NONE
+No credentials specified
+Cloning the remote Git repository
+Cloning repository https://github.com/MuhammadAbdullah8741/-idea-validator.git
+ > git init /var/jenkins_home/workspace/scd-project-validation # timeout=10
+Fetching upstream changes from https://github.com/MuhammadAbdullah8741/-idea-validator.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+ > git fetch --tags --force --progress -- https://github.com/MuhammadAbdullah8741/-idea-validator.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git config remote.origin.url https://github.com/MuhammadAbdullah8741/-idea-validator.git # timeout=10
+ > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision e2a261045d4785287111cabeda47ea8ebbb92ea3 (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f e2a261045d4785287111cabeda47ea8ebbb92ea3 # timeout=10
+ > git branch -a -v --no-abbrev # timeout=10
+ > git checkout -b main e2a261045d4785287111cabeda47ea8ebbb92ea3 # timeout=10
+Commit message: "Merge pull request #22 from MuhammadAbdullah8741/docs/resolve-readme-conflict"
+First time build. Skipping changelog.
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Evaluation and utility tests)
+[Pipeline] sh
++ python -m pytest eval/tests jobs/finetune/tests scripts/tests services/ui/tests -q
+........................                                                 [100%]
+24 passed in 0.15s
+[Pipeline] sh
++ python -m eval.validate_human_review eval
+{
+  "verdict_cases": 12,
+  "verdict_labels": {
+    "GO": 3,
+    "PIVOT": 3,
+    "NO-GO": 3,
+    "INSUFFICIENT_EVIDENCE": 3
+  },
+  "queries": 20,
+  "results": 100,
+  "relevance_labels": {
+    "No": 93,
+    "Yes": 6,
+    "Unsure": 1
+  },
+  "hit_rate_at_5": 0.2,
+  "mean_reciprocal_rank": 0.15,
+  "precision_at_5": 0.06,
+  "synthetic_verdict_evidence": true
+}
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Manifest validation)
+[Pipeline] sh
++ kubectl kustomize k8s/base
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Docker access)
+[Pipeline] sh
++ docker version --format client={{.Client.Version}} server={{.Server.Version}}
+client=26.1.5+dfsg1 server=29.8.0
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+Finished: SUCCESS

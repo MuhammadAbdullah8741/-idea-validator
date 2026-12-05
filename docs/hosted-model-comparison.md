@@ -17,13 +17,13 @@ The combined report is `artifacts/evaluation.json`; hosted detail is in
 Google lists free input and output tokens for Gemini 3.5 Flash-Lite within
 free-tier limits and lists Pakistan as an available region. The free tier may
 use submitted content to improve Google's products. This held-out dataset has
-public-source cards and empty profile objects. The API cannot confirm the
-account billing tier in each response. The hosted run used 5,549 input and
-1,181 output tokens. Its cost is zero **if** the account is on the free tier.
-At published standard paid rates, the estimate is $0.004617 total or $0.000420
-per score for the 11 measured cases. One successful preliminary probe is
-excluded from that estimate. Check AI Studio usage and billing before claiming
-actual zero cost.
+public-source cards and empty profile objects. The team confirms that it used
+the free API tier. The hosted run used 5,549 input and 1,181 output tokens;
+its reported API cost is $0 per score within the free quota. At the published
+standard paid rates used for comparison, the same 11 calls would be an
+estimated $0.004617 total or $0.000420 per score. That paid-rate figure is
+not an actual bill. One successful preliminary probe is excluded from the
+estimate.
 
 The hosted model's score error was lower than the local adapter's, but only
 four of eleven outputs cited supplied evidence IDs correctly. The scorer now
