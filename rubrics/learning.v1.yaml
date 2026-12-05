@@ -1,0 +1,26 @@
+dimension: learning
+version: 1
+scale: 0-5
+anchors:
+  5: The project develops several target skills and demonstrates an impressive complete system.
+  4: It develops useful new skills and produces a strong portfolio artifact.
+  3: It reinforces useful skills with some new learning.
+  2: Learning is narrow or mostly repeats existing work.
+  1: It offers little skill development or portfolio evidence.
+  0: It conflicts with the student's learning goals.
+features: [new_skill_count, target_skill_match, portfolio_components]
+output_schema: [score, confidence, evidence_ids, reason]
+# Illustrative rubric fixtures. The IDs refer only to the sample text below.
+examples:
+  - input: "The student wants backend experience and the entire deliverable is a static poster."
+    expected: {score: 0, evidence_ids: ["fixture_learning_0#c0"]}
+  - input: "Changing a site's colours repeats familiar work with little demonstrable output."
+    expected: {score: 1, evidence_ids: ["fixture_learning_1#c0"]}
+  - input: "A familiar CRUD form adds practice with just one new widget."
+    expected: {score: 2, evidence_ids: ["fixture_learning_2#c0"]}
+  - input: "The team applies familiar SQL and learns migrations."
+    expected: {score: 3, evidence_ids: ["fixture_learning_3#c0"]}
+  - input: "The student learns indexing and deploys a searchable portfolio demo."
+    expected: {score: 4, evidence_ids: ["fixture_learning_4#c0"]}
+  - input: "The student builds and demonstrates retrieval, evaluation and deployment against three stated learning goals."
+    expected: {score: 5, evidence_ids: ["fixture_learning_5#c0"]}

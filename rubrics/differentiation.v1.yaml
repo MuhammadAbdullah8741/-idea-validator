@@ -1,0 +1,26 @@
+dimension: differentiation
+version: 1
+scale: 0-5
+anchors:
+  5: Multiple sources support a clear important gap ignored by current products.
+  4: A specific gap is supported by evidence and difficult to dismiss as cosmetic.
+  3: The idea has a meaningful focus but some features overlap alternatives.
+  2: Differentiation is mostly positioning or a minor feature.
+  1: The proposal is a renamed version of an existing workflow.
+  0: No supported difference from an existing product is present.
+features: [gap_count, unique_feature_count, direct_duplicate_count]
+output_schema: [score, confidence, evidence_ids, reason]
+# Illustrative rubric fixtures. The IDs refer only to the sample text below.
+examples:
+  - input: "The proposed planner duplicates the incumbent's inputs and outputs."
+    expected: {score: 0, evidence_ids: ["fixture_differentiation_0#c0"]}
+  - input: "The same workflow is renamed from study circles to study squads."
+    expected: {score: 1, evidence_ids: ["fixture_differentiation_1#c0"]}
+  - input: "A new colour filter leaves the booking workflow unchanged."
+    expected: {score: 2, evidence_ids: ["fixture_differentiation_2#c0"]}
+  - input: "Course-specific matching adds value although scheduling overlaps existing apps."
+    expected: {score: 3, evidence_ids: ["fixture_differentiation_3#c0"]}
+  - input: "Club organisers document a need for anonymous matching that current tools cannot provide."
+    expected: {score: 4, evidence_ids: ["fixture_differentiation_4#c0"]}
+  - input: "Three independent accessibility offices describe an unmet offline matching need and existing products require continuous connectivity."
+    expected: {score: 5, evidence_ids: ["fixture_differentiation_5#c0"]}

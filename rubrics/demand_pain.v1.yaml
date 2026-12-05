@@ -1,0 +1,34 @@
+dimension: demand_pain
+version: 1
+scale: 0-5
+anchors:
+  5: Five or more independent sources on two or more platforms show the same strong recurring problem and recent growth.
+  4: Several independent sources show a recurring problem with meaningful impact.
+  3: Two or three sources show the problem, but growth or severity is uncertain.
+  2: A small number of weak or indirect mentions show the problem.
+  1: One weak, old, or poorly matched mention exists.
+  0: No relevant evidence of the problem exists.
+features:
+  - n_sources
+  - n_platforms
+  - complaint_count
+  - trend_growth
+output_schema:
+  - score
+  - confidence
+  - evidence_ids
+  - reason
+# Illustrative rubric fixtures. The IDs refer only to the sample text below.
+examples:
+  - input: "The retrieved posts discuss exam dates. None mentions finding a study partner."
+    expected: {score: 0, evidence_ids: ["fixture_demand_pain_0#c0"]}
+  - input: "One three-year-old comment vaguely asks for a study buddy."
+    expected: {score: 1, evidence_ids: ["fixture_demand_pain_1#c0"]}
+  - input: "Two posts mention awkward scheduling in passing without describing a missed meeting."
+    expected: {score: 2, evidence_ids: ["fixture_demand_pain_2#c0"]}
+  - input: "Three students describe abandoned study sessions. The frequency is unknown."
+    expected: {score: 3, evidence_ids: ["fixture_demand_pain_3#c0"]}
+  - input: "Four independent clubs describe losing an hour each week reconciling schedules."
+    expected: {score: 4, evidence_ids: ["fixture_demand_pain_4#c0"]}
+  - input: "Six independent organisers on two platforms report repeated cancellations. Monthly reports doubled over six months."
+    expected: {score: 5, evidence_ids: ["fixture_demand_pain_5#c0"]}

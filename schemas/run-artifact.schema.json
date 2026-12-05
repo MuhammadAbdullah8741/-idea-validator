@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://idea-validator.local/schemas/run-artifact.schema.json",
+  "title": "Encrypted Run Artifact Input",
+  "type": "object",
+  "required": [
+    "artifact_id",
+    "run_id",
+    "workflow",
+    "workflow_version",
+    "schema_version",
+    "input_payload",
+    "output_payload",
+    "config_versions"
+  ],
+  "properties": {
+    "artifact_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{2,149}$"},
+    "run_id": {"type": "string", "minLength": 1, "maxLength": 100},
+    "workflow": {"type": "string", "minLength": 1, "maxLength": 100},
+    "workflow_version": {"type": "string", "minLength": 1, "maxLength": 100},
+    "schema_version": {"const": "run-artifact@v1"},
+    "input_payload": {"type": "object"},
+    "output_payload": {"type": "object"},
+    "config_versions": {
+      "type": "object",
+      "additionalProperties": {"type": "string"}
+    },
+    "source_commit": {"type": ["string", "null"], "maxLength": 100}
+  },
+  "additionalProperties": false
+}
