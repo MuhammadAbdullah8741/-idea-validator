@@ -1,0 +1,58 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: orchestrator
+  namespace: idea-validator
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: orchestrator
+  template:
+    metadata:
+      labels:
+        app: orchestrator
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+      containers:
+        - name: orchestrator
+          image: idea-validator/orchestrator:dev
+          ports:
+            - containerPort: 8004
+          env:
+            - name: KB_URL
+              value: http://kb:8002
+            - name: ANALYST_URL
+              value: http://analyst:8003
+            - name: VALIDATORS_URL
+              value: http://validators:8005
+            - name: AGENTICOPS_URL
+              value: http://agenticops:8009
+            - name: AGENTICOPS_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: platform-secrets
+                  key: AGENTICOPS_TOKEN
+            - name: CRITIC_URL
+              value: http://critic:8010
+          readinessProbe:
+            httpGet: {path: /ready, port: 8004}
+          livenessProbe:
+            httpGet: {path: /health, port: 8004}
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+            limits: {cpu: 500m, memory: 256Mi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: orchestrator
+  namespace: idea-validator
+spec:
+  selector:
+    app: orchestrator
+  ports:
+    - port: 8004
+      targetPort: 8004
