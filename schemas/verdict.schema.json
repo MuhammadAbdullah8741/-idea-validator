@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://idea-validator.local/schemas/verdict.schema.json",
+  "title": "Verdict",
+  "type": "object",
+  "required": ["idea_id", "version", "run_id", "verdict", "stability", "score", "confidence", "gates", "weights", "thresholds", "scores"],
+  "properties": {
+    "idea_id": { "type": "string" },
+    "version": { "type": "integer", "minimum": 1 },
+    "run_id": { "type": "string" },
+    "verdict": { "enum": ["GO", "PIVOT", "NO-GO", "INSUFFICIENT_EVIDENCE"] },
+    "stability": { "enum": ["STABLE", "BORDERLINE"] },
+    "score": { "type": "number", "minimum": 0, "maximum": 100 },
+    "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+    "gates": { "type": "object" },
+    "weights": { "type": "object" },
+    "thresholds": { "type": "object" },
+    "scores": { "type": "array", "minItems": 6, "maxItems": 6 }
+  },
+  "additionalProperties": true
+}
+

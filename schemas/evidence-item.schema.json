@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://idea-validator.local/schemas/evidence-item.schema.json",
+  "title": "Evidence Item",
+  "type": "object",
+  "required": ["evidence_id", "card_id", "quote", "source", "url", "score"],
+  "properties": {
+    "evidence_id": { "type": "string", "pattern": "^.+#c[0-9]+$" },
+    "card_id": { "type": "string" },
+    "quote": { "type": "string" },
+    "source": { "type": "string" },
+    "url": { "type": "string", "format": "uri" },
+    "published_at": { "type": ["string", "null"], "format": "date-time" },
+    "niche_tags": { "type": "array", "items": { "type": "string" } },
+    "score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "keyword_score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "vector_score": { "type": "number", "minimum": 0, "maximum": 1 }
+  },
+  "additionalProperties": false
+}
+

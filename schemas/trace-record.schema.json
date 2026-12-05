@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://idea-validator.local/schemas/trace-record.schema.json",
+  "title": "Trace Record",
+  "type": "object",
+  "required": ["run_id", "step_id", "agent", "kind", "cost_usd", "latency_ms", "retries", "ts"],
+  "properties": {
+    "run_id": {"type": "string"},
+    "step_id": {"type": "integer", "minimum": 1},
+    "parent_step": {"type": ["integer", "null"]},
+    "agent": {"type": "string"},
+    "kind": {"enum": ["tool_call", "decision", "approval", "error"]},
+    "tool": {"type": ["string", "null"]},
+    "input_summary": {"type": "string"},
+    "output_summary": {"type": "string"},
+    "cost_usd": {"type": "number", "minimum": 0},
+    "latency_ms": {"type": "integer", "minimum": 0},
+    "retries": {"type": "integer", "minimum": 0},
+    "cache_hit": {"type": "boolean"},
+    "error": {"type": ["string", "null"]},
+    "ts": {"type": "string", "format": "date-time"}
+  },
+  "additionalProperties": false
+}
+

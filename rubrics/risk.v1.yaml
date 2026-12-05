@@ -1,0 +1,27 @@
+dimension: risk
+version: 1
+scale: 0-5
+anchors:
+  5: No material legal, privacy, safety, or platform dependency is evident.
+  4: Risks are minor and have clear mitigations.
+  3: One meaningful risk needs active mitigation.
+  2: Several serious risks or dependencies remain unresolved.
+  1: A probable legal, privacy, or safety blocker exists.
+  0: A confirmed blocker makes the project unacceptable.
+features: [risk_signal_count, legal_blocker, privacy_blocker, platform_dependency]
+output_schema: [score, confidence, evidence_ids, reason]
+# Illustrative rubric fixtures. The IDs refer only to the sample text below.
+examples:
+  - input: "Required campus records are explicitly denied for this use and the design depends on them."
+    expected: {score: 0, evidence_ids: ["fixture_risk_0#c0"]}
+  - input: "The design requires identifiable attendance records and permission appears unlikely."
+    expected: {score: 1, evidence_ids: ["fixture_risk_1#c0"]}
+  - input: "Consent, retention and dependence on a single provider all remain unresolved."
+    expected: {score: 2, evidence_ids: ["fixture_risk_2#c0"]}
+  - input: "A third-party feed can disappear and the team still needs a fallback."
+    expected: {score: 3, evidence_ids: ["fixture_risk_3#c0"]}
+  - input: "A feed outage is possible and a tested cached mode covers it."
+    expected: {score: 4, evidence_ids: ["fixture_risk_4#c0"]}
+  - input: "The offline planner processes only synthetic timetables and has no external service dependency."
+    expected: {score: 5, evidence_ids: ["fixture_risk_5#c0"]}
+

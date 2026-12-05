@@ -1,0 +1,27 @@
+dimension: competition
+version: 1
+scale: 0-5
+anchors:
+  5: No strong direct competitor appears in the evidence and alternatives are weak.
+  4: Few direct competitors exist and each leaves a material gap.
+  3: Several competitors exist but room remains for a focused segment.
+  2: The market is crowded and the proposed entry point is weak.
+  1: Strong established competitors cover nearly all core features.
+  0: An existing product provides the same core workflow to the same user.
+features: [competitor_count, direct_duplicate_count, source_count]
+output_schema: [score, confidence, evidence_ids, reason]
+# Illustrative rubric fixtures. The IDs refer only to the sample text below.
+examples:
+  - input: "An incumbent already matches classmates by course and free time for this same campus."
+    expected: {score: 0, evidence_ids: ["fixture_competition_0#c0"]}
+  - input: "Two established campus apps include matching and reminders. Only the colour scheme differs."
+    expected: {score: 1, evidence_ids: ["fixture_competition_1#c0"]}
+  - input: "Eight scheduling tools serve this market. The proposed invite link saves one click."
+    expected: {score: 2, evidence_ids: ["fixture_competition_2#c0"]}
+  - input: "Four booking apps serve large departments. Small student clubs still schedule by hand."
+    expected: {score: 3, evidence_ids: ["fixture_competition_3#c0"]}
+  - input: "Two paid alternatives require staff accounts. Neither lets student clubs self-register."
+    expected: {score: 4, evidence_ids: ["fixture_competition_4#c0"]}
+  - input: "A search across three catalogues finds only paper sign-up sheets for shared lab shifts."
+    expected: {score: 5, evidence_ids: ["fixture_competition_5#c0"]}
+

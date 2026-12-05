@@ -1,0 +1,27 @@
+dimension: feasibility
+version: 1
+scale: 0-5
+anchors:
+  5: Estimated effort is well below available capacity and required skills are present.
+  4: The work fits with reasonable margin and only small learning gaps.
+  3: The work fits but has little schedule margin or several skill gaps.
+  2: Delivery requires aggressive scope reduction.
+  1: Estimated effort substantially exceeds capacity.
+  0: The idea cannot be implemented with the stated time or compute.
+features: [estimated_hours, available_hours, skill_match, compute_fit]
+output_schema: [score, confidence, evidence_ids, reason]
+# Illustrative rubric fixtures. The IDs refer only to the sample text below.
+examples:
+  - input: "The mandatory GPU workload cannot run on the team's laptop and remote compute is unavailable."
+    expected: {score: 0, evidence_ids: ["fixture_feasibility_0#c0"]}
+  - input: "A 300-hour build must fit an 80-hour semester budget."
+    expected: {score: 1, evidence_ids: ["fixture_feasibility_1#c0"]}
+  - input: "The 150-hour plan fits a 100-hour budget only if live chat and mobile support are removed."
+    expected: {score: 2, evidence_ids: ["fixture_feasibility_2#c0"]}
+  - input: "A 94-hour plan fits 100 hours but includes an unfamiliar deployment stack."
+    expected: {score: 3, evidence_ids: ["fixture_feasibility_3#c0"]}
+  - input: "An 80-hour prototype fits 120 hours and requires one new library."
+    expected: {score: 4, evidence_ids: ["fixture_feasibility_4#c0"]}
+  - input: "A 45-hour prototype fits 160 hours and both members have shipped the same stack."
+    expected: {score: 5, evidence_ids: ["fixture_feasibility_5#c0"]}
+
