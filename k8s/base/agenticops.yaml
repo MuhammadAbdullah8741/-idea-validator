@@ -1,0 +1,53 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: agenticops
+  namespace: idea-validator
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: agenticops}
+  template:
+    metadata:
+      labels: {app: agenticops}
+    spec:
+      securityContext: {runAsNonRoot: true, runAsUser: 10001}
+      containers:
+        - name: agenticops
+          image: idea-validator/agenticops:dev
+          ports: [{containerPort: 8009}]
+          env:
+            - name: AGENTICOPS_DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: platform-secrets
+                  key: DATABASE_URL
+            - name: AGENTICOPS_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: platform-secrets
+                  key: AGENTICOPS_TOKEN
+            - name: ARTIFACT_ENCRYPTION_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: platform-secrets
+                  key: ARTIFACT_ENCRYPTION_KEY
+            - {name: ALERT_ERROR_RATE, value: "0.05"}
+            - {name: ALERT_AVG_LATENCY_MS, value: "5000"}
+            - {name: ALERT_TOTAL_COST_USD, value: "10"}
+          readinessProbe:
+            httpGet: {path: /ready, port: 8009}
+          livenessProbe:
+            httpGet: {path: /health, port: 8009}
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+            limits: {cpu: 500m, memory: 512Mi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: agenticops
+  namespace: idea-validator
+spec:
+  selector: {app: agenticops}
+  ports: [{port: 8009, targetPort: 8009}]

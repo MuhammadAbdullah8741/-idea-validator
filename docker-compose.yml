@@ -1,0 +1,228 @@
+services:
+  api:
+    build: ./services/api
+    environment:
+      APP_ENV: development
+      T_GO: ${T_GO:-70}
+      T_NO: ${T_NO:-50}
+      FLOOR: ${FLOOR:-1.5}
+      MINIMUM_CONFIDENCE: ${MINIMUM_CONFIDENCE:-0.5}
+      DATABASE_URL: postgresql://idea_validator:idea_validator@postgres:5432/idea_validator
+      REDIS_URL: redis://redis:6379/0
+      TOOL_LAYER_URL: http://tool-layer:8001
+      KB_URL: http://kb:8002
+      ORCHESTRATOR_URL: http://orchestrator:8004
+      VALIDATORS_URL: http://validators:8005
+      AGENTICOPS_URL: http://agenticops:8009
+      AGENTICOPS_TOKEN: ${AGENTICOPS_TOKEN:-}
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+      tool-layer:
+        condition: service_started
+      kb:
+        condition: service_started
+      orchestrator:
+        condition: service_started
+      validators:
+        condition: service_started
+
+  kb:
+    build: ./services/kb
+    environment:
+      KB_DATABASE_URL: postgresql://idea_validator:idea_validator@postgres:5432/idea_validator
+    ports:
+      - "8002:8002"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  analyst:
+    build: ./services/analyst
+    environment:
+      KB_URL: http://kb:8002
+    ports:
+      - "8003:8003"
+    depends_on:
+      - kb
+
+  orchestrator:
+    build: ./services/orchestrator
+    environment:
+      KB_URL: http://kb:8002
+      ANALYST_URL: http://analyst:8003
+      VALIDATORS_URL: http://validators:8005
+      CRITIC_URL: http://critic:8010
+      AGENTICOPS_URL: http://agenticops:8009
+      AGENTICOPS_TOKEN: ${AGENTICOPS_TOKEN:-}
+    ports:
+      - "8004:8004"
+    depends_on:
+      - kb
+      - analyst
+      - validators
+      - critic
+
+  validators:
+    build: ./services/validators
+    environment:
+      KB_URL: http://kb:8002
+      SCORER_URL: http://scorer:8006
+      VERDICT_URL: http://verdict:8007
+      AGENTICOPS_URL: http://agenticops:8009
+    ports:
+      - "8005:8005"
+    depends_on:
+      - kb
+      - scorer
+      - verdict
+
+  scorer:
+    build:
+      context: .
+      dockerfile: services/scorer/Dockerfile
+    environment:
+      RUBRICS_DIR: /app/rubrics
+      FINE_TUNED_MODEL_URL: ${FINE_TUNED_MODEL_URL:-}
+      HOSTED_FALLBACK_ENABLED: ${HOSTED_FALLBACK_ENABLED:-false}
+      GEMINI_FALLBACK_MODEL: ${GEMINI_FALLBACK_MODEL:-gemini-3.5-flash-lite}
+      HOSTED_FALLBACK_URL: http://tool-layer:8001/hosted/gemini/generate
+      HOSTED_FALLBACK_TOKEN: ${HOSTED_FALLBACK_TOKEN:-}
+    ports:
+      - "8006:8006"
+
+  model-server:
+    build:
+      context: .
+      dockerfile: services/model_server/Dockerfile
+    profiles: ["gpu"]
+    environment:
+      MODEL_PATH: /models/scorer-qlora
+    volumes:
+      - ./artifacts/scorer-qlora:/models/scorer-qlora:ro
+    ports:
+      - "8008:8008"
+
+  verdict:
+    build:
+      context: .
+      dockerfile: services/verdict/Dockerfile
+    environment:
+      T_GO: ${T_GO:-70}
+      T_NO: ${T_NO:-50}
+      FLOOR: ${FLOOR:-1.5}
+      MINIMUM_CONFIDENCE: ${MINIMUM_CONFIDENCE:-0.5}
+    ports:
+      - "8007:8007"
+
+  agenticops:
+    build: ./services/agenticops
+    environment:
+      AGENTICOPS_DATABASE_URL: postgresql://idea_validator:idea_validator@postgres:5432/idea_validator
+      AGENTICOPS_TOKEN: ${AGENTICOPS_TOKEN:-}
+      ARTIFACT_ENCRYPTION_KEY: ${ARTIFACT_ENCRYPTION_KEY:-}
+      ALERT_ERROR_RATE: ${ALERT_ERROR_RATE:-0.05}
+      ALERT_AVG_LATENCY_MS: ${ALERT_AVG_LATENCY_MS:-5000}
+      ALERT_TOTAL_COST_USD: ${ALERT_TOTAL_COST_USD:-10}
+    ports:
+      - "8009:8009"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  critic:
+    build: ./services/critic
+    ports:
+      - "8010:8010"
+
+  tool-layer:
+    build: ./services/tool_layer
+    environment:
+      TOOL_ALLOWED_DOMAINS: hacker-news.firebaseio.com,api.github.com,www.reddit.com,oauth.reddit.com,api.producthunt.com,dev.to,api.stackexchange.com
+      TOOL_REQUESTS_PER_MINUTE: 60
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+      REDDIT_CLIENT_ID: ${REDDIT_CLIENT_ID:-}
+      REDDIT_CLIENT_SECRET: ${REDDIT_CLIENT_SECRET:-}
+      SOURCE_USER_AGENT: ${SOURCE_USER_AGENT:-web:fast.idea-validator:0.1}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_FALLBACK_MODEL: ${GEMINI_FALLBACK_MODEL:-gemini-3.5-flash-lite}
+      HOSTED_FALLBACK_TOKEN: ${HOSTED_FALLBACK_TOKEN:-}
+    ports:
+      - "8001:8001"
+
+  scout-hn:
+    build: ./services/scouts
+    profiles: ["jobs"]
+    command: ["scouts.hackernews", "--tool-layer", "http://tool-layer:8001", "--ingest-url", "http://kb:8002", "--limit", "25"]
+    depends_on:
+      - tool-layer
+      - kb
+
+  scout-github:
+    build: ./services/scouts
+    profiles: ["jobs"]
+    command: ["scouts.github", "--tool-layer", "http://tool-layer:8001", "--ingest-url", "http://kb:8002", "--limit", "25"]
+    depends_on:
+      - tool-layer
+      - kb
+
+  scout-reddit:
+    build: ./services/scouts
+    profiles: ["jobs"]
+    command: ["scouts.reddit", "--tool-layer", "http://tool-layer:8001", "--ingest-url", "http://kb:8002", "--limit", "25"]
+    depends_on:
+      - tool-layer
+      - kb
+
+  scout-devto:
+    build: ./services/scouts
+    profiles: ["jobs"]
+    command: ["scouts.devto", "--tool-layer", "http://tool-layer:8001", "--ingest-url", "http://kb:8002", "--tag", "showdev", "--limit", "25"]
+    depends_on:
+      - tool-layer
+      - kb
+
+  scout-stackexchange:
+    build: ./services/scouts
+    profiles: ["jobs"]
+    command: ["scouts.stackexchange", "--tool-layer", "http://tool-layer:8001", "--ingest-url", "http://kb:8002", "--site", "softwareengineering", "--limit", "25"]
+    depends_on:
+      - tool-layer
+      - kb
+
+  ui:
+    build: ./services/ui
+    environment:
+      API_URL: /api
+    ports:
+      - "3000:80"
+    depends_on:
+      - api
+
+  postgres:
+    image: postgres:17.6-alpine
+    environment:
+      POSTGRES_USER: idea_validator
+      POSTGRES_PASSWORD: idea_validator
+      POSTGRES_DB: idea_validator
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U idea_validator"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:8.2.2-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis-data:/data
+
+volumes:
+  postgres-data:
+  redis-data:

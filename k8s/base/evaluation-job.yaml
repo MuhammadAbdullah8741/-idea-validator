@@ -1,0 +1,21 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: platform-evaluation
+  namespace: idea-validator
+spec:
+  backoffLimit: 1
+  template:
+    spec:
+      restartPolicy: Never
+      securityContext: {runAsNonRoot: true, runAsUser: 10001}
+      containers:
+        - name: evaluation
+          image: idea-validator/evaluation:dev
+          env:
+            - {name: API_URL, value: "http://api:8000"}
+            - {name: KB_URL, value: "http://kb:8002"}
+            - {name: AGENTICOPS_URL, value: "http://agenticops:8009"}
+          resources:
+            requests: {cpu: 50m, memory: 64Mi}
+            limits: {cpu: 250m, memory: 128Mi}

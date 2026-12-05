@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Evidence-backed project idea validation" />
+    <title>Idea Validator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#">Idea Validator</a>
+      <div class="api-state" id="api-state"><span></span> Checking API</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Evidence before enthusiasm</p>
+          <h1>Know whether your next project is worth building.</h1>
+          <p class="hero-copy">
+            Score an idea against demand, competition, differentiation, feasibility,
+            risk, and learning value. The final decision comes from transparent rules,
+            never from a model's guess.
+          </p>
+        </div>
+        <div class="principle">
+          <p>Decision rule</p>
+          <strong>Evidence → Scores → Deterministic verdict</strong>
+        </div>
+      </section>
+
+      <nav class="tabs" aria-label="Workspace">
+        <button class="tab" data-tab="profile" type="button">Profile</button>
+        <button class="tab active" data-tab="validate" type="button">Validate idea</button>
+        <button class="tab" data-tab="discover" type="button">Discover ideas</button>
+        <button class="tab" data-tab="history" type="button">History and compare</button>
+      </nav>
+
+      <section id="profile-workspace" hidden>
+        <div class="profile-layout">
+          <form id="auth-form" class="panel form-panel">
+            <p class="step">Account</p><h2>Sign up or log in</h2>
+            <label>Email<input id="auth-email" type="email" value="student@example.com" required /></label>
+            <label>Password<input id="auth-password" type="password" minlength="8" value="student-pass-123" required /></label>
+            <div class="button-row">
+              <button class="primary" id="login-button" type="submit">Log in</button>
+              <button class="secondary-button" id="register-button" type="button">Create account</button>
+            </div>
+            <p class="form-error" id="auth-message" role="status"></p>
+          </form>
+          <form id="profile-form" class="panel form-panel">
+            <p class="step">Saved build constraints</p><h2>Your project profile</h2>
+            <div class="grid two">
+              <label>Skills<input id="profile-skills" value="python, react" /></label>
+              <label>Interests<input id="profile-interests" value="education, productivity" /></label>
+            </div>
+            <div class="grid three">
+              <label>Hours per week<input id="profile-hours" type="number" min="1" value="10" /></label>
+              <label>Weeks available<input id="profile-weeks" type="number" min="1" value="12" /></label>
+              <label>Team size<input id="profile-team" type="number" min="1" value="2" /></label>
+            </div>
+            <div class="grid two">
+              <label>Goal<select id="profile-goal"><option value="course_project">Course project</option><option value="portfolio">Portfolio</option><option value="startup">Startup</option></select></label>
+              <label>Compute<select id="profile-compute"><option value="laptop">Laptop</option><option value="free_gpu">Free GPU</option><option value="paid">Paid compute</option></select></label>
+            </div>
+            <button class="primary" type="submit">Save profile and apply to forms</button>
+            <p class="form-error" id="profile-message" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="workspace" id="validate-workspace">
+        <form id="validation-form" class="panel form-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="step">Validation request</p>
+              <h2>Describe the idea and your constraints</h2>
+            </div>
+            <span class="badge">Evidence backed</span>
+          </div>
+
+          <label>
+            Idea title
+            <input id="title" value="Campus study group matcher" required minlength="3" />
+          </label>
+          <label>
+            What will it do?
+            <textarea id="description" required minlength="10">A web application that matches university students into study groups based on course, schedule, goals, and preferred learning style.</textarea>
+          </label>
+
+          <div class="section-title">
+            <h3>Your build profile</h3>
+            <p>Feasibility changes when your available capacity changes.</p>
+          </div>
+          <div class="grid three">
+            <label>Hours per week<input id="hours" type="number" min="1" value="10" /></label>
+            <label>Weeks available<input id="weeks" type="number" min="1" value="12" /></label>
+            <label>Team size<input id="team" type="number" min="1" value="2" /></label>
+          </div>
+          <div class="grid two">
+            <label>
+              Goal
+              <select id="goal">
+                <option value="course_project">Course project</option>
+                <option value="portfolio">Portfolio</option>
+                <option value="startup">Startup</option>
+              </select>
+            </label>
+            <label>Estimated build hours<input id="estimated-hours" type="number" min="0" value="180" /></label>
+          </div>
+
+          <div class="section-title">
+            <h3>Evidence gates</h3>
+            <p>A real scorer will populate these from the knowledge base.</p>
+          </div>
+          <div class="grid two">
+            <label>Independent sources<input id="sources" type="number" min="0" value="5" /></label>
+            <label>Platforms<input id="platforms" type="number" min="0" value="3" /></label>
+          </div>
+
+          <div class="section-title score-title">
+            <div>
+              <h3>Demo dimension scores</h3>
+              <p>Manual inputs temporarily stand in for the four scorer agents.</p>
+            </div>
+            <button id="balanced-preset" class="text-button" type="button">Reset preset</button>
+          </div>
+          <div id="score-inputs" class="score-inputs"></div>
+
+          <div class="section-title">
+            <h3>Confirmed duplicate (optional)</h3>
+            <p>After reviewing retrieved evidence, enter the product name shown on that card only if it serves the same users with the same core features. Both fields are required.</p>
+          </div>
+          <div class="grid two">
+            <label>Existing product name<input id="duplicate-product" maxlength="160" /></label>
+            <label>Retrieved evidence ID<input id="duplicate-evidence-id" maxlength="160" /></label>
+          </div>
+
+          <button class="primary" type="submit" id="agent-submit">Validate using retrieved evidence</button>
+          <button class="secondary-button" type="submit" id="submit-button">Try the manual scores</button>
+          <pre id="agent-summary" aria-live="polite" style="white-space:pre-wrap"></pre>
+          <p class="form-error" id="form-error" role="alert"></p>
+        </form>
+
+        <aside class="panel result-panel" id="result-panel" aria-live="polite">
+          <div class="empty-result" id="empty-result">
+            <div class="empty-mark">?</div>
+            <h2>Your verdict will appear here</h2>
+            <p>Submit the example to see gates, confidence, weighted score, and stability.</p>
+          </div>
+          <div id="result" hidden></div>
+        </aside>
+      </section>
+
+      <section class="workspace" id="discover-workspace" hidden>
+        <form id="discover-form" class="panel form-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="step">Discover workflow</p>
+              <h2>Find ideas that fit your profile</h2>
+            </div>
+            <span class="badge">M3 and M8</span>
+          </div>
+          <label>
+            Preferred niche
+            <input id="discover-niche" value="education" placeholder="Leave blank for automatic selection" />
+          </label>
+          <div class="grid two">
+            <label>Skills<input id="discover-skills" value="python, react" /></label>
+            <label>Interests<input id="discover-interests" value="education, productivity" /></label>
+          </div>
+          <div class="grid three">
+            <label>Hours per week<input id="discover-hours" type="number" min="1" value="10" /></label>
+            <label>Weeks available<input id="discover-weeks" type="number" min="1" value="12" /></label>
+            <label>Team size<input id="discover-team" type="number" min="1" value="2" /></label>
+          </div>
+          <div class="grid two">
+            <label>
+              Goal
+              <select id="discover-goal">
+                <option value="course_project">Course project</option>
+                <option value="portfolio">Portfolio</option>
+                <option value="startup">Startup</option>
+              </select>
+            </label>
+            <label>Maximum ideas<input id="discover-max-ideas" type="number" min="1" max="10" value="5" /></label>
+          </div>
+          <label class="check-label">
+            <input id="discover-deep" type="checkbox" />
+            Allow a deeper search when the budget permits
+          </label>
+          <label>Maximum search spend (USD)
+            <input id="discover-budget" type="number" min="0" max="10" step="0.001" value="0.05" />
+          </label>
+          <button class="primary" id="discover-button" type="submit">Run Discover workflow</button>
+          <p class="form-error" id="discover-error" role="alert"></p>
+        </form>
+
+        <aside class="panel result-panel" id="discover-result-panel" aria-live="polite">
+          <div class="empty-result" id="discover-empty">
+            <div class="empty-mark">+</div>
+            <h2>Profile-matched ideas will appear here</h2>
+            <p>The Ideator, Skeptic, and Critic will debate evidence-backed candidates for up to three rounds.</p>
+          </div>
+          <div id="discover-result" hidden></div>
+        </aside>
+      </section>
+
+      <section id="history-workspace" hidden>
+        <div class="panel history-panel">
+          <div class="panel-heading">
+            <div><p class="step">Saved validation results</p><h2>History and comparison</h2></div>
+            <button class="secondary-button" id="refresh-history" type="button">Refresh</button>
+          </div>
+          <p class="history-help">Select two saved ideas to compare their six dimensions.</p>
+          <div id="history-list" class="history-list"></div>
+          <button class="primary compare-button" id="compare-button" type="button" disabled>Compare selected ideas</button>
+          <p class="form-error" id="history-error" role="alert"></p>
+          <div id="compare-result"></div>
+        </div>
+      </section>
+    </main>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

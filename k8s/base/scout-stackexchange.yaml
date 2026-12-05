@@ -1,0 +1,23 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: scout-stackexchange
+  namespace: idea-validator
+spec:
+  schedule: "30 2 * * *"
+  concurrencyPolicy: Forbid
+  jobTemplate:
+    spec:
+      template:
+        metadata:
+          labels: {app: scout-stackexchange}
+        spec:
+          restartPolicy: OnFailure
+          securityContext: {runAsNonRoot: true, runAsUser: 10001}
+          containers:
+            - name: scout
+              image: idea-validator/scouts:dev
+              args: [scouts.stackexchange, --tool-layer, "http://tool-layer:8001", --ingest-url, "http://kb:8002", --site, softwareengineering, --limit, "25"]
+              resources:
+                requests: {cpu: 25m, memory: 64Mi}
+                limits: {cpu: 200m, memory: 128Mi}

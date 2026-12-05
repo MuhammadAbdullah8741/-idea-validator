@@ -1,0 +1,87 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: tool-layer
+  namespace: idea-validator
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: tool-layer
+      internet-egress: allowed
+  template:
+    metadata:
+      labels:
+        app: tool-layer
+        internet-egress: allowed
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+      containers:
+        - name: tool-layer
+          image: idea-validator/tool-layer:dev
+          ports:
+            - containerPort: 8001
+          env:
+            - name: TOOL_ALLOWED_DOMAINS
+              value: hacker-news.firebaseio.com,api.github.com,www.reddit.com,oauth.reddit.com,api.producthunt.com,dev.to,api.stackexchange.com
+            - name: GITHUB_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: platform-secrets
+                  key: GITHUB_TOKEN
+                  optional: true
+            - name: REDDIT_CLIENT_ID
+              valueFrom:
+                secretKeyRef:
+                  name: platform-secrets
+                  key: REDDIT_CLIENT_ID
+                  optional: true
+            - name: REDDIT_CLIENT_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: platform-secrets
+                  key: REDDIT_CLIENT_SECRET
+                  optional: true
+            - name: GEMINI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: platform-secrets
+                  key: GEMINI_API_KEY
+                  optional: true
+            - name: GEMINI_FALLBACK_MODEL
+              value: gemini-3.5-flash-lite
+            - name: HOSTED_FALLBACK_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: platform-secrets
+                  key: HOSTED_FALLBACK_TOKEN
+                  optional: true
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8001
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8001
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 250m
+              memory: 128Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: tool-layer
+  namespace: idea-validator
+spec:
+  selector:
+    app: tool-layer
+  ports:
+    - port: 8001
+      targetPort: 8001
