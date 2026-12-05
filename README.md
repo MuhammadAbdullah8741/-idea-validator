@@ -192,4 +192,3 @@ rubrics/            Versioned scorer rubrics
 - Evidence IDs are stable `card_id#cN` identifiers and must survive retrieval and scoring.
 - Debate is limited to three rounds, and no expensive step may exceed its budget without approval.
 - Models may score dimensions, but only M11 code may produce a verdict.
-

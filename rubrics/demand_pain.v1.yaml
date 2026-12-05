@@ -32,4 +32,3 @@ examples:
     expected: {score: 4, evidence_ids: ["fixture_demand_pain_4#c0"]}
   - input: "Six independent organisers on two platforms report repeated cancellations. Monthly reports doubled over six months."
     expected: {score: 5, evidence_ids: ["fixture_demand_pain_5#c0"]}
-

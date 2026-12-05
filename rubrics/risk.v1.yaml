@@ -24,4 +24,3 @@ examples:
     expected: {score: 4, evidence_ids: ["fixture_risk_4#c0"]}
   - input: "The offline planner processes only synthetic timetables and has no external service dependency."
     expected: {score: 5, evidence_ids: ["fixture_risk_5#c0"]}
-

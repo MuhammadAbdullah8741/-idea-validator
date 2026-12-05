@@ -24,4 +24,3 @@ examples:
     expected: {score: 4, evidence_ids: ["fixture_differentiation_4#c0"]}
   - input: "Three independent accessibility offices describe an unmet offline matching need and existing products require continuous connectivity."
     expected: {score: 5, evidence_ids: ["fixture_differentiation_5#c0"]}
-

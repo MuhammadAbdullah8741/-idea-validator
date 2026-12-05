@@ -24,4 +24,3 @@ examples:
     expected: {score: 4, evidence_ids: ["fixture_learning_4#c0"]}
   - input: "The student builds and demonstrates retrieval, evaluation and deployment against three stated learning goals."
     expected: {score: 5, evidence_ids: ["fixture_learning_5#c0"]}
-

@@ -24,4 +24,3 @@ examples:
     expected: {score: 4, evidence_ids: ["fixture_competition_4#c0"]}
   - input: "A search across three catalogues finds only paper sign-up sheets for shared lab shifts."
     expected: {score: 5, evidence_ids: ["fixture_competition_5#c0"]}
-

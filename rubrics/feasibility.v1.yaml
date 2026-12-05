@@ -24,4 +24,3 @@ examples:
     expected: {score: 4, evidence_ids: ["fixture_feasibility_4#c0"]}
   - input: "A 45-hour prototype fits 160 hours and both members have shipped the same stack."
     expected: {score: 5, evidence_ids: ["fixture_feasibility_5#c0"]}
-
