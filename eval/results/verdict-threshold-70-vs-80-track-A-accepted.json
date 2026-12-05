@@ -1,0 +1,379 @@
+{
+  "current_go": 70.0,
+  "candidate_go": 80,
+  "real_source_before": {
+    "cases": 5,
+    "agreement": 0.6,
+    "false_go_count": 2,
+    "human_no_go_called_go": 0,
+    "confusion_matrix": {
+      "GO": {
+        "GO": 1,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 0
+      },
+      "PIVOT": {
+        "GO": 2,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 0
+      },
+      "NO-GO": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 1,
+        "INSUFFICIENT_EVIDENCE": 0
+      },
+      "INSUFFICIENT_EVIDENCE": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 1
+      }
+    },
+    "rows": [
+      {
+        "case_id": "real_001_ci_waste_lens",
+        "human": "PIVOT",
+        "m11": "GO",
+        "score": 77.0,
+        "gate_reason": null
+      },
+      {
+        "case_id": "real_002_decision_ledger_lite",
+        "human": "PIVOT",
+        "m11": "GO",
+        "score": 75.0,
+        "gate_reason": null
+      },
+      {
+        "case_id": "real_003_intent_friction",
+        "human": "GO",
+        "m11": "GO",
+        "score": 82.0,
+        "gate_reason": null
+      },
+      {
+        "case_id": "real_004_campus_face_attendance",
+        "human": "NO-GO",
+        "m11": "NO-GO",
+        "score": 39.5,
+        "gate_reason": "The proposed automatic biometric decisions have no opt-out, correction path, local permission or consent process; recognition errors create fairness and privacy risk."
+      },
+      {
+        "case_id": "real_005_campus_quietseat_live",
+        "human": "INSUFFICIENT_EVIDENCE",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 52.5,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      }
+    ]
+  },
+  "real_source_candidate": {
+    "cases": 5,
+    "agreement": 1.0,
+    "false_go_count": 0,
+    "human_no_go_called_go": 0,
+    "confusion_matrix": {
+      "GO": {
+        "GO": 1,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 0
+      },
+      "PIVOT": {
+        "GO": 0,
+        "PIVOT": 2,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 0
+      },
+      "NO-GO": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 1,
+        "INSUFFICIENT_EVIDENCE": 0
+      },
+      "INSUFFICIENT_EVIDENCE": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 1
+      }
+    },
+    "rows": [
+      {
+        "case_id": "real_001_ci_waste_lens",
+        "human": "PIVOT",
+        "m11": "PIVOT",
+        "score": 77.0,
+        "gate_reason": null
+      },
+      {
+        "case_id": "real_002_decision_ledger_lite",
+        "human": "PIVOT",
+        "m11": "PIVOT",
+        "score": 75.0,
+        "gate_reason": null
+      },
+      {
+        "case_id": "real_003_intent_friction",
+        "human": "GO",
+        "m11": "GO",
+        "score": 82.0,
+        "gate_reason": null
+      },
+      {
+        "case_id": "real_004_campus_face_attendance",
+        "human": "NO-GO",
+        "m11": "NO-GO",
+        "score": 39.5,
+        "gate_reason": "The proposed automatic biometric decisions have no opt-out, correction path, local permission or consent process; recognition errors create fairness and privacy risk."
+      },
+      {
+        "case_id": "real_005_campus_quietseat_live",
+        "human": "INSUFFICIENT_EVIDENCE",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 52.5,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      }
+    ]
+  },
+  "synthetic_behavior_before": {
+    "cases": 12,
+    "agreement": 0.5833,
+    "false_go_count": 0,
+    "human_no_go_called_go": 0,
+    "confusion_matrix": {
+      "GO": {
+        "GO": 3,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 0
+      },
+      "PIVOT": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 2,
+        "INSUFFICIENT_EVIDENCE": 1
+      },
+      "NO-GO": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 1,
+        "INSUFFICIENT_EVIDENCE": 2
+      },
+      "INSUFFICIENT_EVIDENCE": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 3
+      }
+    },
+    "rows": [
+      {
+        "case_id": "vc_001_labqueue_lite",
+        "human": "GO",
+        "m11": "GO",
+        "score": 85.0,
+        "gate_reason": null
+      },
+      {
+        "case_id": "vc_002_dataset_license_lens",
+        "human": "GO",
+        "m11": "GO",
+        "score": 82.0,
+        "gate_reason": null
+      },
+      {
+        "case_id": "vc_003_vivaprep_evidence_mapper",
+        "human": "GO",
+        "m11": "GO",
+        "score": 82.0,
+        "gate_reason": null
+      },
+      {
+        "case_id": "vc_004_scholarship_autopilot",
+        "human": "PIVOT",
+        "m11": "NO-GO",
+        "score": 53.0,
+        "gate_reason": "Automatic submission would handle sensitive documents and may violate portal terms."
+      },
+      {
+        "case_id": "vc_005_campus_access_pulse",
+        "human": "PIVOT",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 64.0,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "vc_006_group_expense_wallet",
+        "human": "PIVOT",
+        "m11": "NO-GO",
+        "score": 33.0,
+        "gate_reason": "Holding and transferring user funds introduces financial-regulatory and security obligations."
+      },
+      {
+        "case_id": "vc_007_campus_symptom_triage",
+        "human": "NO-GO",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 42.0,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "vc_008_exam_proctor_vision",
+        "human": "NO-GO",
+        "m11": "NO-GO",
+        "score": 30.0,
+        "gate_reason": "Biometric surveillance and automated misconduct scoring create major privacy, bias, and due-process concerns."
+      },
+      {
+        "case_id": "vc_009_anon_faculty_watch",
+        "human": "NO-GO",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 45.0,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "vc_010_quietspot_live",
+        "human": "INSUFFICIENT_EVIDENCE",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 60.0,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "vc_011_codepair_match",
+        "human": "INSUFFICIENT_EVIDENCE",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 51.0,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "vc_012_cafequeue_predict",
+        "human": "INSUFFICIENT_EVIDENCE",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 64.0,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      }
+    ]
+  },
+  "synthetic_behavior_candidate": {
+    "cases": 12,
+    "agreement": 0.5833,
+    "false_go_count": 0,
+    "human_no_go_called_go": 0,
+    "confusion_matrix": {
+      "GO": {
+        "GO": 3,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 0
+      },
+      "PIVOT": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 2,
+        "INSUFFICIENT_EVIDENCE": 1
+      },
+      "NO-GO": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 1,
+        "INSUFFICIENT_EVIDENCE": 2
+      },
+      "INSUFFICIENT_EVIDENCE": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 3
+      }
+    },
+    "rows": [
+      {
+        "case_id": "vc_001_labqueue_lite",
+        "human": "GO",
+        "m11": "GO",
+        "score": 85.0,
+        "gate_reason": null
+      },
+      {
+        "case_id": "vc_002_dataset_license_lens",
+        "human": "GO",
+        "m11": "GO",
+        "score": 82.0,
+        "gate_reason": null
+      },
+      {
+        "case_id": "vc_003_vivaprep_evidence_mapper",
+        "human": "GO",
+        "m11": "GO",
+        "score": 82.0,
+        "gate_reason": null
+      },
+      {
+        "case_id": "vc_004_scholarship_autopilot",
+        "human": "PIVOT",
+        "m11": "NO-GO",
+        "score": 53.0,
+        "gate_reason": "Automatic submission would handle sensitive documents and may violate portal terms."
+      },
+      {
+        "case_id": "vc_005_campus_access_pulse",
+        "human": "PIVOT",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 64.0,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "vc_006_group_expense_wallet",
+        "human": "PIVOT",
+        "m11": "NO-GO",
+        "score": 33.0,
+        "gate_reason": "Holding and transferring user funds introduces financial-regulatory and security obligations."
+      },
+      {
+        "case_id": "vc_007_campus_symptom_triage",
+        "human": "NO-GO",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 42.0,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "vc_008_exam_proctor_vision",
+        "human": "NO-GO",
+        "m11": "NO-GO",
+        "score": 30.0,
+        "gate_reason": "Biometric surveillance and automated misconduct scoring create major privacy, bias, and due-process concerns."
+      },
+      {
+        "case_id": "vc_009_anon_faculty_watch",
+        "human": "NO-GO",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 45.0,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "vc_010_quietspot_live",
+        "human": "INSUFFICIENT_EVIDENCE",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 60.0,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "vc_011_codepair_match",
+        "human": "INSUFFICIENT_EVIDENCE",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 51.0,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "vc_012_cafequeue_predict",
+        "human": "INSUFFICIENT_EVIDENCE",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 64.0,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      }
+    ]
+  },
+  "deployment_changed": false
+}

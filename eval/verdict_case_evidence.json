@@ -1,0 +1,266 @@
+[
+  {
+    "case_id": "vc_001_labqueue_lite",
+    "evidence_status": "synthetic_evaluation_fixture",
+    "warning": "These statements are constructed test inputs, not claims of real interviews, pilots, or market research.",
+    "items": [
+      {
+        "evidence_id": "vc_001_labqueue_lite_source#c0",
+        "source_type": "interview_summary",
+        "text": "Synthetic fixture: eight of ten laboratory students report losing practical time because reserved equipment remains unused after no-shows."
+      },
+      {
+        "evidence_id": "vc_001_labqueue_lite_source#c1",
+        "source_type": "staff_workflow",
+        "text": "Synthetic fixture: one laboratory coordinator currently reconciles bookings through a spreadsheet and messaging group."
+      },
+      {
+        "evidence_id": "vc_001_labqueue_lite_source#c2",
+        "source_type": "product_scan",
+        "text": "Synthetic fixture: two generic booking products were found, but neither records equipment qualification or automatically releases missed slots."
+      }
+    ]
+  },
+  {
+    "case_id": "vc_002_dataset_license_lens",
+    "evidence_status": "synthetic_evaluation_fixture",
+    "warning": "These statements are constructed test inputs, not claims of real interviews, pilots, or market research.",
+    "items": [
+      {
+        "evidence_id": "vc_002_dataset_license_lens_source#c0",
+        "source_type": "project_audit",
+        "text": "Synthetic fixture: four of twelve archived student ML projects lack a clear dataset license citation."
+      },
+      {
+        "evidence_id": "vc_002_dataset_license_lens_source#c1",
+        "source_type": "mentor_note",
+        "text": "Synthetic fixture: a course mentor reports that license checks usually happen only at final submission."
+      },
+      {
+        "evidence_id": "vc_002_dataset_license_lens_source#c2",
+        "source_type": "tool_scan",
+        "text": "Synthetic fixture: existing dependency scanners cover packages well but do not consistently inspect dataset cards."
+      }
+    ]
+  },
+  {
+    "case_id": "vc_003_vivaprep_evidence_mapper",
+    "evidence_status": "synthetic_evaluation_fixture",
+    "warning": "These statements are constructed test inputs, not claims of real interviews, pilots, or market research.",
+    "items": [
+      {
+        "evidence_id": "vc_003_vivaprep_evidence_mapper_source#c0",
+        "source_type": "student_review",
+        "text": "Synthetic fixture: seven of ten students say they are unsure whether every major report claim is adequately sourced."
+      },
+      {
+        "evidence_id": "vc_003_vivaprep_evidence_mapper_source#c1",
+        "source_type": "supervisor_review",
+        "text": "Synthetic fixture: supervisors report spending repeated review time locating uncited claims."
+      },
+      {
+        "evidence_id": "vc_003_vivaprep_evidence_mapper_source#c2",
+        "source_type": "workflow_scan",
+        "text": "Synthetic fixture: common citation managers track references but do not show a claim-level evidence map."
+      }
+    ]
+  },
+  {
+    "case_id": "vc_004_scholarship_autopilot",
+    "evidence_status": "synthetic_evaluation_fixture",
+    "warning": "These statements are constructed test inputs, not claims of real interviews, pilots, or market research.",
+    "items": [
+      {
+        "evidence_id": "vc_004_scholarship_autopilot_source#c0",
+        "source_type": "student_survey",
+        "text": "Synthetic fixture: nine of fifteen students report missing at least one relevant scholarship deadline."
+      },
+      {
+        "evidence_id": "vc_004_scholarship_autopilot_source#c1",
+        "source_type": "portal_scan",
+        "text": "Synthetic fixture: three portals use different fields, anti-bot controls, and document requirements."
+      },
+      {
+        "evidence_id": "vc_004_scholarship_autopilot_source#c2",
+        "source_type": "competitor_scan",
+        "text": "Synthetic fixture: several aggregators provide listings and alerts, but none in the sample performs safe universal submission."
+      }
+    ]
+  },
+  {
+    "case_id": "vc_005_campus_access_pulse",
+    "evidence_status": "synthetic_evaluation_fixture",
+    "warning": "These statements are constructed test inputs, not claims of real interviews, pilots, or market research.",
+    "items": [
+      {
+        "evidence_id": "vc_005_campus_access_pulse_source#c0",
+        "source_type": "accessibility_interviews",
+        "text": "Synthetic fixture: two mobility-impaired students describe unexpected lift outages causing long detours."
+      },
+      {
+        "evidence_id": "vc_005_campus_access_pulse_source#c1",
+        "source_type": "facilities_note",
+        "text": "Synthetic fixture: one campus facilities page posts outages, but updates are not exposed in a structured feed."
+      },
+      {
+        "evidence_id": "vc_005_campus_access_pulse_source#c2",
+        "source_type": "map_scan",
+        "text": "Synthetic fixture: static entrance maps exist, but temporary obstructions are not consistently represented."
+      }
+    ]
+  },
+  {
+    "case_id": "vc_006_group_expense_wallet",
+    "evidence_status": "synthetic_evaluation_fixture",
+    "warning": "These statements are constructed test inputs, not claims of real interviews, pilots, or market research.",
+    "items": [
+      {
+        "evidence_id": "vc_006_group_expense_wallet_source#c0",
+        "source_type": "student_group_notes",
+        "text": "Synthetic fixture: three student societies report manually reconciling shared event expenses."
+      },
+      {
+        "evidence_id": "vc_006_group_expense_wallet_source#c1",
+        "source_type": "market_scan",
+        "text": "Synthetic fixture: multiple established apps already split bills and request payments."
+      },
+      {
+        "evidence_id": "vc_006_group_expense_wallet_source#c2",
+        "source_type": "scope_review",
+        "text": "Synthetic fixture: the team has no payment-security or financial-compliance specialist."
+      }
+    ]
+  },
+  {
+    "case_id": "vc_007_campus_symptom_triage",
+    "evidence_status": "synthetic_evaluation_fixture",
+    "warning": "These statements are constructed test inputs, not claims of real interviews, pilots, or market research.",
+    "items": [
+      {
+        "evidence_id": "vc_007_campus_symptom_triage_source#c0",
+        "source_type": "student_note",
+        "text": "Synthetic fixture: students report uncertainty about which campus health service to contact after hours."
+      },
+      {
+        "evidence_id": "vc_007_campus_symptom_triage_source#c1",
+        "source_type": "clinical_gate",
+        "text": "Synthetic fixture: no clinician is available to design or validate triage rules."
+      },
+      {
+        "evidence_id": "vc_007_campus_symptom_triage_source#c2",
+        "source_type": "market_scan",
+        "text": "Synthetic fixture: existing symptom checkers already provide generalized triage guidance."
+      }
+    ]
+  },
+  {
+    "case_id": "vc_008_exam_proctor_vision",
+    "evidence_status": "synthetic_evaluation_fixture",
+    "warning": "These statements are constructed test inputs, not claims of real interviews, pilots, or market research.",
+    "items": [
+      {
+        "evidence_id": "vc_008_exam_proctor_vision_source#c0",
+        "source_type": "institution_note",
+        "text": "Synthetic fixture: one instructor requests stronger remote-exam integrity controls."
+      },
+      {
+        "evidence_id": "vc_008_exam_proctor_vision_source#c1",
+        "source_type": "student_feedback",
+        "text": "Synthetic fixture: eight of ten students object to continuous room audio and facial analysis."
+      },
+      {
+        "evidence_id": "vc_008_exam_proctor_vision_source#c2",
+        "source_type": "risk_review",
+        "text": "Synthetic fixture: no process exists for contesting or auditing automated cheating-risk scores."
+      }
+    ]
+  },
+  {
+    "case_id": "vc_009_anon_faculty_watch",
+    "evidence_status": "synthetic_evaluation_fixture",
+    "warning": "These statements are constructed test inputs, not claims of real interviews, pilots, or market research.",
+    "items": [
+      {
+        "evidence_id": "vc_009_anon_faculty_watch_source#c0",
+        "source_type": "student_note",
+        "text": "Synthetic fixture: two students say they lack confidence in existing private complaint channels."
+      },
+      {
+        "evidence_id": "vc_009_anon_faculty_watch_source#c1",
+        "source_type": "moderation_review",
+        "text": "Synthetic fixture: the design includes no identity verification, evidence standard, appeal, or removal process."
+      },
+      {
+        "evidence_id": "vc_009_anon_faculty_watch_source#c2",
+        "source_type": "market_scan",
+        "text": "Synthetic fixture: public instructor-rating sites already provide anonymous commentary."
+      }
+    ]
+  },
+  {
+    "case_id": "vc_010_quietspot_live",
+    "evidence_status": "synthetic_evaluation_fixture",
+    "warning": "These statements are constructed test inputs, not claims of real interviews, pilots, or market research.",
+    "items": [
+      {
+        "evidence_id": "vc_010_quietspot_live_source#c0",
+        "source_type": "student_anecdote",
+        "text": "Synthetic fixture: one student reports walking between buildings to find quiet space."
+      },
+      {
+        "evidence_id": "vc_010_quietspot_live_source#c1",
+        "source_type": "directory_scan",
+        "text": "Synthetic fixture: the campus lists study rooms but provides no live occupancy or noise feed."
+      },
+      {
+        "evidence_id": "vc_010_quietspot_live_source#c2",
+        "source_type": "missing_evidence",
+        "text": "Synthetic fixture: no participation, battery, calibration, or privacy pilot has been run."
+      }
+    ]
+  },
+  {
+    "case_id": "vc_011_codepair_match",
+    "evidence_status": "synthetic_evaluation_fixture",
+    "warning": "These statements are constructed test inputs, not claims of real interviews, pilots, or market research.",
+    "items": [
+      {
+        "evidence_id": "vc_011_codepair_match_source#c0",
+        "source_type": "concept_note",
+        "text": "Synthetic fixture: the idea is proposed by one course representative without supporting student interviews."
+      },
+      {
+        "evidence_id": "vc_011_codepair_match_source#c1",
+        "source_type": "data_gap",
+        "text": "Synthetic fixture: no labelled history connects coding-style features to successful partnerships."
+      },
+      {
+        "evidence_id": "vc_011_codepair_match_source#c2",
+        "source_type": "privacy_gate",
+        "text": "Synthetic fixture: the design requires access to private repositories and infers personal traits without a validated consent model."
+      }
+    ]
+  },
+  {
+    "case_id": "vc_012_cafequeue_predict",
+    "evidence_status": "synthetic_evaluation_fixture",
+    "warning": "These statements are constructed test inputs, not claims of real interviews, pilots, or market research.",
+    "items": [
+      {
+        "evidence_id": "vc_012_cafequeue_predict_source#c0",
+        "source_type": "operator_note",
+        "text": "Synthetic fixture: one cafeteria manager confirms that peak queues vary by day but provides no historical data."
+      },
+      {
+        "evidence_id": "vc_012_cafequeue_predict_source#c1",
+        "source_type": "data_gap",
+        "text": "Synthetic fixture: no check-in participation or ground-truth waiting-time sample has been collected."
+      },
+      {
+        "evidence_id": "vc_012_cafequeue_predict_source#c2",
+        "source_type": "substitute_scan",
+        "text": "Synthetic fixture: students currently use visual inspection and messaging groups to estimate queues."
+      }
+    ]
+  }
+]

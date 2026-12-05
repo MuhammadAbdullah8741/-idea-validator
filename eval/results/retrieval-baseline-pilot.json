@@ -1,0 +1,9 @@
+{
+  "dataset": "retrieval_queries@v1",
+  "measured_on": "2026-12-01",
+  "cards": 67,
+  "sources": 1,
+  "niche_hit_rate_at_5": 0.05,
+  "mean_reciprocal_rank": 0.025,
+  "note": "Initial honest baseline from the available Hacker News snapshot. Replace after the required three-source 1500-card collection."
+}

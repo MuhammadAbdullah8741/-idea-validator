@@ -1,0 +1,1236 @@
+{
+  "review_standard": "Yes = directly answers the query user/problem/workflow; No = unrelated or keyword/niche-only; Unsure = genuinely ambiguous from title/snippet.",
+  "reviewers": [
+    "M Abdullah",
+    "M Umar"
+  ],
+  "source_file": "retrieval-unjudged-bm25-v2.md",
+  "reviewed_at": "2026-12-04T19:00:00+05:00",
+  "queries": [
+    {
+      "query": "students struggle to find study groups",
+      "results": [
+        {
+          "title": "Three Ways AI Can Make Studying More Interactive with Gauth",
+          "evidence_id": "devto_5172246#c0",
+          "source": "devto",
+          "url": "https://dev.to/konor_xu_82bdd353ee34694a/three-ways-ai-can-make-studying-more-interactive-with-gauth-n5j",
+          "snippet": "Three Ways AI Can Make Studying More Interactive with Gauth Students often move between several tools when they study: one for solving a question, another for... Three Ways AI Can Make Studying More Interactive with Gauth Students often move between several tools when they study: one for solving a q",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “students struggle to find study groups” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “students struggle to find study groups” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "How to code properly when you're used to relying on ChatGPT for solutions?",
+          "evidence_id": "stackexchange_softwareengineering_457345#c3",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/457345/how-to-code-properly-when-youre-used-to-relying-on-chatgpt-for-solutions",
+          "snippet": "syntax or logic of the language. I feel like I’ve \"forgotten how to code,\" even though I might not have truly started in the first place. I realize the right approach is to sit down, study the API documentation, analyze examples, and write code manually. developers How to code properly when you're u",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “students struggle to find study groups” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “students struggle to find study groups” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "System Evaluation using ISO 25010",
+          "evidence_id": "stackexchange_softwareengineering_457231#c0",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/457231/system-evaluation-using-iso-25010",
+          "snippet": "System Evaluation using ISO 25010 We are currently undertaking our thesis writing as a 4th year computer science student and part of our study is developing a system. Now, during our deployment phase, we are actually task to measure the quality of the software using based from the ISO 25010 software",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “students struggle to find study groups” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “students struggle to find study groups” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Neurix – Train Your Mind. It studies how you play",
+          "evidence_id": "hn_50714721#c0",
+          "source": "hackernews",
+          "url": "https://play.google.com/store/apps/details?id=com.cognify.braintraining&hl=en_US",
+          "snippet": "Neurix – Train Your Mind. It studies how you play Neurix – Train Your Mind. It studies how you play Neurix – Train Your Mind. It studies how you play https://news.ycombinator.com/item?id=50714721",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “students struggle to find study groups” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “students struggle to find study groups” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "A GAME MADE BY A HIGH SCHOOL STUDENT",
+          "evidence_id": "devto_5167295#c0",
+          "source": "devto",
+          "url": "https://dev.to/alshibuyu/a-game-made-by-a-high-school-student-2n1p",
+          "snippet": "A GAME MADE BY A HIGH SCHOOL STUDENT Hi,I'm a high school student. I made IRON YARD, a side-view fighting game you can play in your... A GAME MADE BY A HIGH SCHOOL STUDENT Hi,I'm a high school student. I made IRON YARD, a side-view fighting game you can play in your... Tags: showdev By AlbertFDH on ",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “students struggle to find study groups” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “students struggle to find study groups” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "tools for planning university assignments",
+      "results": [
+        {
+          "title": "Show HN: Floor plans and 3D in the browser, no account, plans stay local",
+          "evidence_id": "hn_50729098#c0",
+          "source": "hackernews",
+          "url": "https://planyourlayout.com/",
+          "snippet": "Show HN: Floor plans and 3D in the browser, no account, plans stay local Show HN: Floor plans and 3D in the browser, no account, plans stay local Show HN: Floor plans and 3D in the browser, no account, plans stay local https://news.ycombinator.com/item?id=50729098",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “tools for planning university assignments” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “tools for planning university assignments” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Cryptographic Algorithm Plans and Recommendations",
+          "evidence_id": "hn_50757059#c0",
+          "source": "hackernews",
+          "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms.html",
+          "snippet": "Cryptographic Algorithm Plans and Recommendations Cryptographic Algorithm Plans and Recommendations Cryptographic Algorithm Plans and Recommendations https://news.ycombinator.com/item?id=50757059",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “tools for planning university assignments” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “tools for planning university assignments” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Policy improvement by planning with Gumbel (2022)",
+          "evidence_id": "hn_50756361#c0",
+          "source": "hackernews",
+          "url": "https://openreview.net/forum?id=bERaNdoegnO",
+          "snippet": "Policy improvement by planning with Gumbel (2022) Policy improvement by planning with Gumbel (2022) Policy improvement by planning with Gumbel (2022) https://news.ycombinator.com/item?id=50756361",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “tools for planning university assignments” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “tools for planning university assignments” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
+          "evidence_id": "hn_50718761#c0",
+          "source": "hackernews",
+          "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
+          "snippet": "Ford Plans to Stop Making Cars in Germany After Almost a Century Ford Plans to Stop Making Cars in Germany After Almost a Century Ford Plans to Stop Making Cars in Germany After Almost a Century https://news.ycombinator.com/item?id=50718761",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “tools for planning university assignments” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “tools for planning university assignments” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Find the AI coding plan that gives you the most for your money",
+          "evidence_id": "hn_50758977#c0",
+          "source": "hackernews",
+          "url": "https://aitakemymoney.vercel.app/",
+          "snippet": "Find the AI coding plan that gives you the most for your money Find the AI coding plan that gives you the most for your money Find the AI coding plan that gives you the most for your money https://news.ycombinator.com/item?id=50758977",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “tools for planning university assignments” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “tools for planning university assignments” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "teachers need faster feedback workflows",
+      "results": [
+        {
+          "title": "I'm a teacher, not a developer. I built a free speed reading RPG with an AI coding assistant",
+          "evidence_id": "devto_5171956#c0",
+          "source": "devto",
+          "url": "https://dev.to/moojungmakes/im-a-teacher-not-a-developer-i-built-a-free-speed-reading-rpg-with-an-ai-coding-assistant-2dbc",
+          "snippet": "I'm a teacher, not a developer. I built a free speed reading RPG with an AI coding assistant I run a small after-school academy in Korea. I am not a professional developer. Over a few weeks I... I'm a teacher, not a developer. I built a free speed reading RPG with an AI coding assistant I run a smal",
+          "relevance": {
+            "m_abdullah": "Unsure",
+            "m_abdullah_reason": "Source teacher context mein hai, lekin supplied snippet feedback workflow confirm nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Adjacent context ke bawajood supplied snippet exact intent establish nahi karta; strict standard par No."
+          }
+        },
+        {
+          "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+          "evidence_id": "hn_50742379#c0",
+          "source": "hackernews",
+          "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+          "snippet": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios https://news.ycombinator.com/item?id=50742379",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “teachers need faster feedback workflows” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “teachers need faster feedback workflows” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+          "evidence_id": "hn_50730725#c0",
+          "source": "hackernews",
+          "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+          "snippet": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC https://news.ycombinator.com/item?id=50730725",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “teachers need faster feedback workflows” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “teachers need faster feedback workflows” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "From npm to a live workflow app in 10 minutes, with a state machine at the core",
+          "evidence_id": "devto_5182879#c0",
+          "source": "devto",
+          "url": "https://dev.to/fastyoke/from-npm-to-a-live-workflow-app-in-10-minutes-with-a-state-machine-at-the-core-2hf4",
+          "snippet": "From npm to a live workflow app in 10 minutes, with a state machine at the core Build a small dispatch board on a local workflow engine: a JSON state machine with a guard, a REST API that enforces it, and a React board that updates live. From npm to a live workflow app in 10 minutes, with a state ma",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “teachers need faster feedback workflows” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “teachers need faster feedback workflows” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "developers complain about slow CI pipelines",
+      "results": [
+        {
+          "title": "How to manage connection strings for CI/CD and local debugging that works for .NET Framework web apps and desktop apps?",
+          "evidence_id": "stackexchange_softwareengineering_459085#c2",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459085/how-to-manage-connection-strings-for-ci-cd-and-local-debugging-that-works-for-n",
+          "snippet": "test/staging DBs. At deployment, the CI/CD pipeline should replace the connection string with the production one (stored in GitHub Secrets). Question: What’s the recommended way to update or override app.config connection strings in a GitHub Actions workflow for a .NET Framework application? develop",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “developers complain about slow CI pipelines” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “developers complain about slow CI pipelines” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Designing persistence guarantees in an ingestion pipeline with a non-customizable intermediary",
+          "evidence_id": "stackexchange_softwareengineering_459040#c3",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459040/designing-persistence-guarantees-in-an-ingestion-pipeline-with-a-non-customizabl",
+          "snippet": "all inserted data and compare to original batch. Problem: Extremely slow, defeating the purpose of fast migration. Expected Either: HTTP acknowledgment only after durable persistence, or A documented metric/API I can poll that confirms a specific batch/time range is fu developers Designing persisten",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “developers complain about slow CI pipelines” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “developers complain about slow CI pipelines” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Should code reviewers reproduce the problem/solution as part of the code review?",
+          "evidence_id": "stackexchange_softwareengineering_457185#c3",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/457185/should-code-reviewers-reproduce-the-problem-solution-as-part-of-the-code-review",
+          "snippet": "miss anything), and so forth. Who is right here? If I am right what should I be telling the manager? We do not have a CI/CD pipeline and are not following test driven development. We do have unit tests written after the fact but it's a real struggle getting people to even do this. Our unit testing c",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “developers complain about slow CI pipelines” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “developers complain about slow CI pipelines” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Source-control backed trial and error setting up CI/CD",
+          "evidence_id": "stackexchange_softwareengineering_460889#c8",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/460889/source-control-backed-trial-and-error-setting-up-ci-cd",
+          "snippet": "by changing external CI/CD settings - that precludes creating sandboxes to try their CI/CD changes in a branch. I'm not saying these problems can't be overcome. In specialized DevOps shops, pipeline tuning skills and setup may be awesome, and they may struggle at doing code changes in tooling they h",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “developers complain about slow CI pipelines” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “developers complain about slow CI pipelines” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "container image vulnerability scanning",
+      "results": [
+        {
+          "title": "How to test load balanced ASP Core based website?",
+          "evidence_id": "stackexchange_softwareengineering_457287#c6",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/457287/how-to-test-load-balanced-asp-core-based-website",
+          "snippet": "the database which is hosted on my machine. I have 2 websites (one hosted locally and the other from the image/container in docker). One database. Both sites connect to the same database. After further research i believe i need to setup a load balancer next but confused as after reading more into it",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “container image vulnerability scanning” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “container image vulnerability scanning” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Development Containers",
+          "evidence_id": "hn_50718242#c0",
+          "source": "hackernews",
+          "url": "https://containers.dev/",
+          "snippet": "Development Containers Development Containers Development Containers https://news.ycombinator.com/item?id=50718242",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “container image vulnerability scanning” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “container image vulnerability scanning” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "I built a CSV image audit that flags undersized product photos",
+          "evidence_id": "devto_5170817#c0",
+          "source": "devto",
+          "url": "https://dev.to/member_ef7b3e07/i-built-a-csv-image-audit-that-flags-undersized-product-photos-bck",
+          "snippet": "I built a CSV image audit that flags undersized product photos A product image can download successfully and still be too small for your feed. In the sample audit,... I built a CSV image audit that flags undersized product photos A product image can download successfully and still be too small for y",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “container image vulnerability scanning” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “container image vulnerability scanning” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "API debugging and request inspection",
+      "results": [
+        {
+          "title": "What's the general approach for implementing the request schema check of a REST API server?",
+          "evidence_id": "stackexchange_softwareengineering_462668#c2",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/462668/whats-the-general-approach-for-implementing-the-request-schema-check-of-a-rest",
+          "snippet": "parameter names are to be handled. This should be dealt with for every single chapter and operation. Is there some REST API format/schema tester that might handle such things in general? developers What's the general approach for implementing the request schema check of a REST API server? A general ",
+          "relevance": {
+            "m_abdullah": "Yes",
+            "m_abdullah_reason": "REST request schema tester directly API request validation aur debugging workflow ko address karta hai.",
+            "m_umar": "Yes",
+            "m_umar_reason": "REST request schema tester directly API request validation aur debugging workflow ko address karta hai.",
+            "agreed": "Yes",
+            "resolution": "REST request schema tester directly API request validation aur debugging workflow ko address karta hai."
+          }
+        },
+        {
+          "title": "How to pass arguments of a complex search in RESTful API request params",
+          "evidence_id": "stackexchange_softwareengineering_459117#c0",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459117/how-to-pass-arguments-of-a-complex-search-in-restful-api-request-params",
+          "snippet": "How to pass arguments of a complex search in RESTful API request params I’m building an app that lets users manage data across multiple tables. I also expose an API so they can fetch their data and process it in external services. I’d like to enhance the API to support filtered queries. Inside the a",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “API debugging and request inspection” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “API debugging and request inspection” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "How to communicate API Limit between multiple applications?",
+          "evidence_id": "stackexchange_softwareengineering_458422#c2",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/458422/how-to-communicate-api-limit-between-multiple-applications",
+          "snippet": "API has a limit on a per-day as well as on a per-month basis. When this limit is reached - and we reach this limit - the API will produce a HTTP 429. I usually expect a Header such as \"rate limit: 300/800\" in the responses of such an API to know how many requests can be done, but that is absent. Ima",
+          "relevance": {
+            "m_abdullah": "Yes",
+            "m_abdullah_reason": "HTTP 429 aur response headers inspect karna API request/response debugging se closely related hai.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "Unsure",
+            "resolution": "Rate-limit headers request/response inspection se related hain, lekin result generic API debugging tool ko clearly demonstrate nahi karta; conservative label Unsure."
+          }
+        },
+        {
+          "title": "How to achieve idempotent behavior when calling a third-party API that doesn’t support it?",
+          "evidence_id": "stackexchange_softwareengineering_460602#c0",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/460602/how-to-achieve-idempotent-behavior-when-calling-a-third-party-api-that-doesn-t-s",
+          "snippet": "How to achieve idempotent behavior when calling a third-party API that doesn’t support it? I’m designing a service that interacts with a third-party API which does not guarantee idempotency. This API performs operations like creating or updating resources, but calling the same request multiple times",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “API debugging and request inspection” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “API debugging and request inspection” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "small businesses need invoice automation",
+      "results": [
+        {
+          "title": "Show DEV: InvoiceCheck, a free invoice error checker for freelancers",
+          "evidence_id": "devto_5183216#c0",
+          "source": "devto",
+          "url": "https://dev.to/anaamhamidoslab/show-dev-invoicecheck-a-free-invoice-error-checker-for-freelancers-2aha",
+          "snippet": "Show DEV: InvoiceCheck, a free invoice error checker for freelancers Invoices often go out with small math mistakes, so I built a tiny free checker. It is called... Show DEV: InvoiceCheck, a free invoice error checker for freelancers Invoices often go out with small math mistakes, so I built a tiny ",
+          "relevance": {
+            "m_abdullah": "Yes",
+            "m_abdullah_reason": "Invoice mistakes ko automatically check karne wala tool invoice automation intent ka direct, although narrow, match hai.",
+            "m_umar": "Yes",
+            "m_umar_reason": "Invoice mistakes ko automatically check karne wala tool invoice automation intent ka direct, although narrow, match hai.",
+            "agreed": "Yes",
+            "resolution": "Invoice mistakes ko automatically check karne wala tool invoice automation intent ka direct, although narrow, match hai."
+          }
+        },
+        {
+          "title": "Is OOP really beneficial for enterprise-scale business software compared to procedural languages like ABAP or COBOL?",
+          "evidence_id": "stackexchange_softwareengineering_458747#c3",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/458747/is-oop-really-beneficial-for-enterprise-scale-business-software-compared-to-proc",
+          "snippet": "structures that often do not map well to real-world business data or process flows. OOP often pushes for wrapp developers Is OOP really beneficial for enterprise-scale business software compared to procedural languages like ABAP or COBOL? I'm currently drafting a Python coding standard for internal ",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “small businesses need invoice automation” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “small businesses need invoice automation” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "We put a paperwork guide library for Türkiye behind a public MCP server",
+          "evidence_id": "devto_5179100#c0",
+          "source": "devto",
+          "url": "https://dev.to/rostu/we-put-a-paperwork-guide-library-for-turkiye-behind-a-public-mcp-server-5913",
+          "snippet": "We put a paperwork guide library for Türkiye behind a public MCP server ROSTU is a small business services company in Istanbul. We prepare paperwork for foreign-owned... We put a paperwork guide library for Türkiye behind a public MCP server ROSTU is a small business services company in Istanbul. We",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “small businesses need invoice automation” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “small businesses need invoice automation” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "freelancers tracking late payments",
+      "results": [
+        {
+          "title": "Show DEV: InvoiceCheck, a free invoice error checker for freelancers",
+          "evidence_id": "devto_5183216#c0",
+          "source": "devto",
+          "url": "https://dev.to/anaamhamidoslab/show-dev-invoicecheck-a-free-invoice-error-checker-for-freelancers-2aha",
+          "snippet": "Show DEV: InvoiceCheck, a free invoice error checker for freelancers Invoices often go out with small math mistakes, so I built a tiny free checker. It is called... Show DEV: InvoiceCheck, a free invoice error checker for freelancers Invoices often go out with small math mistakes, so I built a tiny ",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “freelancers tracking late payments” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “freelancers tracking late payments” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Rinero Payment Wallet App",
+          "evidence_id": "hn_50718816#c0",
+          "source": "hackernews",
+          "url": "https://rinero.app/",
+          "snippet": "Rinero Payment Wallet App Rinero Payment Wallet App Rinero Payment Wallet App https://news.ycombinator.com/item?id=50718816",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “freelancers tracking late payments” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “freelancers tracking late payments” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "personal expense categorisation problems",
+      "results": [
+        {
+          "title": "How I Built Daymark Daily Rand Tracker: A Free, Privacy-First Expense & Savings App",
+          "evidence_id": "devto_5172658#c0",
+          "source": "devto",
+          "url": "https://dev.to/-124_67rsa/how-i-built-daymark-daily-rand-tracker-a-free-privacy-first-expense-savings-app-57g",
+          "snippet": "How I Built Daymark Daily Rand Tracker: A Free, Privacy-First Expense & Savings App Most budgeting apps ask you to link your bank account, hand over passwords, or pay monthly fees just... How I Built Daymark Daily Rand Tracker: A Free, Privacy-First Expense & Savings App Most budgeting apps ask you ",
+          "relevance": {
+            "m_abdullah": "Unsure",
+            "m_abdullah_reason": "Expense tracker relevant domain mein hai, lekin categorisation feature snippet mein clear nahi.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Adjacent context ke bawajood supplied snippet exact intent establish nahi karta; strict standard par No."
+          }
+        },
+        {
+          "title": "Did social media kill personal spaces on the internet?",
+          "evidence_id": "hn_50721503#c1",
+          "source": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50721503",
+          "snippet": "want spaces that feel like their own? If yes: What would you use one for? What would it need that blogs and personal websites didn't have? What made you s Did social media kill personal spaces on the internet? Twenty years ago, people built blogs, fan sites, forums, weird hobby pages, and all sorts ",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “personal expense categorisation problems” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “personal expense categorisation problems” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Architecture for layering project-wide AI instructions with user-specific \"personal\" rules",
+          "evidence_id": "stackexchange_softwareengineering_460854#c0",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/460854/architecture-for-layering-project-wide-ai-instructions-with-user-specific-perso",
+          "snippet": "Architecture for layering project-wide AI instructions with user-specific \"personal\" rules Our Git repository includes an agents.md file that defines a few project-wide decisions such as coding standards, architectural patterns, and library preferences for our entire team. The agents.md file is used",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “personal expense categorisation problems” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “personal expense categorisation problems” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Show HN: TabPFN-4, a subquadratic tabular foundation model with sota perfs",
+          "evidence_id": "hn_50718880#c2",
+          "source": "hackernews",
+          "url": "https://priorlabs.ai/blog-posts/tabpfn-4",
+          "snippet": "to 10M rows and be much much faster overall. While there is a huge literature on subquadratic architectures, we had to design our own. The tabular setting is a different ball game: we have a ton of tokens (10M rows x 2k features is already 20B cells), and we cannot rely on locality as in text or ima",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “personal expense categorisation problems” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “personal expense categorisation problems” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "I made the Neovim GUI I wanted on my work laptop",
+          "evidence_id": "devto_5177566#c0",
+          "source": "devto",
+          "url": "https://dev.to/johnright/i-made-the-neovim-gui-i-wanted-on-my-work-laptop-40o1",
+          "snippet": "I made the Neovim GUI I wanted on my work laptop On my personal laptop I run Arch (btw), Neovim in Ghostty, and life is good. My work laptop runs... I made the Neovim GUI I wanted on my work laptop On my personal laptop I run Arch (btw), Neovim in Ghostty, and life is good. My work laptop runs... Ta",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “personal expense categorisation problems” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “personal expense categorisation problems” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "remote teams lose decisions in chat",
+      "results": [
+        {
+          "title": "Show HN: TinyFloor – Virtual office for remote teams",
+          "evidence_id": "hn_50711442#c0",
+          "source": "hackernews",
+          "url": "https://app.tinyfloor.com/lobby",
+          "snippet": "Show HN: TinyFloor – Virtual office for remote teams Its a Virtual office platform for remote teams, people can be on the floor throughout their workday and can just walk over to coworkers and talk for quick questions instead of scheduling a meeting for later. getting teams to stay has been the hard",
+          "relevance": {
+            "m_abdullah": "Unsure",
+            "m_abdullah_reason": "Remote-team communication relevant hai, lekin lost decisions ka durable record clear nahi.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Adjacent context ke bawajood supplied snippet exact intent establish nahi karta; strict standard par No."
+          }
+        },
+        {
+          "title": "How I Built a Zero-Login Online Advent Calendar With Friends (With Anti-Tamper Daily Locks)",
+          "evidence_id": "devto_5177220#c0",
+          "source": "devto",
+          "url": "https://dev.to/xuhong/how-i-built-a-zero-login-online-advent-calendar-with-friends-with-anti-tamper-daily-locks-f15",
+          "snippet": "How I Built a Zero-Login Online Advent Calendar With Friends (With Anti-Tamper Daily Locks) Every December, collaborative Advent calendars go viral in group chats, families, and remote teams.... How I Built a Zero-Login Online Advent Calendar With Friends (With Anti-Tamper Daily Locks) Every Decembe",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “remote teams lose decisions in chat” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “remote teams lose decisions in chat” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Show HN: Dojo – managed Claude RC and codex app-server across machines",
+          "evidence_id": "hn_50717810#c3",
+          "source": "hackernews",
+          "url": "https://github.com/scornz/dojo",
+          "snippet": "and codex app-server instances managed and durable across restarts on remote machines so they stay available in the desktop apps, while keeping their state separated (I don't think these things were built to have multiple running at a time) - Lets you open separate desktop windows per account - Supp",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “remote teams lose decisions in chat” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “remote teams lose decisions in chat” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Naming app entities after DB tables",
+          "evidence_id": "stackexchange_softwareengineering_457221#c1",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/457221/naming-app-entities-after-db-tables",
+          "snippet": "\"акция\" looks like the English word \"action\"). I may propagate those naming decisions by naming application types the same way. It doesn' Our app is marred by some really, really horrible naming decisions. It's largely because the team is Russian-speaking and not everyone knows English. For example,",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “remote teams lose decisions in chat” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “remote teams lose decisions in chat” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "meeting notes and action item tracking",
+      "results": [
+        {
+          "title": "Tesla 2026 annual shareholder meeting",
+          "evidence_id": "hn_50758397#c0",
+          "source": "hackernews",
+          "url": "https://singjupost.com/tesla-2026-annual-shareholder-meeting-transcript/",
+          "snippet": "Tesla 2026 annual shareholder meeting Tesla 2026 annual shareholder meeting Tesla 2026 annual shareholder meeting https://news.ycombinator.com/item?id=50758397",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “meeting notes and action item tracking” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “meeting notes and action item tracking” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Meet Blades, a Worthy Successor to Pico CSS",
+          "evidence_id": "hn_50757971#c0",
+          "source": "hackernews",
+          "url": "https://thathtml.blog/2026/12/meet-blades-the-successor-to-pico-css/",
+          "snippet": "Meet Blades, a Worthy Successor to Pico CSS Meet Blades, a Worthy Successor to Pico CSS Meet Blades, a Worthy Successor to Pico CSS https://news.ycombinator.com/item?id=50757971",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “meeting notes and action item tracking” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “meeting notes and action item tracking” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Face tracking without camera?\"PiEEG XR,\" which map muscle activity to an avatar",
+          "evidence_id": "hn_50758641#c0",
+          "source": "hackernews",
+          "url": "https://metacul-frontier.com/?p=41240",
+          "snippet": "Face tracking without camera?\"PiEEG XR,\" which map muscle activity to an avatar Face tracking without camera?\"PiEEG XR,\" which map muscle activity to an avatar Face tracking without camera?\"PiEEG XR,\" which map muscle activity to an avatar https://news.ycombinator.com/item?id=50758641",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “meeting notes and action item tracking” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “meeting notes and action item tracking” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Search impressions flatlined overnight despite zero manual actions",
+          "evidence_id": "hn_50719138#c0",
+          "source": "hackernews",
+          "url": "https://akousa.net/forum/post/cmx518lzk000k07o1qd6emt0v",
+          "snippet": "Search impressions flatlined overnight despite zero manual actions Search impressions flatlined overnight despite zero manual actions Search impressions flatlined overnight despite zero manual actions https://news.ycombinator.com/item?id=50719138",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “meeting notes and action item tracking” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “meeting notes and action item tracking” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "focus tools for distracted knowledge workers",
+      "results": [
+        {
+          "title": "Concurrency design for thread pooling with a limited resource",
+          "evidence_id": "stackexchange_softwareengineering_461168#c9",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/461168/concurrency-design-for-thread-pooling-with-a-limited-resource",
+          "snippet": "a worker, and the other 2 shared dependency tasks would remain in the queue, and other tasks would be loaded instead. Saying that out loud, I think maybe what I need is a priority queue that has knowledge of the shared dependencies and also what dependencies the currently running tasks are using? I ",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “focus tools for distracted knowledge workers” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “focus tools for distracted knowledge workers” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Cache the Knowledge, not just the Prompt",
+          "evidence_id": "hn_50719098#c0",
+          "source": "hackernews",
+          "url": "https://arxiv.org/abs/2611.29709",
+          "snippet": "Cache the Knowledge, not just the Prompt Cache the Knowledge, not just the Prompt Cache the Knowledge, not just the Prompt https://news.ycombinator.com/item?id=50719098",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “focus tools for distracted knowledge workers” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “focus tools for distracted knowledge workers” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "How I kept keyboard focus after deleting a row in Astro",
+          "evidence_id": "devto_5179368#c0",
+          "source": "devto",
+          "url": "https://dev.to/ravinath_akalanka/how-i-kept-keyboard-focus-after-deleting-a-row-in-astro-3227",
+          "snippet": "How I kept keyboard focus after deleting a row in Astro A delete dialog usually returns focus to the button that opened it. Confirm the deletion, though, and... How I kept keyboard focus after deleting a row in Astro A delete dialog usually returns focus to the button that opened it. Confirm the del",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “focus tools for distracted knowledge workers” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “focus tools for distracted knowledge workers” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "patients forget medication schedules",
+      "results": [
+        {
+          "title": "How to map same name entities between domains in DDD?",
+          "evidence_id": "stackexchange_softwareengineering_456935#c8",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/456935/how-to-map-same-name-entities-between-domains-in-ddd",
+          "snippet": "a huge one, which is its own module, since I can, not only select a patient, but before passing the selected patient down, I can do any operation I want with this patient. Whenever I access the module for surgery, I open the patients modal (a domain) and select the patient I want to work with and th",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “patients forget medication schedules” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “patients forget medication schedules” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "DoseTrack 1.6.0: a water tracker and write-only Health Connect sync in an app with no Internet permission",
+          "evidence_id": "devto_5182863#c0",
+          "source": "devto",
+          "url": "https://dev.to/oleksandr_s/dosetrack-160-a-water-tracker-and-write-only-health-connect-sync-in-an-app-with-no-internet-4o80",
+          "snippet": "DoseTrack 1.6.0: a water tracker and write-only Health Connect sync in an app with no Internet permission DoseTrack is a free medication reminder for Android with no account, no ads and no INTERNET... DoseTrack 1.6.0: a water tracker and write-only Health Connect sync in an app with no Internet perm",
+          "relevance": {
+            "m_abdullah": "Yes",
+            "m_abdullah_reason": "DoseTrack explicitly medication reminders provide karta hai, is liye patient schedule intent directly match hota hai.",
+            "m_umar": "Yes",
+            "m_umar_reason": "DoseTrack explicitly medication reminders provide karta hai, is liye patient schedule intent directly match hota hai.",
+            "agreed": "Yes",
+            "resolution": "DoseTrack explicitly medication reminders provide karta hai, is liye patient schedule intent directly match hota hai."
+          }
+        },
+        {
+          "title": "I built a pill reminder with no INTERNET permission. Here's what was hard.",
+          "evidence_id": "devto_5170429#c0",
+          "source": "devto",
+          "url": "https://dev.to/oleksandr_s/i-built-a-pill-reminder-with-no-internet-permission-heres-what-was-hard-3fkn",
+          "snippet": "I built a pill reminder with no INTERNET permission. Here's what was hard. Most popular medication reminder apps ask you to create an account, sync your list to their server or... I built a pill reminder with no INTERNET permission. Here's what was hard. Most popular medication reminder apps ask you",
+          "relevance": {
+            "m_abdullah": "Yes",
+            "m_abdullah_reason": "Pill-reminder application medication schedule bhoolne ke exact problem ko address karti hai.",
+            "m_umar": "Yes",
+            "m_umar_reason": "Pill-reminder application medication schedule bhoolne ke exact problem ko address karti hai.",
+            "agreed": "Yes",
+            "resolution": "Pill-reminder application medication schedule bhoolne ke exact problem ko address karti hai."
+          }
+        },
+        {
+          "title": "I Built SlideViral: An AI Tool That Turns Long Videos Into Short Clips (and Schedules Them)",
+          "evidence_id": "devto_5180883#c0",
+          "source": "devto",
+          "url": "https://dev.to/shubham_rathi_583b9b77844/i-built-slideviral-an-ai-tool-that-turns-long-videos-into-short-clips-and-schedules-them-2cpp",
+          "snippet": "I Built SlideViral: An AI Tool That Turns Long Videos Into Short Clips (and Schedules Them) Every creator I know has the same problem: one great 45-minute podcast or YouTube video, and zero... I Built SlideViral: An AI Tool That Turns Long Videos Into Short Clips (and Schedules Them) Every creator I",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “patients forget medication schedules” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “patients forget medication schedules” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "clinics need appointment reminder systems",
+      "results": [
+        {
+          "title": "How should I structure a workflow that combines an LLM with multiple APIs?",
+          "evidence_id": "stackexchange_softwareengineering_461402#c4",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/461402/how-should-i-structure-a-workflow-that-combines-an-llm-with-multiple-apis",
+          "snippet": "I'm working on an application where users interact with the system using natural language, and the application needs to perform multi-step operations through several APIs. For example, a user might say: \"I'd like to schedule an appointment next week.\" The system needs to understand the request, coll",
+          "relevance": {
+            "m_abdullah": "Unsure",
+            "m_abdullah_reason": "Appointment scheduling example hai, lekin clinic reminder system confirm nahi hota.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Adjacent context ke bawajood supplied snippet exact intent establish nahi karta; strict standard par No."
+          }
+        },
+        {
+          "title": "I built a pill reminder with no INTERNET permission. Here's what was hard.",
+          "evidence_id": "devto_5170429#c0",
+          "source": "devto",
+          "url": "https://dev.to/oleksandr_s/i-built-a-pill-reminder-with-no-internet-permission-heres-what-was-hard-3fkn",
+          "snippet": "I built a pill reminder with no INTERNET permission. Here's what was hard. Most popular medication reminder apps ask you to create an account, sync your list to their server or... I built a pill reminder with no INTERNET permission. Here's what was hard. Most popular medication reminder apps ask you",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “clinics need appointment reminder systems” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “clinics need appointment reminder systems” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Benfakrak: a free Android app for adhkar reminders, prayer times and shareable dua cards",
+          "evidence_id": "devto_5169681#c0",
+          "source": "devto",
+          "url": "https://dev.to/benfakrak/benfakrak-a-free-android-app-for-adhkar-reminders-prayer-times-and-shareable-dua-cards-530a",
+          "snippet": "Benfakrak: a free Android app for adhkar reminders, prayer times and shareable dua cards Benfakrak (بنفكّرك, \"we remind you\") is a free Android app I'm sharing for Muslim users. It is Arabic... Benfakrak: a free Android app for adhkar reminders, prayer times and shareable dua cards Benfakrak (بنفكّر",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “clinics need appointment reminder systems” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “clinics need appointment reminder systems” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "DoseTrack 1.6.0: a water tracker and write-only Health Connect sync in an app with no Internet permission",
+          "evidence_id": "devto_5182863#c0",
+          "source": "devto",
+          "url": "https://dev.to/oleksandr_s/dosetrack-160-a-water-tracker-and-write-only-health-connect-sync-in-an-app-with-no-internet-4o80",
+          "snippet": "DoseTrack 1.6.0: a water tracker and write-only Health Connect sync in an app with no Internet permission DoseTrack is a free medication reminder for Android with no account, no ads and no INTERNET... DoseTrack 1.6.0: a water tracker and write-only Health Connect sync in an app with no Internet perm",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “clinics need appointment reminder systems” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “clinics need appointment reminder systems” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "How could I map a complex DTO to a Domain Aggregate in a Repository?",
+          "evidence_id": "stackexchange_softwareengineering_459112#c5",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459112/how-could-i-map-a-complex-dto-to-a-domain-aggregate-in-a-repository",
+          "snippet": "sense to be placed inside the domain layer, behind a factory - I've just read the \"Factories\" section from the blue book of DDD. Here is the DTO I receive from the API: // DTO defined in the Infrastructure Layer export type CurrentTreatmentResponseDTO = DTO< Array<{ group: { description: string; leg",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “clinics need appointment reminder systems” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “clinics need appointment reminder systems” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "fitness coaching accountability application",
+      "results": [
+        {
+          "title": "When should delegation be used over inheritance in application development?",
+          "evidence_id": "stackexchange_softwareengineering_461505#c5",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/461505/when-should-delegation-be-used-over-inheritance-in-application-development",
+          "snippet": "say, application or window controllers, but it's different from how I'm used to doing things, where you would just make a base Application class and have applications with different functionality inherit that class. When and why would you use delegation over inheritance in some common application de",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “fitness coaching accountability application” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “fitness coaching accountability application” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Show HN: Vestigo – Windows MCP server for driver and application development",
+          "evidence_id": "hn_50738836#c0",
+          "source": "hackernews",
+          "url": "https://github.com/nefarius/Vestigo",
+          "snippet": "Show HN: Vestigo – Windows MCP server for driver and application development Show HN: Vestigo – Windows MCP server for driver and application development Show HN: Vestigo – Windows MCP server for driver and application development https://news.ycombinator.com/item?id=50738836",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “fitness coaching accountability application” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “fitness coaching accountability application” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Multiple Applications, One Shared Slack Integration — How Would You Design It?",
+          "evidence_id": "stackexchange_softwareengineering_462691#c3",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/462691/multiple-applications-one-shared-slack-integration-how-would-you-design-it",
+          "snippet": "sender’s name and icon, but that doesn’t give each application its own entry under Slack’s Apps section. Notifications can end up in Slack’s generic notification feed rather than a dedicated application conversation. Creating separate Slack apps int developers Multiple Applications, One Shared Slack",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “fitness coaching accountability application” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “fitness coaching accountability application” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "How to segregate and name application services in DDD?",
+          "evidence_id": "stackexchange_softwareengineering_457042#c1",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/457042/how-to-segregate-and-name-application-services-in-ddd",
+          "snippet": "the classes and methods in the Application layer? Below is an example scenario that can be used to illustrate your answer. Let's say there is a CoffeeMachine aggregate with a set of methods similar to the following: Methods used by admins. AddIngredient AddIngredientContainer RefillContainers AddBev",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “fitness coaching accountability application” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “fitness coaching accountability application” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "online sellers manage returns manually",
+      "results": [
+        {
+          "title": "Single or multiple use cases for alternative actions in the same flow?",
+          "evidence_id": "stackexchange_softwareengineering_459279#c3",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459279/single-or-multiple-use-cases-for-alternative-actions-in-the-same-flow",
+          "snippet": "to model this scenario? Create three separate use cases (“Accept Offer”, “Reject Offer”, “Counteroffer”), or Create a single use case (“Manage Offer”) with alternative flows? I want to understand how to correctly apply UML in this situation, developers Single or multiple use cases for alternative ac",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “online sellers manage returns manually” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “online sellers manage returns manually” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Are there any functional approaches, to have variables that feel global (no need to pass them around explicitly), yet are local to an instance?",
+          "evidence_id": "stackexchange_softwareengineering_460529#c9",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/460529/are-there-any-functional-approaches-to-have-variables-that-feel-global-no-need",
+          "snippet": "// myLibrary/index.ts import fMod from './f'; export function initMyLibrary(name) { const myLibState = { instanceName: name }; const {f} = fMod(myLibState); myLibState.whatever: ()=>{ console.log(f()); }, return myLibState; } // myLibrary/f.ts export default function(myLibState) { return { f() { // ",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “online sellers manage returns manually” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “online sellers manage returns manually” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "product description generation for stores",
+      "results": [
+        {
+          "title": "We shipped the guard fix. The gate passed half the test — and caught a real bug.",
+          "evidence_id": "devto_5163679#c0",
+          "source": "devto",
+          "url": "https://dev.to/matthew_douglas_2fa684680/we-shipped-the-guard-fix-the-gate-passed-half-the-test-and-caught-a-real-bug-18gp",
+          "snippet": "We shipped the guard fix. The gate passed half the test — and caught a real bug. Before the next generation of our product can replace the live one, it has to pass a parity gate:... We shipped the guard fix. The gate passed half the test — and caught a real bug. Before the next generation of our pro",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “product description generation for stores” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “product description generation for stores” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "The kill switch answered 500. The chat couldn't reach the assistant. Both fixed live — the second one twice.",
+          "evidence_id": "devto_5161594#c1",
+          "source": "devto",
+          "url": "https://dev.to/matthew_douglas_2fa684680/the-kill-switch-answered-500-the-chat-couldnt-reach-the-assistant-both-fixed-live-the-second-50a7",
+          "snippet": "next generation of our product — six AI agents plus a... Tags: showdev, azure, node By Matthew Douglas on DEV https://dev.to/matthew_douglas_2fa684680/the-kill-switch-answered-500-the-chat-couldnt-reach-the-assistant-both-fixed-live-the-second-50a7",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “product description generation for stores” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “product description generation for stores” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Is exposing full backend entities to a Vue frontend a bad practice? A case for DTOs?",
+          "evidence_id": "stackexchange_softwareengineering_459306#c7",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459306/is-exposing-full-backend-entities-to-a-vue-frontend-a-bad-practice-a-case-for-d",
+          "snippet": "it) it's expected that I send it in the same structure I received it, so I'll be sending a nested structure with repeated data. Here's an example: { \"orderItem\": { \"productId\": \"PROD-45781\", \"schedule\": { \"scheduleId\": 88201 }, \"productDetails\": { \"productId\": \"PROD-45781\", \"tracking\": { \"level\": \"W",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “product description generation for stores” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “product description generation for stores” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "DDD - When a single physical entity in the problem space is represented as different concepts in code, how to link them together?",
+          "evidence_id": "stackexchange_softwareengineering_458437#c3",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/458437/ddd-when-a-single-physical-entity-in-the-problem-space-is-represented-as-diffe",
+          "snippet": "physical entity in the problem domain. My question is, how does the Sales bounded context and the Procurement bounded context know they are dealing with the same product? How do you find the same entity in the Sales context and Procurement context for reporting purposes? How do you store the identit",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “product description generation for stores” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “product description generation for stores” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "C#'s Aversion to Array",
+          "evidence_id": "stackexchange_softwareengineering_458639#c5",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/458639/cs-aversion-to-array",
+          "snippet": "or service that reads data from some data source, and sends back objects of that data to the caller. Most of that time, I'm doing a query from an SQL database or similar object store where the methods of access are pretty much distinct CRUD operations. There isn't much processing or derivation of da",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “product description generation for stores” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “product description generation for stores” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "inventory alerts for small retailers",
+      "results": [
+        {
+          "title": "Show HN: Rotabell – Open-source, single-container on-call and alert escalation",
+          "evidence_id": "hn_50736452#c0",
+          "source": "hackernews",
+          "url": "https://github.com/hermes-lekkas/rotabell-oss",
+          "snippet": "Show HN: Rotabell – Open-source, single-container on-call and alert escalation Show HN: Rotabell – Open-source, single-container on-call and alert escalation Show HN: Rotabell – Open-source, single-container on-call and alert escalation https://news.ycombinator.com/item?id=50736452",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “inventory alerts for small retailers” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “inventory alerts for small retailers” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "I Built an Open-Source GitHub Action That Turns Cryptographic Inventories into Interactive Dashboards",
+          "evidence_id": "devto_5161598#c0",
+          "source": "devto",
+          "url": "https://dev.to/mihir_bommisetty_0ae373f7/i-built-an-open-source-github-action-that-turns-cryptographic-inventories-into-interactive-1a46",
+          "snippet": "I Built an Open-Source GitHub Action That Turns Cryptographic Inventories into Interactive Dashboards What cryptographic algorithms are actually referenced in your codebase? RSA? ECDSA? Ed25519? AES?... I Built an Open-Source GitHub Action That Turns Cryptographic Inventories into Interactive Dashbo",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “inventory alerts for small retailers” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “inventory alerts for small retailers” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Show HN: Get HN Jobs",
+          "evidence_id": "hn_50723785#c0",
+          "source": "hackernews",
+          "url": "https://gethnjobs.com/",
+          "snippet": "Show HN: Get HN Jobs Structured job search for the monthly posts. Alerts too. Show HN: Get HN Jobs Structured job search for the monthly posts. Alerts too. https://news.ycombinator.com/item?id=50723785",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “inventory alerts for small retailers” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “inventory alerts for small retailers” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    },
+    {
+      "query": "creators analyse audience engagement",
+      "results": [
+        {
+          "title": "RBAC vs PBAC vs ACL",
+          "evidence_id": "stackexchange_softwareengineering_459230#c5",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459230/rbac-vs-pbac-vs-acl",
+          "snippet": "count as Policy-based Access Control or is it actually ACL? If it is Policy-based, then what would be the definition of an ACL scenario? If it is ACL, how would Policy-based differ in practice? Scenario B I have two tables: user-role user role A creator B reader role-endpoint role endpoint creator /",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “creators analyse audience engagement” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “creators analyse audience engagement” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "Flagging competitor Reels that beat their own baseline",
+          "evidence_id": "devto_5169964#c0",
+          "source": "devto",
+          "url": "https://dev.to/rishikesh_r_37ac98de304cb/flagging-competitor-reels-that-beat-their-own-baseline-2j26",
+          "snippet": "Flagging competitor Reels that beat their own baseline This is for creators and small social teams who look at competitors' Reels and try to guess what's... Flagging competitor Reels that beat their own baseline This is for creators and small social teams who look at competitors' Reels and try to gu",
+          "relevance": {
+            "m_abdullah": "Yes",
+            "m_abdullah_reason": "Competitor Reels ko baseline ke against analyse karna creator audience-engagement analysis ka direct workflow hai.",
+            "m_umar": "Yes",
+            "m_umar_reason": "Competitor Reels ko baseline ke against analyse karna creator audience-engagement analysis ka direct workflow hai.",
+            "agreed": "Yes",
+            "resolution": "Competitor Reels ko baseline ke against analyse karna creator audience-engagement analysis ka direct workflow hai."
+          }
+        }
+      ]
+    },
+    {
+      "query": "podcasters repurpose long recordings",
+      "results": [
+        {
+          "title": "Live tiles layout algorithm",
+          "evidence_id": "stackexchange_softwareengineering_458507#c7",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/458507/live-tiles-layout-algorithm",
+          "snippet": "be shifted (therefore still busy at the layout) only if these tiles can't be shifted further from their actual position (e.g. they are the at beginning of their group)). Resizing a tile (some shifting of other conflicting tiles may occur) Note : Tiles may be transferred across groups. Recordings Not",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “podcasters repurpose long recordings” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “podcasters repurpose long recordings” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "How to deal with long destruction times for objects in interactive applications?",
+          "evidence_id": "stackexchange_softwareengineering_460801#c12",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/460801/how-to-deal-with-long-destruction-times-for-objects-in-interactive-applications",
+          "snippet": "say I have a lot of freedom for how I interact with these plugins. Despite my control of the C api, I don't control the hardware itself. only the plugin interface design I use. Some of these pieces of hardware have long startup procedures entirely outside of my control, and sometimes they have long ",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “podcasters repurpose long recordings” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “podcasters repurpose long recordings” ka required problem/workflow evidence nahi deta."
+          }
+        },
+        {
+          "title": "I Built SlideViral: An AI Tool That Turns Long Videos Into Short Clips (and Schedules Them)",
+          "evidence_id": "devto_5180883#c0",
+          "source": "devto",
+          "url": "https://dev.to/shubham_rathi_583b9b77844/i-built-slideviral-an-ai-tool-that-turns-long-videos-into-short-clips-and-schedules-them-2cpp",
+          "snippet": "I Built SlideViral: An AI Tool That Turns Long Videos Into Short Clips (and Schedules Them) Every creator I know has the same problem: one great 45-minute podcast or YouTube video, and zero... I Built SlideViral: An AI Tool That Turns Long Videos Into Short Clips (and Schedules Them) Every creator I",
+          "relevance": {
+            "m_abdullah": "Yes",
+            "m_abdullah_reason": "Long podcast/video ko short clips mein convert aur schedule karna repurposing intent ko directly match karta hai.",
+            "m_umar": "Yes",
+            "m_umar_reason": "Long podcast/video ko short clips mein convert aur schedule karna repurposing intent ko directly match karta hai.",
+            "agreed": "Yes",
+            "resolution": "Long podcast/video ko short clips mein convert aur schedule karna repurposing intent ko directly match karta hai."
+          }
+        },
+        {
+          "title": "I built a 100% local browser extension so you never lose long form text again",
+          "evidence_id": "devto_5172905#c0",
+          "source": "devto",
+          "url": "https://dev.to/bl6e/i-built-a-100-local-browser-extension-so-you-never-lose-long-form-text-again-2ojb",
+          "snippet": "I built a 100% local browser extension so you never lose long form text again We've all been there: you spend 30 minutes filling out a job application, grant form, or long... I built a 100% local browser extension so you never lose long form text again We've all been there: you spend 30 minutes fill",
+          "relevance": {
+            "m_abdullah": "No",
+            "m_abdullah_reason": "Title/snippet “podcasters repurpose long recordings” ke required user problem aur workflow ko directly address nahi karta.",
+            "m_umar": "No",
+            "m_umar_reason": "Keyword ya niche overlap ho sakta hai, lekin exact query intent ka evidence supplied snippet mein nahi hai.",
+            "agreed": "No",
+            "resolution": "Exact-intent mismatch: result “podcasters repurpose long recordings” ka required problem/workflow evidence nahi deta."
+          }
+        }
+      ]
+    }
+  ]
+}

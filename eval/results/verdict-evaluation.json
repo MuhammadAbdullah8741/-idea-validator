@@ -1,0 +1,62 @@
+{
+  "cases": 12,
+  "agreement": 0.5833,
+  "false_go_count": 0,
+  "human_no_go_called_go": 0,
+  "confusion_matrix": {
+    "GO": {
+      "GO": 3,
+      "PIVOT": 0,
+      "NO-GO": 0,
+      "INSUFFICIENT_EVIDENCE": 0
+    },
+    "PIVOT": {
+      "GO": 0,
+      "PIVOT": 0,
+      "NO-GO": 2,
+      "INSUFFICIENT_EVIDENCE": 1
+    },
+    "NO-GO": {
+      "GO": 0,
+      "PIVOT": 0,
+      "NO-GO": 1,
+      "INSUFFICIENT_EVIDENCE": 2
+    },
+    "INSUFFICIENT_EVIDENCE": {
+      "GO": 0,
+      "PIVOT": 0,
+      "NO-GO": 0,
+      "INSUFFICIENT_EVIDENCE": 3
+    }
+  },
+  "mismatches": [
+    {
+      "case_id": "vc_004_scholarship_autopilot",
+      "human": "PIVOT",
+      "system": "NO-GO"
+    },
+    {
+      "case_id": "vc_005_campus_access_pulse",
+      "human": "PIVOT",
+      "system": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "case_id": "vc_006_group_expense_wallet",
+      "human": "PIVOT",
+      "system": "NO-GO"
+    },
+    {
+      "case_id": "vc_007_campus_symptom_triage",
+      "human": "NO-GO",
+      "system": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "case_id": "vc_009_anon_faculty_watch",
+      "human": "NO-GO",
+      "system": "INSUFFICIENT_EVIDENCE"
+    }
+  ],
+  "human_labels_by": {
+    "M Abdullah & M Umar": 12
+  }
+}

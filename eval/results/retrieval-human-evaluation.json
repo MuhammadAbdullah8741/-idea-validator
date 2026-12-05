@@ -1,0 +1,20 @@
+{
+  "verdict_cases": 12,
+  "verdict_labels": {
+    "GO": 3,
+    "PIVOT": 3,
+    "NO-GO": 3,
+    "INSUFFICIENT_EVIDENCE": 3
+  },
+  "queries": 20,
+  "results": 100,
+  "relevance_labels": {
+    "No": 93,
+    "Yes": 6,
+    "Unsure": 1
+  },
+  "hit_rate_at_5": 0.2,
+  "mean_reciprocal_rank": 0.15,
+  "precision_at_5": 0.06,
+  "synthetic_verdict_evidence": true
+}

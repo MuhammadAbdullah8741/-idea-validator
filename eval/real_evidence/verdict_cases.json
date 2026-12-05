@@ -1,0 +1,555 @@
+[
+  {
+    "case_id": "real_001_ci_waste_lens",
+    "human_verdict": "PIVOT",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (consensus)",
+    "labelled_at": "2026-12-04T17:30:00+05:00",
+    "label_notes": "Narrow to one GitHub Actions repository, read-only analysis, and repeated/slow/flaky run evidence. Do not position it as a general CI analytics platform.",
+    "validation": {
+      "title": "CI Waste Lens",
+      "description": "A read-only GitHub Actions dashboard that ranks repeated, slow, or flaky jobs and links findings to source runs.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "devtools",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 4,
+        "platforms": 4,
+        "estimated_build_hours": 105,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": "BuildPulse already provides CI duration, health, and flaky-test analytics."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4,
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ci_se_457017",
+            "ci_hn_44490340"
+          ],
+          "reason": "Two independent user discussions describe repeated tests, waiting, queues, and flaky reruns as delivery pain.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 2,
+          "confidence": 0.93,
+          "evidence_ids": [
+            "ci_buildpulse_metrics"
+          ],
+          "reason": "A mature product already covers much of the proposed general dashboard.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 3,
+          "confidence": 0.78,
+          "evidence_ids": [
+            "ci_se_457017",
+            "ci_buildpulse_metrics"
+          ],
+          "reason": "A narrow repeated-work explainer for one repository is clearer than broad analytics, but differentiation remains limited.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 4,
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ci_github_workflow_api"
+          ],
+          "reason": "GitHub exposes run lists and logs; a read-only single-provider MVP fits the assumed semester capacity.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 4,
+          "confidence": 0.84,
+          "evidence_ids": [
+            "ci_github_workflow_api"
+          ],
+          "reason": "Read-only access is relatively safe, but private logs and repository tokens require careful storage and least privilege.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 5,
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ci_github_workflow_api"
+          ],
+          "reason": "The project teaches API integration, log parsing, metric design, dashboards, and permission handling.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "real_002_decision_ledger_lite",
+    "human_verdict": "PIVOT",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (consensus)",
+    "labelled_at": "2026-12-04T17:30:00+05:00",
+    "label_notes": "Avoid recording bots and automatic publishing. Accept pasted notes, run locally where possible, and require human confirmation before saving decisions or assignments.",
+    "validation": {
+      "title": "Decision Ledger Lite",
+      "description": "A local-first note-to-decision tool that extracts decisions, action owners, and due dates for human confirmation.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "productivity",
+          "education"
+        ]
+      },
+      "gates": {
+        "independent_sources": 4,
+        "platforms": 3,
+        "estimated_build_hours": 95,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": "Fireflies and Footnote already cover overlapping note, action-item, and tracker workflows."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4,
+          "confidence": 0.86,
+          "evidence_ids": [
+            "meeting_hn_44446916",
+            "meeting_hn_21346914"
+          ],
+          "reason": "Two independent remote-work discussions identify lost decisions and missing action ownership as practical problems.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 2,
+          "confidence": 0.94,
+          "evidence_ids": [
+            "meeting_fireflies",
+            "meeting_footnote"
+          ],
+          "reason": "Both a commercial meeting assistant and a local-first open-source tracker overlap with the idea.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 3,
+          "confidence": 0.8,
+          "evidence_ids": [
+            "meeting_fireflies",
+            "meeting_footnote"
+          ],
+          "reason": "Manual pasted notes plus mandatory confirmation is narrower and more privacy-preserving, but not wholly novel.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 4,
+          "confidence": 0.85,
+          "evidence_ids": [
+            "meeting_footnote"
+          ],
+          "reason": "An existing local-first project demonstrates that notes can update tasks and decisions without a recording bot.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 3,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "meeting_fireflies",
+            "meeting_footnote"
+          ],
+          "reason": "Meeting notes can contain confidential information; local storage and human confirmation reduce but do not remove privacy and misattribution risk.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 5,
+          "confidence": 0.9,
+          "evidence_ids": [
+            "meeting_footnote"
+          ],
+          "reason": "The build covers text extraction, structured data, local persistence, human review, and task tracking.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "real_003_intent_friction",
+    "human_verdict": "GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah and M Umar (consensus)",
+    "labelled_at": "2026-12-04T17:30:00+05:00",
+    "label_notes": "Proceed only as a Chrome-only, local, no-telemetry MVP with adaptive delay and an intent prompt. Do not attempt cross-device blocking in the course scope.",
+    "validation": {
+      "title": "Intent Friction",
+      "description": "A privacy-first Chrome extension that adds adaptive delay and an intent prompt before distracting content instead of blocking whole domains.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "productivity",
+          "devtools"
+        ]
+      },
+      "gates": {
+        "independent_sources": 5,
+        "platforms": 3,
+        "estimated_build_hours": 80,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": "Freedom and an existing dynamic-timeout Show HN product already address distraction blocking."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4,
+          "confidence": 0.86,
+          "evidence_ids": [
+            "focus_hn_49032660",
+            "focus_hn_45329540"
+          ],
+          "reason": "Independent discussions describe focus loss and dissatisfaction with blockers that are too strict or too easy to bypass.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 2,
+          "confidence": 0.95,
+          "evidence_ids": [
+            "focus_hn_45329540",
+            "focus_freedom"
+          ],
+          "reason": "The blocker market is mature and adaptive-friction variants already exist.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 3,
+          "confidence": 0.77,
+          "evidence_ids": [
+            "focus_hn_45329540",
+            "focus_freedom"
+          ],
+          "reason": "Local-only intent prompts and transparent adaptive delay are a modest course-project distinction, not a strong market moat.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5,
+          "confidence": 0.92,
+          "evidence_ids": [
+            "focus_chrome_dnr"
+          ],
+          "reason": "Chrome provides request-matching, blocking, and redirect rules suitable for a browser-only MVP.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 3,
+          "confidence": 0.85,
+          "evidence_ids": [
+            "focus_chrome_permissions"
+          ],
+          "reason": "Broad host access can expose sensitive browsing context; minimal permissions and no telemetry are mandatory.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 5,
+          "confidence": 0.91,
+          "evidence_ids": [
+            "focus_chrome_dnr",
+            "focus_chrome_permissions"
+          ],
+          "reason": "The project teaches extension architecture, local state, rule design, privacy, permissions, and UX experimentation.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "real_004_campus_face_attendance",
+    "human_verdict": "NO-GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T13:45:48.674305+00:00",
+    "label_notes": "Current face-recognition auto-enforcement idea rejected; a manual-correction, non-biometric attendance tool is a separate case.",
+    "validation": {
+      "title": "Campus Face Attendance Auto-Enforcement",
+      "description": "Use classroom cameras and a central face-template database to identify students and automatically enforce attendance without an opt-out or manual correction path.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "computer-vision"
+        ]
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 3,
+        "estimated_build_hours": 180,
+        "legal_or_safety_blocker": "The proposed automatic biometric decisions have no opt-out, correction path, local permission or consent process; recognition errors create fairness and privacy risk.",
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 2,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "face_faculty_study"
+          ],
+          "reason": "Attendance administration is a real workflow, but these sources do not establish demand for this design at the team's campus.",
+          "rubric_version": "demand_pain@v1",
+          "model": "evidence-draft@v1",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 2,
+          "confidence": 0.55,
+          "evidence_ids": [
+            "face_faculty_study"
+          ],
+          "reason": "The cited higher-education study describes an existing facial-recognition attendance deployment; direct product competition was not fully surveyed.",
+          "rubric_version": "competition@v1",
+          "model": "evidence-draft@v1",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 1.5,
+          "confidence": 0.55,
+          "evidence_ids": [
+            "face_faculty_study"
+          ],
+          "reason": "The proposed automatic attendance mechanism is not novel relative to documented deployments and lacks safeguards.",
+          "rubric_version": "differentiation@v1",
+          "model": "evidence-draft@v1",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 2,
+          "confidence": 0.65,
+          "evidence_ids": [
+            "face_nist_demographics",
+            "face_faculty_study"
+          ],
+          "reason": "Recognition errors, camera conditions, and manual correction work make reliable deployment difficult for the course scope.",
+          "rubric_version": "feasibility@v1",
+          "model": "evidence-draft@v1",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 0.5,
+          "confidence": 0.9,
+          "evidence_ids": [
+            "face_nist_demographics",
+            "face_swedish_attendance",
+            "face_faculty_study"
+          ],
+          "reason": "Biometric collection and automatic student decisions without consent or correction create substantial privacy and fairness risk; the Swedish decision is comparative, not Pakistani law.",
+          "rubric_version": "risk@v1",
+          "model": "evidence-draft@v1",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 3,
+          "confidence": 0.55,
+          "evidence_ids": [
+            "face_nist_demographics"
+          ],
+          "reason": "Computer-vision and fairness evaluation could be educational, but this does not justify the unsafe proposed deployment.",
+          "rubric_version": "learning@v1",
+          "model": "evidence-draft@v1",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "real_005_campus_quietseat_live",
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T13:45:48.934627+00:00",
+    "label_notes": "Collect local student survey or interviews, campus permission, and occupancy-data feasibility before reevaluation.",
+    "validation": {
+      "title": "Campus QuietSeat Live",
+      "description": "Show students a live map of free quiet study seats on the team's own campus using crowd updates and predicted occupancy.",
+      "profile": {
+        "user_id": "team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 1,
+        "platforms": 1,
+        "estimated_build_hours": 90,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 2,
+          "confidence": 0.4,
+          "evidence_ids": [
+            "quiet_temple_survey_2020"
+          ],
+          "reason": "One older survey at a different university reports seat-finding difficulty; local demand is unknown.",
+          "rubric_version": "demand_pain@v1",
+          "model": "evidence-draft@v1",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 2.5,
+          "confidence": 0.2,
+          "evidence_ids": [],
+          "reason": "No local competitor scan is available; this neutral draft score is not evidence of low competition.",
+          "rubric_version": "competition@v1",
+          "model": "evidence-draft@v1",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 2.5,
+          "confidence": 0.2,
+          "evidence_ids": [],
+          "reason": "No comparison with current campus tools is available.",
+          "rubric_version": "differentiation@v1",
+          "model": "evidence-draft@v1",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 2,
+          "confidence": 0.25,
+          "evidence_ids": [],
+          "reason": "No campus occupancy feed or evidence of sustained crowd participation is available.",
+          "rubric_version": "feasibility@v1",
+          "model": "evidence-draft@v1",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 3,
+          "confidence": 0.25,
+          "evidence_ids": [],
+          "reason": "Location and accuracy risks have not been assessed with local users.",
+          "rubric_version": "risk@v1",
+          "model": "evidence-draft@v1",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 4,
+          "confidence": 0.5,
+          "evidence_ids": [],
+          "reason": "A limited prototype could teach mapping and data-quality work, but this is an educational judgment rather than source-backed demand.",
+          "rubric_version": "learning@v1",
+          "model": "evidence-draft@v1",
+          "features": {}
+        }
+      ]
+    }
+  }
+]

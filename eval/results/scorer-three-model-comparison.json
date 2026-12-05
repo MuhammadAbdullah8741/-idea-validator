@@ -1,0 +1,51 @@
+{
+  "dataset": "jobs\\finetune\\datasets\\split\\test.jsonl",
+  "reviewed_examples": 11,
+  "prompt_format": "compact-v1",
+  "max_output_tokens": 192,
+  "results": [
+    {
+      "model": "base",
+      "examples": 11,
+      "scored": 0,
+      "mae": null,
+      "within_one": null,
+      "json_validity": 0.0,
+      "valid_evidence_share": 0.0,
+      "mean_latency_ms": 61155.65
+    },
+    {
+      "model": "finetuned",
+      "examples": 11,
+      "scored": 8,
+      "mae": 2.4625,
+      "within_one": 0.25,
+      "json_validity": 0.7273,
+      "valid_evidence_share": 0.3636,
+      "mean_latency_ms": 46650.5
+    },
+    {
+      "model": "hosted",
+      "examples": 11,
+      "scored": 11,
+      "mae": 0.8182,
+      "within_one": 0.8182,
+      "json_validity": 1.0,
+      "valid_evidence_share": 0.3636,
+      "mean_latency_ms": 9741.8,
+      "distinct_predicted_scores": 3,
+      "score_collapse_detected": false,
+      "input_tokens": 5549,
+      "output_tokens": 1181,
+      "free_tier_cost_usd": 0.0,
+      "paid_standard_estimate_usd": 0.0046172
+    }
+  ],
+  "hosted_model": "gemini-3.5-flash-lite",
+  "hosted_cost_is_estimate": true,
+  "hosted_pricing_reference": "https://ai.google.dev/gemini-api/docs/pricing",
+  "source_reports": [
+    "artifacts\\evaluation-base-vs-finetuned.json",
+    "artifacts\\hosted-gemini-heldout.json"
+  ]
+}

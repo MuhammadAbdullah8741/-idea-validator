@@ -1,0 +1,9 @@
+﻿HPA load test 2026-12-04T16:14:30.6422299+05:00
+Before: api replicas=2, CPU target=70%, idle utilization=2%
+During:
+NAME   REFERENCE        TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+api    Deployment/api   cpu: 133%/70%   2         5         4          12m
+NAME                  CPU(cores)   MEMORY(bytes)
+api-ffd6b545f-c4hrf   133m         71Mi
+api-ffd6b545f-mcd8r   133m         71Mi
+ready=4 desired=4

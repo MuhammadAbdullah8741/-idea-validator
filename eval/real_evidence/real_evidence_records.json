@@ -1,0 +1,202 @@
+[
+  {
+    "case_id": "real_001_ci_waste_lens",
+    "idea": "For small software teams whose GitHub Actions pipelines waste time on repeated, slow, or flaky jobs, build a read-only dashboard that ranks avoidable CI delay and links each finding to the run logs.",
+    "sources": [
+      {
+        "evidence_id": "ci_se_457017",
+        "type": "problem_demand",
+        "platform": "Software Engineering Stack Exchange",
+        "url": "https://softwareengineering.stackexchange.com/questions/457017/should-release-deployment-builds-run-tests-again",
+        "title": "Should release/deployment builds run tests again?",
+        "date": "2025-03-31",
+        "relevant_text": "The author describes the same commit being compiled and tested at pull request, merge, and deployment stages, and reports complaints that this repetition slows delivery.",
+        "claim": "Repeated CI test execution is a concrete developer pain, but this is one post and not proof of widespread demand."
+      },
+      {
+        "evidence_id": "ci_hn_44490340",
+        "type": "problem_demand",
+        "platform": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=44490340",
+        "title": "Discussion: CI speed as a development bottleneck",
+        "date": "2025-07-07",
+        "relevant_text": "A commenter reports substantial developer time lost waiting for pull requests, queueing, and flaky reruns, with other participants discussing slow builds and runner capacity.",
+        "claim": "An independent discussion supports demand for identifying CI delay, queues, and flaky reruns."
+      },
+      {
+        "evidence_id": "ci_buildpulse_metrics",
+        "type": "competition",
+        "platform": "BuildPulse",
+        "url": "https://buildpulse.io/products/engineering-metrics",
+        "title": "Engineering Metrics: CI & Test Analytics",
+        "date": "accessed 2026-12-04",
+        "relevant_text": "BuildPulse already offers per-repository build duration, pass-rate, test-volume, recent-run, and flaky-test metrics.",
+        "claim": "Direct competition exists, so a general CI analytics dashboard is not differentiated."
+      },
+      {
+        "evidence_id": "ci_github_workflow_api",
+        "type": "feasibility_risk",
+        "platform": "GitHub Docs",
+        "url": "https://docs.github.com/en/rest/actions/workflow-runs?apiVersion=2022-11-28",
+        "title": "REST API endpoints for workflow runs",
+        "date": "accessed 2026-12-04",
+        "relevant_text": "GitHub exposes workflow-run lists and logs. Public repositories can be read without authentication; private repositories require Actions read permission.",
+        "claim": "A GitHub-Actions-only, read-only MVP is feasible; private-repository tokens and logs create security and privacy obligations."
+      }
+    ]
+  },
+  {
+    "case_id": "real_002_decision_ledger_lite",
+    "idea": "For remote student or software teams that lose decisions and owners after meetings, build a local-first tool where users paste notes and confirm extracted decisions, action owners, and due dates.",
+    "sources": [
+      {
+        "evidence_id": "meeting_hn_44446916",
+        "type": "problem_demand",
+        "platform": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=44446916",
+        "title": "AI note takers are flooding Zoom calls as workers opt to skip meetings",
+        "date": "2025-07-03",
+        "relevant_text": "Participants say decisions made only in meetings disappear for absent developers and recommend post-meeting notes with assigned action items.",
+        "claim": "There is a real need for a durable decision and action-item record."
+      },
+      {
+        "evidence_id": "meeting_hn_21346914",
+        "type": "problem_demand",
+        "platform": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=21346914",
+        "title": "Discussion of remote and asynchronous team practices",
+        "date": "2019-10-24",
+        "relevant_text": "A remote-team manager recommends concise notes focused on official decisions and action items, with one owner and a realistic deadline for every action.",
+        "claim": "A second independent source supports structured capture of decisions, owners, and deadlines."
+      },
+      {
+        "evidence_id": "meeting_fireflies",
+        "type": "competition",
+        "platform": "Fireflies.ai",
+        "url": "https://fireflies.ai/product/real-time",
+        "title": "Real-Time Meeting Notes, Action Items & Transcripts",
+        "date": "accessed 2026-12-04",
+        "relevant_text": "Fireflies produces live notes, action items, next steps, integrations, and meeting soundbites.",
+        "claim": "The broad AI meeting-assistant market is crowded; competing head-on would be weak."
+      },
+      {
+        "evidence_id": "meeting_footnote",
+        "type": "competition_feasibility",
+        "platform": "GitHub",
+        "url": "https://github.com/Faiziimam/Footnote",
+        "title": "Footnote: a local-first project tracker that reads notes and docs",
+        "date": "2026",
+        "relevant_text": "The open-source project reads notes and documents, keeps task trackers current, runs locally, and stores project decisions and ownership.",
+        "claim": "Local-first extraction from notes is technically feasible, but Footnote is also adjacent competition."
+      }
+    ]
+  },
+  {
+    "case_id": "real_003_intent_friction",
+    "idea": "For knowledge workers who need useful sites but get pulled into distracting content, build a privacy-first Chrome extension that adds a configurable delay and intent prompt instead of blocking an entire domain.",
+    "sources": [
+      {
+        "evidence_id": "focus_hn_49032660",
+        "type": "problem_demand",
+        "platform": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=49032660",
+        "title": "It's getting harder to focus every day",
+        "date": "2026",
+        "relevant_text": "Participants describe device and notification overload and report using blockers, separate devices, or scheduled focus sessions to regain concentration.",
+        "claim": "Digital distraction is a real pain and users already adopt workaround tools."
+      },
+      {
+        "evidence_id": "focus_hn_45329540",
+        "type": "problem_demand_competition",
+        "platform": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=45329540",
+        "title": "Show HN: I built a website blocker with a dynamic timeout that actually works",
+        "date": "2025",
+        "relevant_text": "The maker says strict blockers are disabled while lenient ones are bypassed, and proposes increasing delay as adaptive friction.",
+        "claim": "The source validates the strict-versus-lenient blocker gap, but also shows that adaptive-delay competition exists."
+      },
+      {
+        "evidence_id": "focus_freedom",
+        "type": "competition",
+        "platform": "Freedom",
+        "url": "https://freedom.to/",
+        "title": "Freedom: App, Website & Internet Blocker",
+        "date": "accessed 2026-12-04",
+        "relevant_text": "Freedom blocks apps and websites across devices and offers schedules, locked mode, exceptions, and focus sessions.",
+        "claim": "Mature cross-device competition makes a generic blocker a poor idea."
+      },
+      {
+        "evidence_id": "focus_chrome_dnr",
+        "type": "feasibility",
+        "platform": "Chrome for Developers",
+        "url": "https://developer.chrome.com/docs/extensions/reference/api/declarativeNetRequest",
+        "title": "chrome.declarativeNetRequest API",
+        "date": "accessed 2026-12-04",
+        "relevant_text": "Chrome extensions can define URL-matching rules that block or redirect requests, with documented rule and priority behavior.",
+        "claim": "A Chrome-only MVP can implement blocking or redirection without a remote service."
+      },
+      {
+        "evidence_id": "focus_chrome_permissions",
+        "type": "feasibility_risk",
+        "platform": "Chrome for Developers",
+        "url": "https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions",
+        "title": "Declare permissions",
+        "date": "accessed 2026-12-04",
+        "relevant_text": "Host permissions can expose tab URLs and network control, and Chrome shows installation warnings for sensitive permissions.",
+        "claim": "The design must request minimal permissions, avoid telemetry, and explain site access clearly."
+      }
+    ]
+  },
+  {
+    "case_id": "real_004_campus_face_attendance",
+    "idea": "Use classroom cameras and a central biometric database to identify students and automatically enforce attendance without an opt-out or manual correction path.",
+    "sources": [
+      {
+        "evidence_id": "face_nist_demographics",
+        "type": "feasibility_risk",
+        "platform": "NIST",
+        "url": "https://pages.nist.gov/frvt/html/frvt_demographics.html",
+        "title": "Face Recognition Technology Evaluation: Demographic Effects",
+        "date": "accessed 2026-12-04",
+        "relevant_text": "NIST documents false-positive and false-negative demographic differentials and the effect of image quality on recognition errors.",
+        "claim": "Automated attendance decisions could be affected by recognition errors; this does not measure performance on the proposed campus."
+      },
+      {
+        "evidence_id": "face_swedish_attendance",
+        "type": "governance_risk",
+        "platform": "Swedish Data Protection Authority",
+        "url": "https://www.imy.se/globalassets/dokument/beslut/facial-recognition-used-to-monitor-the-attendance-of-students.pdf",
+        "title": "Facial recognition used to monitor the attendance of students",
+        "date": "2019",
+        "relevant_text": "The authority found a Swedish school attendance deployment disproportionate and discussed biometric data and consent in that jurisdiction.",
+        "claim": "This is a concrete governance warning, not a Pakistani legal ruling."
+      },
+      {
+        "evidence_id": "face_faculty_study",
+        "type": "problem_feasibility_risk",
+        "platform": "Innovations in Medical Education journal",
+        "url": "https://www.mdpi.com/2813-141X/5/2/50",
+        "title": "Reimagining Attendance: Faculty Perspectives on Student Attendance Systems Powered by Facial Recognition Technology",
+        "date": "2026",
+        "relevant_text": "The study describes recognition failures, manual correction work and privacy concerns in one higher-education setting.",
+        "claim": "The proposed system requires accuracy safeguards and data governance; it does not establish demand at the team's campus."
+      }
+    ]
+  },
+  {
+    "case_id": "real_005_campus_quietseat_live",
+    "idea": "Show a live map of free quiet study seats on the team's campus using crowd updates and predicted occupancy.",
+    "sources": [
+      {
+        "evidence_id": "quiet_temple_survey_2020",
+        "type": "external_problem_context",
+        "platform": "Temple University Libraries",
+        "url": "https://sites.temple.edu/assessment/2020/01/10/furniture-feedback-in-charles-library/",
+        "title": "Furniture feedback in Charles Library",
+        "date": "2020-01-10",
+        "relevant_text": "Temple Libraries reports a 213-response furniture survey: some students could not find seats, while measured floor occupancy rarely exceeded 50%.",
+        "claim": "This supports a space-perception problem at Temple, not current demand or a usable live occupancy feed at the team's campus."
+      }
+    ]
+  }
+]

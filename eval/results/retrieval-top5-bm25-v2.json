@@ -1,0 +1,2396 @@
+{
+  "captured_at_utc": "2026-12-04T14:10:46.878870+00:00",
+  "kb_url": "http://localhost:8002",
+  "coverage": {
+    "cards": 1555,
+    "chunks": 5355,
+    "sources": {
+      "devto": 499,
+      "hackernews": 602,
+      "stackexchange": 454
+    },
+    "niches": {
+      "showdev": 499,
+      "webdev": 231,
+      "javascript": 117,
+      "gamedev": 33,
+      "other": 412,
+      "neovim": 1,
+      "rust": 17,
+      "windows": 12,
+      "opensource": 98,
+      "devtools": 527,
+      "ai": 107,
+      "hackathon": 10,
+      "telegram": 1,
+      "cybersecurity": 2,
+      "security": 24,
+      "mcp": 8,
+      "laravel": 4,
+      "php": 12,
+      "llm": 4,
+      "software": 5,
+      "tools": 31,
+      "productivity": 222,
+      "githubactions": 4,
+      "devops": 9,
+      "nextjs": 15,
+      "github": 12,
+      "java": 36,
+      "dotnet": 1,
+      "svg": 3,
+      "design": 53,
+      "tutorial": 14,
+      "electron": 2,
+      "education": 57,
+      "extensions": 10,
+      "buildinpublic": 26,
+      "node": 8,
+      "fintech": 45,
+      "android": 25,
+      "testing": 24,
+      "mobile": 8,
+      "ecommerce": 79,
+      "c": 9,
+      "vscode": 1,
+      "extension": 1,
+      "seo": 12,
+      "macos": 4,
+      "agents": 6,
+      "react": 15,
+      "css": 5,
+      "algorithms": 12,
+      "kiroween2026": 1,
+      "python": 41,
+      "datascience": 1,
+      "webgl": 3,
+      "kiro": 5,
+      "kiroween": 3,
+      "abotwrotethis": 6,
+      "retrocomputing": 1,
+      "cpp": 2,
+      "graphics": 1,
+      "christmas": 10,
+      "promptengineering": 1,
+      "notetaking": 1,
+      "writing": 2,
+      "gradle": 1,
+      "git": 16,
+      "api": 15,
+      "music": 4,
+      "claude": 8,
+      "frontend": 6,
+      "html": 6,
+      "machinelearning": 8,
+      "gaming": 3,
+      "cloudflare": 9,
+      "architecture": 59,
+      "websocket": 1,
+      "threejs": 6,
+      "typescript": 21,
+      "ios": 12,
+      "selfhosted": 6,
+      "creator-tools": 72,
+      "braziliandevs": 1,
+      "design-patterns": 29,
+      "c++": 33,
+      "constructors": 1,
+      "code-organization": 1,
+      "random": 2,
+      "posix": 1,
+      "uml": 14,
+      "use-case": 6,
+      "functional-requirements": 1,
+      "database": 30,
+      "multitenancy": 2,
+      "sqlite": 1,
+      "spring-boot": 4,
+      "programming-practices": 3,
+      "static-analysis": 1,
+      "requirements": 5,
+      "user-experience": 1,
+      "automation": 10,
+      "strings": 1,
+      "internet": 1,
+      "uuid": 2,
+      "embedded-systems": 6,
+      "class-design": 5,
+      "class-diagram": 5,
+      "memory": 6,
+      "hardware": 4,
+      "cpu": 1,
+      "arm": 1,
+      "64-bit": 1,
+      "event-sourcing": 4,
+      "data-modeling": 3,
+      "version-control": 15,
+      "caching": 7,
+      "networking": 6,
+      "browser": 1,
+      "client-side": 1,
+      "load-balancing": 1,
+      "performance": 9,
+      "file-handling": 3,
+      "io": 2,
+      "parallel-programming": 1,
+      "web-applications": 6,
+      "time": 1,
+      "implementations": 3,
+      "hashing": 2,
+      "object-oriented": 20,
+      "encapsulation": 2,
+      "architectural-patterns": 12,
+      ".net-core": 5,
+      "configuration": 5,
+      "default-values": 1,
+      "domain-driven-design": 28,
+      "cqrs": 5,
+      "clean-architecture": 10,
+      "http": 7,
+      "backend": 12,
+      "languageexchange": 1,
+      "folcadi": 1,
+      "flutter": 5,
+      "iot": 2,
+      "discuss": 5,
+      "startup": 10,
+      "plex": 1,
+      "whisper": 1,
+      "career": 6,
+      "wordpress": 2,
+      "astro": 2,
+      "vercel": 1,
+      "uidesign": 1,
+      "indiegame": 2,
+      "privacy": 33,
+      "email": 1,
+      "pdf": 20,
+      "analytics": 1,
+      "godot": 1,
+      "minecraft": 1,
+      "research": 1,
+      "documentation": 5,
+      "sideprojects": 12,
+      "gta6port": 1,
+      "data": 3,
+      "bunjs": 1,
+      "news": 2,
+      "cad": 3,
+      "woodworking": 3,
+      "engineering": 3,
+      "softwaredevelopment": 3,
+      "computervision": 1,
+      "swift": 5,
+      "linux": 12,
+      "aiagents": 1,
+      "tax": 1,
+      "unrealengine": 1,
+      "npm": 2,
+      "programming": 6,
+      "unicode": 2,
+      "chatgpt": 1,
+      "webscraping": 1,
+      "ffmpeg": 1,
+      "webrtc": 1,
+      "webassembly": 3,
+      "cli": 3,
+      "gemini": 1,
+      "ui": 2,
+      "aws": 3,
+      "azure": 7,
+      "travel": 1,
+      "dart": 1,
+      "nocode": 1,
+      "i18n": 5,
+      "announcement": 5,
+      "discord": 2,
+      "chrome": 2,
+      "rag": 1,
+      "beginners": 8,
+      "postgres": 9,
+      "google": 1,
+      "animation": 4,
+      "saas": 7,
+      "ux": 2,
+      "video": 8,
+      "unity3d": 1,
+      "youtube": 1,
+      "history": 3,
+      "capabilitybasedsecurity": 1,
+      "faulttolerance": 1,
+      "community": 1,
+      "astronomy": 1,
+      "softwareengineering": 2,
+      "mvc": 3,
+      "node.js": 7,
+      "terminology": 9,
+      "business": 1,
+      "logging": 3,
+      "readability": 2,
+      "grammar": 1,
+      "operating-systems": 1,
+      "state": 4,
+      "low-level": 1,
+      "system": 3,
+      "naming-standards": 1,
+      "multithreading": 4,
+      "raii": 2,
+      "rule-of-three": 1,
+      "proxy": 1,
+      "database-design": 14,
+      "mysql": 4,
+      "resources": 2,
+      "allocation": 1,
+      "multiprocessing": 2,
+      "frameworks": 3,
+      "extensibility": 2,
+      "microservices": 10,
+      "monolith": 2,
+      "orm": 3,
+      "artificial-intelligence": 11,
+      "natural-language-processing": 1,
+      "mvvm": 7,
+      "error-handling": 4,
+      "floating-point": 1,
+      "big-data": 1,
+      "gpu": 2,
+      "front-end": 7,
+      "unit-testing": 12,
+      ".net": 11,
+      "kotlin": 5,
+      "user-interface": 3,
+      "asynchronous-programming": 2,
+      "web-development": 7,
+      "redirect": 1,
+      "branching": 2,
+      "release-management": 7,
+      "json": 3,
+      "query": 2,
+      "document-databases": 1,
+      "exceptions": 4,
+      "segmentation": 1,
+      "sql": 3,
+      "sockets": 2,
+      "offline": 1,
+      "concurrency": 6,
+      "distributed-system": 13,
+      "c#": 17,
+      "onion-architecture": 2,
+      "x86": 1,
+      "information-presentation": 1,
+      "relational-database": 3,
+      "transaction": 2,
+      "deployment": 1,
+      "release": 1,
+      "p2p": 2,
+      "systems": 1,
+      "modeling": 2,
+      "diagrams": 3,
+      "login": 2,
+      "dataflow": 2,
+      "data-flow-diagram": 3,
+      "data-structures": 10,
+      "scheduling": 3,
+      "gui": 3,
+      "apache-kafka": 1,
+      "eventual-consistency": 1,
+      "system-architecture": 1,
+      "wpf": 3,
+      "async": 3,
+      "server": 5,
+      "kernel": 1,
+      "rest": 14,
+      "controller": 1,
+      "authentication": 13,
+      "modules": 1,
+      "pthreads": 2,
+      "game-development": 3,
+      "graph": 3,
+      "boost": 1,
+      "tdd": 2,
+      "bdd": 1,
+      "single-page-apps": 2,
+      "project-structure": 3,
+      "namespace": 1,
+      "salesforce": 1,
+      "jwt": 4,
+      "functional-programming": 4,
+      "static-typing": 2,
+      "firebase": 1,
+      "business-logic": 4,
+      "finite-state-machine": 2,
+      "algorithm-analysis": 2,
+      "websites": 1,
+      "web-scraping": 1,
+      "redis": 1,
+      "chess": 1,
+      "object-oriented-design": 8,
+      "protocol": 5,
+      "endianness": 1,
+      "trees": 3,
+      "scalability": 5,
+      "boundaries": 1,
+      "encryption": 1,
+      "functional-testing": 2,
+      "interfaces": 6,
+      "facade": 1,
+      "event-programming": 1,
+      "refactoring": 5,
+      "conditions": 2,
+      "control-flow": 2,
+      "naming": 7,
+      "libraries": 4,
+      "client": 1,
+      "repository": 5,
+      "entity": 2,
+      "map": 2,
+      "dictionary": 2,
+      "firmware": 1,
+      "remotion": 1,
+      "language-design": 4,
+      "appstore": 4,
+      "batch": 1,
+      "learning": 2,
+      "qa": 2,
+      "monitoring": 3,
+      "notifications": 1,
+      "system-reliability": 3,
+      "observability": 2,
+      "cyclomatic-complexity": 1,
+      "goals": 1,
+      "immutability": 1,
+      "mutable": 1,
+      "getters": 1,
+      "instance": 2,
+      "strategy": 1,
+      "rate-limiting": 2,
+      "change": 1,
+      "estimation": 2,
+      "nhibernate": 1,
+      "command-line": 1,
+      "environment": 2,
+      "repository-pattern": 3,
+      "data-access": 1,
+      "dynamic-linking": 1,
+      "debugging": 5,
+      "dependency-injection": 3,
+      "domain-model": 5,
+      "n-tier": 2,
+      "spring": 3,
+      "electronics": 1,
+      "bitwise-operators": 1,
+      "webgpu": 2,
+      "a11y": 1,
+      "serialization": 2,
+      "integration-tests": 5,
+      "xunit": 1,
+      "oauth2": 2,
+      "oauth": 1,
+      "callbacks": 1,
+      "validation": 4,
+      "polymorphism": 2,
+      "plugin-architecture": 1,
+      "globals": 3,
+      "sequence-diagram": 3,
+      "type-systems": 2,
+      "application-design": 2,
+      "datetime": 1,
+      "timezone": 1,
+      "parallelism": 1,
+      "null": 1,
+      "generics": 1,
+      "sdlc": 2,
+      "powershell": 1,
+      "r": 1,
+      "visualization": 1,
+      "virtual-inheritance": 1,
+      "reactnative": 1,
+      "vue": 1,
+      "vim": 2,
+      "supabase": 1,
+      "claudecode": 1,
+      "freelance": 2,
+      "spreadsheet": 2,
+      "bots": 1,
+      "terraform": 1,
+      "health": 11,
+      "cnc": 2,
+      "cloushowdev": 1,
+      "excel": 2,
+      "xml": 1,
+      "opendata": 1,
+      "robotics": 1,
+      "finance": 1,
+      "blender": 1,
+      "3dprinting": 1,
+      "portfolio": 1,
+      "movies": 1,
+      "tooling": 2,
+      "india": 1,
+      "go": 5,
+      "webcodecs": 1,
+      "dataengineering": 1,
+      "nonprofits": 1,
+      "podcast": 1,
+      "tiktok": 1,
+      "contentcreation": 1,
+      "coding-style": 2,
+      "clean-code": 5,
+      "search": 2,
+      "order": 1,
+      "asp.net-mvc": 3,
+      "web-api": 5,
+      "razor": 2,
+      "versioning": 2,
+      "maven": 1,
+      "continuous-integration": 6,
+      "dependency-management": 3,
+      "build-system": 1,
+      "monorepo": 3,
+      "development-methodologies": 1,
+      "api-design": 19,
+      "code-reviews": 5,
+      "metrics": 1,
+      "tracing": 1,
+      "semantic-versioning": 2,
+      "entity-framework": 3,
+      "sql-server": 3,
+      "asp.net-core": 3,
+      "rbac": 2,
+      "separation-of-concerns": 5,
+      "abstraction": 1,
+      "layers": 1,
+      "anti-patterns": 1,
+      "parameters": 2,
+      "dynamic-typing": 2,
+      "code-smell": 1,
+      "patterns-and-practices": 2,
+      "builds": 1,
+      "continuous-delivery": 4,
+      "packages": 1,
+      "scripting": 2,
+      "coding-standards": 3,
+      "templates": 1,
+      "reusability": 1,
+      "licensing": 1,
+      "aggregate": 2,
+      "invariants": 2,
+      "strategy-pattern": 1,
+      "user-control": 1,
+      "service-locator": 1,
+      "circular-dependency": 1,
+      "javafx": 1,
+      "storage": 2,
+      "development-process": 2,
+      "process": 1,
+      "configuration-management": 2,
+      "compiler": 1,
+      "meta-programming": 1,
+      "struct": 1,
+      "iso": 1,
+      "oracle": 1,
+      "dbms": 1,
+      "decision-making": 1,
+      "jpa": 2,
+      "services": 1,
+      "relational-modelling": 1,
+      "docker": 3,
+      "test-coverage": 1,
+      "workflows": 4,
+      "solid": 3,
+      "dependency-inversion": 1,
+      "language-features": 2,
+      "code-quality": 3,
+      "methodology": 1,
+      "inheritance": 2,
+      "programming-languages": 2,
+      "scrum": 1,
+      "duplicate-keys": 2,
+      "authorization": 5,
+      "api-gateway": 1,
+      "web-framework": 1,
+      "payment": 2,
+      "windows-8": 1,
+      "windows-10": 1,
+      "angular": 1,
+      "optimization": 3,
+      "support": 1,
+      "directory-structure": 2,
+      "csv": 1,
+      "synchronization": 1,
+      "tagging": 1,
+      "array": 1,
+      "list": 1,
+      "android-development": 2,
+      "passwords": 2,
+      "asp.net": 1,
+      "assembly": 1,
+      "web-crawler": 1,
+      "swing": 2,
+      "enterprise-development": 2,
+      "json-schema": 1,
+      "locks": 2,
+      "maintainability": 2,
+      "static-methods": 1,
+      "visual-studio": 1,
+      "project-management": 2,
+      "software-as-a-service": 2,
+      "product-management": 1,
+      "role": 1,
+      "multiple-dimensions": 1,
+      "hexagonal-architecture": 2,
+      "django": 2,
+      "type-safety": 1,
+      "asynchronous": 1,
+      "data-integrity": 1,
+      "quality": 1,
+      "http-request": 1,
+      "openapi": 1,
+      "graphql": 1,
+      "factory": 2,
+      "dto": 3,
+      "filtering": 1,
+      "winforms": 1,
+      "permissions": 1,
+      "access-control": 1,
+      "team": 1,
+      "knowledge-management": 1,
+      "pagination": 1,
+      "specifications": 3,
+      "srs": 1,
+      "coupling": 2,
+      "pointers": 1,
+      "collections": 1,
+      "liskov-substitution": 1,
+      "websockets": 1,
+      "routing": 1,
+      "web-services": 2,
+      "reflection": 1,
+      "rendering": 1,
+      "crm": 1,
+      "reactjs": 3,
+      "singleton": 1,
+      "switch-statement": 1,
+      "swift-language": 1,
+      "extension-method": 1,
+      "migration": 2,
+      "functions": 1,
+      "distributed-computing": 2,
+      "standard-library": 1,
+      "enum": 1,
+      "delegates": 2,
+      "customization": 1,
+      "agent-based": 1,
+      "scaling": 1,
+      "business-rules": 1,
+      "rules-engine": 1,
+      "future-proof": 1,
+      "teamwork": 1,
+      "plugins": 1,
+      "push": 1,
+      "hooks": 1,
+      "file-systems": 1,
+      "security-policy": 1,
+      "enterprise-architecture": 1,
+      "design-principles": 1,
+      "third-party-libraries": 1,
+      "standards": 2,
+      "standardization": 1,
+      "uri": 1,
+      "session": 2,
+      "development-environment": 1,
+      "linux-development": 1,
+      "systems-analysis": 1,
+      "feasibility": 1,
+      "failure": 2,
+      "healthcare": 1,
+      "machine-learning": 1,
+      "recursion": 1,
+      "replay": 1,
+      "information": 1,
+      "entity-component-system": 1,
+      "maintenance": 1,
+      "etiquette": 1,
+      "agile": 1,
+      "time-management": 1,
+      "ambiguity": 1,
+      "signals": 1,
+      "reporting": 1,
+      "schema": 1
+    },
+    "oldest_published_at": "2025-03-03T17:32:21Z",
+    "newest_published_at": "2026-12-04T11:11:33Z"
+  },
+  "queries": [
+    {
+      "query": "students struggle to find study groups",
+      "expected_niche": "education",
+      "results": [
+        {
+          "evidence_id": "devto_5172246#c0",
+          "card_id": "devto_5172246",
+          "quote": "Three Ways AI Can Make Studying More Interactive with Gauth Students often move between several tools when they study: one for solving a question, another for... Three Ways AI Can Make Studying More Interactive with Gauth Students often move between several tools when they study: one for solving a question, another for... Tags: ai, learning, showdev, saas By konor xu on DEV https://dev.to/konor_xu_82bdd353ee34694a/three-ways-ai-can-make-studying-more-interactive-with-gauth-n5j",
+          "source": "devto",
+          "url": "https://dev.to/konor_xu_82bdd353ee34694a/three-ways-ai-can-make-studying-more-interactive-with-gauth-n5j",
+          "published_at": "2026-12-03T03:45:41Z",
+          "niche_tags": [
+            "ai",
+            "learning",
+            "showdev",
+            "saas",
+            "education"
+          ],
+          "score": 0.3149,
+          "keyword_score": 0.6854,
+          "vector_score": 0.5
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_457345#c3",
+          "card_id": "stackexchange_softwareengineering_457345",
+          "quote": "syntax or logic of the language. I feel like I’ve \"forgotten how to code,\" even though I might not have truly started in the first place. I realize the right approach is to sit down, study the API documentation, analyze examples, and write code manually. developers How to code properly when you're used to relying on ChatGPT for solutions? I’m a programming student, and I have a problem that’s holding me back. In my first year, we coded in Pascal,",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/457345/how-to-code-properly-when-youre-used-to-relying-on-chatgpt-for-solutions",
+          "published_at": "2025-05-12T17:42:28Z",
+          "niche_tags": [
+            "programming-practices",
+            "learning",
+            "education",
+            "devtools"
+          ],
+          "score": 0.2555,
+          "keyword_score": 0.5814,
+          "vector_score": 0.6131
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_457231#c0",
+          "card_id": "stackexchange_softwareengineering_457231",
+          "quote": "System Evaluation using ISO 25010 We are currently undertaking our thesis writing as a 4th year computer science student and part of our study is developing a system. Now, during our deployment phase, we are actually task to measure the quality of the software using based from the ISO 25010 software quality standards. What we are trying to ask is, \"Is it really necessary to adapt all of the characteristics in measuring the quality of our system or we can",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/457231/system-evaluation-using-iso-25010",
+          "published_at": "2025-05-01T03:15:55Z",
+          "niche_tags": [
+            "iso",
+            "education"
+          ],
+          "score": 0.2539,
+          "keyword_score": 0.5776,
+          "vector_score": 0.6197
+        },
+        {
+          "evidence_id": "hn_50714721#c0",
+          "card_id": "hn_50714721",
+          "quote": "Neurix – Train Your Mind. It studies how you play Neurix – Train Your Mind. It studies how you play Neurix – Train Your Mind. It studies how you play https://news.ycombinator.com/item?id=50714721",
+          "source": "hackernews",
+          "url": "https://play.google.com/store/apps/details?id=com.cognify.braintraining&hl=en_US",
+          "published_at": "2026-12-01T13:26:33Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.1801,
+          "keyword_score": 0.5562,
+          "vector_score": 0.5
+        },
+        {
+          "evidence_id": "devto_5167295#c0",
+          "card_id": "devto_5167295",
+          "quote": "A GAME MADE BY A HIGH SCHOOL STUDENT Hi,I'm a high school student. I made IRON YARD, a side-view fighting game you can play in your... A GAME MADE BY A HIGH SCHOOL STUDENT Hi,I'm a high school student. I made IRON YARD, a side-view fighting game you can play in your... Tags: showdev By AlbertFDH on DEV https://dev.to/alshibuyu/a-game-made-by-a-high-school-student-2n1p",
+          "source": "devto",
+          "url": "https://dev.to/alshibuyu/a-game-made-by-a-high-school-student-2n1p",
+          "published_at": "2026-12-02T12:09:56Z",
+          "niche_tags": [
+            "showdev",
+            "education"
+          ],
+          "score": 0.1732,
+          "keyword_score": 0.5329,
+          "vector_score": 0.4418
+        }
+      ]
+    },
+    {
+      "query": "tools for planning university assignments",
+      "expected_niche": "education",
+      "results": [
+        {
+          "evidence_id": "hn_50729098#c0",
+          "card_id": "hn_50729098",
+          "quote": "Show HN: Floor plans and 3D in the browser, no account, plans stay local Show HN: Floor plans and 3D in the browser, no account, plans stay local Show HN: Floor plans and 3D in the browser, no account, plans stay local https://news.ycombinator.com/item?id=50729098",
+          "source": "hackernews",
+          "url": "https://planyourlayout.com/",
+          "published_at": "2026-12-02T13:59:23Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.1962,
+          "keyword_score": 0.5286,
+          "vector_score": 0.4703
+        },
+        {
+          "evidence_id": "hn_50757059#c0",
+          "card_id": "hn_50757059",
+          "quote": "Cryptographic Algorithm Plans and Recommendations Cryptographic Algorithm Plans and Recommendations Cryptographic Algorithm Plans and Recommendations https://news.ycombinator.com/item?id=50757059",
+          "source": "hackernews",
+          "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms.html",
+          "published_at": "2026-12-04T06:12:31Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.1937,
+          "keyword_score": 0.5211,
+          "vector_score": 0.457
+        },
+        {
+          "evidence_id": "hn_50756361#c0",
+          "card_id": "hn_50756361",
+          "quote": "Policy improvement by planning with Gumbel (2022) Policy improvement by planning with Gumbel (2022) Policy improvement by planning with Gumbel (2022) https://news.ycombinator.com/item?id=50756361",
+          "source": "hackernews",
+          "url": "https://openreview.net/forum?id=bERaNdoegnO",
+          "published_at": "2026-12-04T04:13:27Z",
+          "niche_tags": [
+            "productivity",
+            "productivity"
+          ],
+          "score": 0.1931,
+          "keyword_score": 0.5179,
+          "vector_score": 0.541
+        },
+        {
+          "evidence_id": "hn_50718761#c0",
+          "card_id": "hn_50718761",
+          "quote": "Ford Plans to Stop Making Cars in Germany After Almost a Century Ford Plans to Stop Making Cars in Germany After Almost a Century Ford Plans to Stop Making Cars in Germany After Almost a Century https://news.ycombinator.com/item?id=50718761",
+          "source": "hackernews",
+          "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
+          "published_at": "2026-12-01T18:17:05Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.1885,
+          "keyword_score": 0.5055,
+          "vector_score": 0.4694
+        },
+        {
+          "evidence_id": "hn_50758977#c0",
+          "card_id": "hn_50758977",
+          "quote": "Find the AI coding plan that gives you the most for your money Find the AI coding plan that gives you the most for your money Find the AI coding plan that gives you the most for your money https://news.ycombinator.com/item?id=50758977",
+          "source": "hackernews",
+          "url": "https://aitakemymoney.vercel.app/",
+          "published_at": "2026-12-04T10:29:00Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.1878,
+          "keyword_score": 0.5025,
+          "vector_score": 0.5339
+        }
+      ]
+    },
+    {
+      "query": "teachers need faster feedback workflows",
+      "expected_niche": "education",
+      "results": [
+        {
+          "evidence_id": "devto_5171956#c0",
+          "card_id": "devto_5171956",
+          "quote": "I'm a teacher, not a developer. I built a free speed reading RPG with an AI coding assistant I run a small after-school academy in Korea. I am not a professional developer. Over a few weeks I... I'm a teacher, not a developer. I built a free speed reading RPG with an AI coding assistant I run a small after-school academy in Korea. I am not a professional developer. Over a few weeks I... Tags: gamedev, ai, javascript, showdev By",
+          "source": "devto",
+          "url": "https://dev.to/moojungmakes/im-a-teacher-not-a-developer-i-built-a-free-speed-reading-rpg-with-an-ai-coding-assistant-2dbc",
+          "published_at": "2026-12-03T02:47:08Z",
+          "niche_tags": [
+            "gamedev",
+            "ai",
+            "javascript",
+            "showdev",
+            "education"
+          ],
+          "score": 0.1864,
+          "keyword_score": 0.5757,
+          "vector_score": 0.5428
+        },
+        {
+          "evidence_id": "hn_50748159#c0",
+          "card_id": "hn_50748159",
+          "quote": "Show HN: 3–5x faster inference for computer vision models, fastforks Show HN: 3–5x faster inference for computer vision models, fastforks Show HN: 3–5x faster inference for computer vision models, fastforks https://news.ycombinator.com/item?id=50748159",
+          "source": "hackernews",
+          "url": "https://github.com/kleinicke/fastforks",
+          "published_at": "2026-12-03T16:22:26Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.1752,
+          "keyword_score": 0.532,
+          "vector_score": 0.7236
+        },
+        {
+          "evidence_id": "hn_50742379#c0",
+          "card_id": "hn_50742379",
+          "quote": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios https://news.ycombinator.com/item?id=50742379",
+          "source": "hackernews",
+          "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+          "published_at": "2026-12-03T08:07:51Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.1726,
+          "keyword_score": 0.526,
+          "vector_score": 0.6478
+        },
+        {
+          "evidence_id": "hn_50730725#c0",
+          "card_id": "hn_50730725",
+          "quote": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC https://news.ycombinator.com/item?id=50730725",
+          "source": "hackernews",
+          "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+          "published_at": "2026-12-02T15:51:19Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.1721,
+          "keyword_score": 0.526,
+          "vector_score": 0.5911
+        },
+        {
+          "evidence_id": "devto_5182879#c0",
+          "card_id": "devto_5182879",
+          "quote": "From npm to a live workflow app in 10 minutes, with a state machine at the core Build a small dispatch board on a local workflow engine: a JSON state machine with a guard, a REST API that enforces it, and a React board that updates live. From npm to a live workflow app in 10 minutes, with a state machine at the core Build a small dispatch board on a local workflow engine: a JSON state machine with a",
+          "source": "devto",
+          "url": "https://dev.to/fastyoke/from-npm-to-a-live-workflow-app-in-10-minutes-with-a-state-machine-at-the-core-2hf4",
+          "published_at": "2026-12-04T10:31:43Z",
+          "niche_tags": [
+            "showdev",
+            "react",
+            "node",
+            "webdev",
+            "productivity"
+          ],
+          "score": 0.1624,
+          "keyword_score": 0.4963,
+          "vector_score": 0.5
+        }
+      ]
+    },
+    {
+      "query": "developers complain about slow CI pipelines",
+      "expected_niche": "devtools",
+      "results": [
+        {
+          "evidence_id": "stackexchange_softwareengineering_457017#c1",
+          "card_id": "stackexchange_softwareengineering_457017",
+          "quote": "deploying I sometimes wonder if running the tests in the last build isn't overkill. Sometimes, developers complain that it slows down the process. They argue that In many configurations of CI/CD pipelines I encounter, things run somewhat like this: compilation and tests are run on a pull request after merging, the build is triggered on the main branch, which runs the compilation and tests again when we want to deploy, we create a tag, which triggers a build that will",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/457017/should-release-deployment-builds-run-tests-again",
+          "published_at": "2025-03-31T07:58:10Z",
+          "niche_tags": [
+            "patterns-and-practices",
+            "continuous-integration",
+            "builds",
+            "continuous-delivery",
+            "devtools"
+          ],
+          "score": 0.7289,
+          "keyword_score": 0.7284,
+          "vector_score": 0.5488
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_459085#c2",
+          "card_id": "stackexchange_softwareengineering_459085",
+          "quote": "test/staging DBs. At deployment, the CI/CD pipeline should replace the connection string with the production one (stored in GitHub Secrets). Question: What’s the recommended way to update or override app.config connection strings in a GitHub Actions workflow for a .NET Framework application? developers How to manage connection strings for CI/CD and local debugging that works for .NET Framework web apps and desktop apps? We want CI/CD to inject the production connection string into a .NET Framewo",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459085/how-to-manage-connection-strings-for-ci-cd-and-local-debugging-that-works-for-n",
+          "published_at": "2025-08-28T06:58:55Z",
+          "niche_tags": [
+            ".net",
+            "continuous-integration",
+            "github",
+            "continuous-delivery",
+            "devops",
+            "devtools"
+          ],
+          "score": 0.3459,
+          "keyword_score": 0.6404,
+          "vector_score": 0.5833
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_459040#c3",
+          "card_id": "stackexchange_softwareengineering_459040",
+          "quote": "all inserted data and compare to original batch. Problem: Extremely slow, defeating the purpose of fast migration. Expected Either: HTTP acknowledgment only after durable persistence, or A documented metric/API I can poll that confirms a specific batch/time range is fu developers Designing persistence guarantees in an ingestion pipeline with a non-customizable intermediary I’m migrating a large volume of historical RRD data into a VictoriaMetrics cluster. By design, vminsert buffers and asynchro",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459040/designing-persistence-guarantees-in-an-ingestion-pipeline-with-a-non-customizabl",
+          "published_at": "2025-08-20T00:40:31Z",
+          "niche_tags": [
+            "database",
+            "async",
+            "asynchronous",
+            "data-integrity",
+            "devtools"
+          ],
+          "score": 0.3223,
+          "keyword_score": 0.5951,
+          "vector_score": 0.5857
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_457185#c3",
+          "card_id": "stackexchange_softwareengineering_457185",
+          "quote": "miss anything), and so forth. Who is right here? If I am right what should I be telling the manager? We do not have a CI/CD pipeline and are not following test driven development. We do have unit tests written after the fact but it's a real struggle getting people to even do this. Our unit testing coverage is microscopically low Our application is millions of lines of code and is highly complex. developers Should code reviewers reproduce the problem/solution",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/457185/should-code-reviewers-reproduce-the-problem-solution-as-part-of-the-code-review",
+          "published_at": "2025-04-24T18:04:52Z",
+          "niche_tags": [
+            "development-process",
+            "process",
+            "devtools"
+          ],
+          "score": 0.3006,
+          "keyword_score": 0.5759,
+          "vector_score": 0.6132
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_460889#c8",
+          "card_id": "stackexchange_softwareengineering_460889",
+          "quote": "by changing external CI/CD settings - that precludes creating sandboxes to try their CI/CD changes in a branch. I'm not saying these problems can't be overcome. In specialized DevOps shops, pipeline tuning skills and setup may be awesome, and they may struggle at doing code changes in tooling they have more than at actual CI/CD changes. But more often than not, it is not feasible to turn CI/CD into a full fledged development process of its own. All of that",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/460889/source-control-backed-trial-and-error-setting-up-ci-cd",
+          "published_at": "2026-02-19T15:18:12Z",
+          "niche_tags": [
+            "version-control",
+            "continuous-integration",
+            "devtools"
+          ],
+          "score": 0.2404,
+          "keyword_score": 0.6159,
+          "vector_score": 0.5485
+        }
+      ]
+    },
+    {
+      "query": "container image vulnerability scanning",
+      "expected_niche": "devtools",
+      "results": [
+        {
+          "evidence_id": "hn_50740889#c0",
+          "card_id": "hn_50740889",
+          "quote": "Show HN: Self-hosted Docker image registry. One container, two simple accounts I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle. Set two passwords in Docker Compose: one for the account that pushes images and one for the read-only account your other hosts use to pull them. You can",
+          "source": "hackernews",
+          "url": "https://github.com/dellarb/registreasy",
+          "published_at": "2026-12-03T04:53:34Z",
+          "niche_tags": [
+            "devtools",
+            "devtools"
+          ],
+          "score": 0.2959,
+          "keyword_score": 0.606,
+          "vector_score": 0.583
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_457287#c6",
+          "card_id": "stackexchange_softwareengineering_457287",
+          "quote": "the database which is hosted on my machine. I have 2 websites (one hosted locally and the other from the image/container in docker). One database. Both sites connect to the same database. After further research i believe i need to setup a load balancer next but confused as after reading more into it, some have it so the docker (or at least the way i think the recommend approach is) setup should mimic what i need to test and to",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/457287/how-to-test-load-balanced-asp-core-based-website",
+          "published_at": "2025-05-07T11:37:28Z",
+          "niche_tags": [
+            "asp.net-mvc",
+            "sql-server",
+            "asp.net-core",
+            "docker",
+            ".net-core",
+            "devtools"
+          ],
+          "score": 0.2314,
+          "keyword_score": 0.5289,
+          "vector_score": 0.4809
+        },
+        {
+          "evidence_id": "hn_50718242#c0",
+          "card_id": "hn_50718242",
+          "quote": "Development Containers Development Containers Development Containers https://news.ycombinator.com/item?id=50718242",
+          "source": "hackernews",
+          "url": "https://containers.dev/",
+          "published_at": "2026-12-01T17:44:16Z",
+          "niche_tags": [
+            "devtools",
+            "devtools"
+          ],
+          "score": 0.1765,
+          "keyword_score": 0.5423,
+          "vector_score": 0.5526
+        },
+        {
+          "evidence_id": "hn_50718644#c0",
+          "card_id": "hn_50718644",
+          "quote": "Show HN: Imgt – Self-hosted image optimization on Cloudflare Show HN: Imgt – Self-hosted image optimization on Cloudflare Show HN: Imgt – Self-hosted image optimization on Cloudflare https://news.ycombinator.com/item?id=50718644",
+          "source": "hackernews",
+          "url": "https://imgt.fashn.ai/",
+          "published_at": "2026-12-01T18:08:27Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.1679,
+          "keyword_score": 0.5109,
+          "vector_score": 0.6221
+        },
+        {
+          "evidence_id": "devto_5170817#c0",
+          "card_id": "devto_5170817",
+          "quote": "I built a CSV image audit that flags undersized product photos A product image can download successfully and still be too small for your feed. In the sample audit,... I built a CSV image audit that flags undersized product photos A product image can download successfully and still be too small for your feed. In the sample audit,... Tags: showdev By member_ef7b3e07 on DEV https://dev.to/member_ef7b3e07/i-built-a-csv-image-audit-that-flags-undersized-product-photos-bck",
+          "source": "devto",
+          "url": "https://dev.to/member_ef7b3e07/i-built-a-csv-image-audit-that-flags-undersized-product-photos-bck",
+          "published_at": "2026-12-02T21:58:52Z",
+          "niche_tags": [
+            "showdev",
+            "ecommerce"
+          ],
+          "score": 0.1647,
+          "keyword_score": 0.5022,
+          "vector_score": 0.5665
+        }
+      ]
+    },
+    {
+      "query": "API debugging and request inspection",
+      "expected_niche": "devtools",
+      "results": [
+        {
+          "evidence_id": "stackexchange_softwareengineering_462668#c2",
+          "card_id": "stackexchange_softwareengineering_462668",
+          "quote": "parameter names are to be handled. This should be dealt with for every single chapter and operation. Is there some REST API format/schema tester that might handle such things in general? developers What's the general approach for implementing the request schema check of a REST API server? A general REST API request looks as follows: http(s)://<URL>/<chapter>/<operation>?<param1_name>=<param1_value>& <param2_name>=<param2_value>& ... As a tester, I just made the following mistake: <param1_wrong_n",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/462668/whats-the-general-approach-for-implementing-the-request-schema-check-of-a-rest",
+          "published_at": "2026-11-24T07:35:25Z",
+          "niche_tags": [
+            "rest",
+            "schema",
+            "devtools"
+          ],
+          "score": 0.2652,
+          "keyword_score": 0.5355,
+          "vector_score": 0.5966
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_459117#c0",
+          "card_id": "stackexchange_softwareengineering_459117",
+          "quote": "How to pass arguments of a complex search in RESTful API request params I’m building an app that lets users manage data across multiple tables. I also expose an API so they can fetch their data and process it in external services. I’d like to enhance the API to support filtered queries. Inside the app, I already have a fairly sophisticated system that converts logical conditions objects (a tree with many operators) into SQL queries. I’m now looking for a",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459117/how-to-pass-arguments-of-a-complex-search-in-restful-api-request-params",
+          "published_at": "2025-09-02T22:11:06Z",
+          "niche_tags": [
+            "rest",
+            "api-design",
+            "search",
+            "query",
+            "filtering",
+            "devtools"
+          ],
+          "score": 0.2569,
+          "keyword_score": 0.5162,
+          "vector_score": 0.6079
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_458422#c2",
+          "card_id": "stackexchange_softwareengineering_458422",
+          "quote": "API has a limit on a per-day as well as on a per-month basis. When this limit is reached - and we reach this limit - the API will produce a HTTP 429. I usually expect a Header such as \"rate limit: 300/800\" in the responses of such an API to know how many requests can be done, but that is absent. Imagine each day/month the limit refreshes and each request I do counts as 1 against that limit, How",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/458422/how-to-communicate-api-limit-between-multiple-applications",
+          "published_at": "2025-05-23T05:25:55Z",
+          "niche_tags": [
+            "http",
+            "spring",
+            "rate-limiting",
+            "devtools"
+          ],
+          "score": 0.2479,
+          "keyword_score": 0.5293,
+          "vector_score": 0.6347
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_460602#c0",
+          "card_id": "stackexchange_softwareengineering_460602",
+          "quote": "How to achieve idempotent behavior when calling a third-party API that doesn’t support it? I’m designing a service that interacts with a third-party API which does not guarantee idempotency. This API performs operations like creating or updating resources, but calling the same request multiple times can lead to duplicate or inconsistent state. I want to ensure that my service can safely retry requests (e.g., due to network failures) without causing unintended side effects. For instance, I have O",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/460602/how-to-achieve-idempotent-behavior-when-calling-a-third-party-api-that-doesn-t-s",
+          "published_at": "2025-12-18T18:50:49Z",
+          "niche_tags": [
+            "design",
+            "architecture",
+            "devtools"
+          ],
+          "score": 0.2423,
+          "keyword_score": 0.5179,
+          "vector_score": 0.5734
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_458873#c6",
+          "card_id": "stackexchange_softwareengineering_458873",
+          "quote": "Each microservice makes a request to the identity service during each user request to verify permissions for specific requests and resources. Each microservice downloads and caches the user’s roles and permissions periodically, performing authorization locally. Questions My Questions regarding authentication: Is forwarding user information like X-User-Id from the API gateway to microservices considered a valid approach, or is it an anti-pattern? Is it better to have each microservice parse the J",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/458873/handling-authorization-and-authentication-with-an-api-gateway",
+          "published_at": "2025-07-28T20:03:45Z",
+          "niche_tags": [
+            "microservices",
+            "security",
+            "authentication",
+            "authorization",
+            "role",
+            "devtools"
+          ],
+          "score": 0.233,
+          "keyword_score": 0.4951,
+          "vector_score": 0.6356
+        }
+      ]
+    },
+    {
+      "query": "small businesses need invoice automation",
+      "expected_niche": "fintech",
+      "results": [
+        {
+          "evidence_id": "devto_5183216#c0",
+          "card_id": "devto_5183216",
+          "quote": "Show DEV: InvoiceCheck, a free invoice error checker for freelancers Invoices often go out with small math mistakes, so I built a tiny free checker. It is called... Show DEV: InvoiceCheck, a free invoice error checker for freelancers Invoices often go out with small math mistakes, so I built a tiny free checker. It is called... Tags: showdev, webdev, freelance, opensource By Anaam Hamid on DEV https://dev.to/anaamhamidoslab/show-dev-invoicecheck-a-free-invoice-error-checker-for-freelancers-2aha",
+          "source": "devto",
+          "url": "https://dev.to/anaamhamidoslab/show-dev-invoicecheck-a-free-invoice-error-checker-for-freelancers-2aha",
+          "published_at": "2026-12-04T11:07:01Z",
+          "niche_tags": [
+            "showdev",
+            "webdev",
+            "freelance",
+            "opensource",
+            "fintech"
+          ],
+          "score": 0.3074,
+          "keyword_score": 0.6664,
+          "vector_score": 0.5886
+        },
+        {
+          "evidence_id": "devto_5163179#c0",
+          "card_id": "devto_5163179",
+          "quote": "Invoice Pro, Debt Book Pro and Smart POS: three small-business web apps that run as static files Small shops and freelancers usually need three things: send an invoice, chase who still owes money,... Invoice Pro, Debt Book Pro and Smart POS: three small-business web apps that run as static files Small shops and freelancers usually need three things: send an invoice, chase who still owes money,... Tags: javascript, webdev, showdev, opensource By Eslam on DEV https://dev.to/eslam_dinekit/invoice-p",
+          "source": "devto",
+          "url": "https://dev.to/eslam_dinekit/invoice-pro-debt-book-pro-and-smart-pos-three-small-business-web-apps-that-run-as-static-files-4gpo",
+          "published_at": "2026-12-02T01:25:12Z",
+          "niche_tags": [
+            "javascript",
+            "webdev",
+            "showdev",
+            "opensource",
+            "fintech"
+          ],
+          "score": 0.3041,
+          "keyword_score": 0.6567,
+          "vector_score": 0.6744
+        },
+        {
+          "evidence_id": "devto_5180344#c0",
+          "card_id": "devto_5180344",
+          "quote": "Your Small Business Does Not Need a $39/Month Website Builder. It Needs One Page That Sells. Most small businesses sell one hero product. A jar of honey. A skincare serum. A handmade candle. A... Your Small Business Does Not Need a $39/Month Website Builder. It Needs One Page That Sells. Most small businesses sell one hero product. A jar of honey. A skincare serum. A handmade candle. A... Tags: webdev, showdev, opensource, javascript By FARHAN HABIB FARAZ on DEV https://dev.to/faraz_farhan_83ed2",
+          "source": "devto",
+          "url": "https://dev.to/faraz_farhan_83ed23a154a2/your-small-business-does-not-need-a-39month-website-builder-it-needs-one-page-that-sells-52jc",
+          "published_at": "2026-12-04T04:00:17Z",
+          "niche_tags": [
+            "webdev",
+            "showdev",
+            "opensource",
+            "javascript",
+            "ecommerce"
+          ],
+          "score": 0.3027,
+          "keyword_score": 0.6194,
+          "vector_score": 0.6712
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_458747#c3",
+          "card_id": "stackexchange_softwareengineering_458747",
+          "quote": "structures that often do not map well to real-world business data or process flows. OOP often pushes for wrapp developers Is OOP really beneficial for enterprise-scale business software compared to procedural languages like ABAP or COBOL? I'm currently drafting a Python coding standard for internal enterprise use, primarily targeting business applications that involve heavy data access, reporting, and transactional logic. In this environment, we've historically used procedural languages like ABA",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/458747/is-oop-really-beneficial-for-enterprise-scale-business-software-compared-to-proc",
+          "published_at": "2025-07-09T01:40:27Z",
+          "niche_tags": [
+            "object-oriented",
+            "python",
+            "functional-programming",
+            "coding-standards",
+            "enterprise-development",
+            "devtools"
+          ],
+          "score": 0.2506,
+          "keyword_score": 0.5375,
+          "vector_score": 0.5399
+        },
+        {
+          "evidence_id": "devto_5179100#c0",
+          "card_id": "devto_5179100",
+          "quote": "We put a paperwork guide library for Türkiye behind a public MCP server ROSTU is a small business services company in Istanbul. We prepare paperwork for foreign-owned... We put a paperwork guide library for Türkiye behind a public MCP server ROSTU is a small business services company in Istanbul. We prepare paperwork for foreign-owned... Tags: mcp, ai, showdev, api By ROSTU on DEV https://dev.to/rostu/we-put-a-paperwork-guide-library-for-turkiye-behind-a-public-mcp-server-5913",
+          "source": "devto",
+          "url": "https://dev.to/rostu/we-put-a-paperwork-guide-library-for-turkiye-behind-a-public-mcp-server-5913",
+          "published_at": "2026-12-03T23:18:36Z",
+          "niche_tags": [
+            "mcp",
+            "ai",
+            "showdev",
+            "api"
+          ],
+          "score": 0.2426,
+          "keyword_score": 0.5537,
+          "vector_score": 0.5397
+        }
+      ]
+    },
+    {
+      "query": "freelancers tracking late payments",
+      "expected_niche": "fintech",
+      "results": [
+        {
+          "evidence_id": "stackexchange_softwareengineering_458538#c3",
+          "card_id": "stackexchange_softwareengineering_458538",
+          "quote": "and wondered if it's not overkill for this situation. If it increases the security of the tokens/payments tracking, it seems worth it. Any suggestions? developers What type of authentication/identification is needed? The specs: Mobile apps LLM wrapper (of e.g. OpenAI API) The chat history will be stored on the client Backend is needed to manage the api key and to track token consumption / payment (how many tokens does the user/device have left?) Because we need to track the token",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/458538/what-type-of-authentication-identification-is-needed",
+          "published_at": "2025-06-08T06:58:20Z",
+          "niche_tags": [
+            "authentication",
+            "jwt",
+            "payment",
+            "fintech",
+            "devtools"
+          ],
+          "score": 0.2702,
+          "keyword_score": 0.6177,
+          "vector_score": 0.4975
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_458588#c7",
+          "card_id": "stackexchange_softwareengineering_458588",
+          "quote": "at once, as defined in company policy, which may change) Leave balance of 30 days which can be spread over the year and can take maximum 15 days at a time Attendance Tracking: Office time must be pulled from a database that is populated by an attendance machine. Displays overtime, late minutes, out-of-office hours (tracked via check-ins and check-outs from the attendance machine), etc. Business rules (e.g., max out‑of‑office hours per day; must be recouped over five working days) Ability",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/458588/dividing-an-hr-application-into-bounded-contexts-understanding-how-to-split-a-d",
+          "published_at": "2025-06-13T16:53:12Z",
+          "niche_tags": [
+            "design",
+            "domain-driven-design",
+            "domain-model",
+            "devtools"
+          ],
+          "score": 0.2398,
+          "keyword_score": 0.5481,
+          "vector_score": 0.4816
+        },
+        {
+          "evidence_id": "hn_50759043#c0",
+          "card_id": "hn_50759043",
+          "quote": "You Are Not Late (2014) You Are Not Late (2014) You Are Not Late (2014) https://news.ycombinator.com/item?id=50759043",
+          "source": "hackernews",
+          "url": "https://kk.org/thetechnium/you-are-not-late/",
+          "published_at": "2026-12-04T10:40:08Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.194,
+          "keyword_score": 0.5987,
+          "vector_score": 0.6229
+        },
+        {
+          "evidence_id": "devto_5183216#c0",
+          "card_id": "devto_5183216",
+          "quote": "Show DEV: InvoiceCheck, a free invoice error checker for freelancers Invoices often go out with small math mistakes, so I built a tiny free checker. It is called... Show DEV: InvoiceCheck, a free invoice error checker for freelancers Invoices often go out with small math mistakes, so I built a tiny free checker. It is called... Tags: showdev, webdev, freelance, opensource By Anaam Hamid on DEV https://dev.to/anaamhamidoslab/show-dev-invoicecheck-a-free-invoice-error-checker-for-freelancers-2aha",
+          "source": "devto",
+          "url": "https://dev.to/anaamhamidoslab/show-dev-invoicecheck-a-free-invoice-error-checker-for-freelancers-2aha",
+          "published_at": "2026-12-04T11:07:01Z",
+          "niche_tags": [
+            "showdev",
+            "webdev",
+            "freelance",
+            "opensource",
+            "fintech"
+          ],
+          "score": 0.1809,
+          "keyword_score": 0.5577,
+          "vector_score": 0.5293
+        },
+        {
+          "evidence_id": "hn_50718816#c0",
+          "card_id": "hn_50718816",
+          "quote": "Rinero Payment Wallet App Rinero Payment Wallet App Rinero Payment Wallet App https://news.ycombinator.com/item?id=50718816",
+          "source": "hackernews",
+          "url": "https://rinero.app/",
+          "published_at": "2026-12-01T18:20:55Z",
+          "niche_tags": [
+            "fintech",
+            "fintech"
+          ],
+          "score": 0.1757,
+          "keyword_score": 0.5414,
+          "vector_score": 0.5
+        }
+      ]
+    },
+    {
+      "query": "personal expense categorisation problems",
+      "expected_niche": "fintech",
+      "results": [
+        {
+          "evidence_id": "devto_5172658#c0",
+          "card_id": "devto_5172658",
+          "quote": "How I Built Daymark Daily Rand Tracker: A Free, Privacy-First Expense & Savings App Most budgeting apps ask you to link your bank account, hand over passwords, or pay monthly fees just... How I Built Daymark Daily Rand Tracker: A Free, Privacy-First Expense & Savings App Most budgeting apps ask you to link your bank account, hand over passwords, or pay monthly fees just... Tags: webdev, finance, productivity, showdev By Daymark on DEV https://dev.to/-124_67rsa/how-i-built-daymark-daily-rand-trac",
+          "source": "devto",
+          "url": "https://dev.to/-124_67rsa/how-i-built-daymark-daily-rand-tracker-a-free-privacy-first-expense-savings-app-57g",
+          "published_at": "2026-12-03T05:03:30Z",
+          "niche_tags": [
+            "webdev",
+            "finance",
+            "productivity",
+            "showdev",
+            "fintech",
+            "productivity"
+          ],
+          "score": 0.2083,
+          "keyword_score": 0.5628,
+          "vector_score": 0.5724
+        },
+        {
+          "evidence_id": "hn_50721503#c1",
+          "card_id": "hn_50721503",
+          "quote": "want spaces that feel like their own? If yes: What would you use one for? What would it need that blogs and personal websites didn't have? What made you s Did social media kill personal spaces on the internet? Twenty years ago, people built blogs, fan sites, forums, weird hobby pages, and all sorts of personal corners of the web. Today, most sharing seems to happen inside feeds owned by platforms like YouTube, TikTok, Instagram, Reddit, and X. I'm curious",
+          "source": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50721503",
+          "published_at": "2026-12-01T21:47:29Z",
+          "niche_tags": [
+            "devtools",
+            "devtools"
+          ],
+          "score": 0.1883,
+          "keyword_score": 0.5032,
+          "vector_score": 0.5603
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_460854#c0",
+          "card_id": "stackexchange_softwareengineering_460854",
+          "quote": "Architecture for layering project-wide AI instructions with user-specific \"personal\" rules Our Git repository includes an agents.md file that defines a few project-wide decisions such as coding standards, architectural patterns, and library preferences for our entire team. The agents.md file is used by AI when helping me work on the project, such as code generation. As I work on some specific sub-modules, I have personal workflow preferences and environment-specific constraints (e.g., local path",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/460854/architecture-for-layering-project-wide-ai-instructions-with-user-specific-perso",
+          "published_at": "2026-02-15T00:50:07Z",
+          "niche_tags": [
+            "artificial-intelligence",
+            "customization",
+            "agent-based",
+            "productivity"
+          ],
+          "score": 0.1786,
+          "keyword_score": 0.4757,
+          "vector_score": 0.5
+        },
+        {
+          "evidence_id": "hn_50718880#c2",
+          "card_id": "hn_50718880",
+          "quote": "to 10M rows and be much much faster overall. While there is a huge literature on subquadratic architectures, we had to design our own. The tabular setting is a different ball game: we have a ton of tokens (10M rows x 2k features is already 20B cells), and we cannot rely on locality as in text or images where nearby tokens are more relevant. This speed doesn't come at the expense of predictive performance: TabPFN-4 is basically top 1 on",
+          "source": "hackernews",
+          "url": "https://priorlabs.ai/blog-posts/tabpfn-4",
+          "published_at": "2026-12-01T18:24:47Z",
+          "niche_tags": [
+            "fintech",
+            "fintech"
+          ],
+          "score": 0.1587,
+          "keyword_score": 0.4754,
+          "vector_score": 0.527
+        },
+        {
+          "evidence_id": "devto_5177566#c0",
+          "card_id": "devto_5177566",
+          "quote": "I made the Neovim GUI I wanted on my work laptop On my personal laptop I run Arch (btw), Neovim in Ghostty, and life is good. My work laptop runs... I made the Neovim GUI I wanted on my work laptop On my personal laptop I run Arch (btw), Neovim in Ghostty, and life is good. My work laptop runs... Tags: neovim, rust, windows, showdev By johnright on DEV https://dev.to/johnright/i-made-the-neovim-gui-i-wanted-on-my-work-laptop-40o1",
+          "source": "devto",
+          "url": "https://dev.to/johnright/i-made-the-neovim-gui-i-wanted-on-my-work-laptop-40o1",
+          "published_at": "2026-12-03T17:06:22Z",
+          "niche_tags": [
+            "neovim",
+            "rust",
+            "windows",
+            "showdev"
+          ],
+          "score": 0.1524,
+          "keyword_score": 0.4557,
+          "vector_score": 0.546
+        }
+      ]
+    },
+    {
+      "query": "remote teams lose decisions in chat",
+      "expected_niche": "productivity",
+      "results": [
+        {
+          "evidence_id": "devto_5166551#c0",
+          "card_id": "devto_5166551",
+          "quote": "Try RIM: your team, your coding agents and your chat in one place Most teams now have two conversations going. One is in the team chat, where people report bugs, agree... Try RIM: your team, your coding agents and your chat in one place Most teams now have two conversations going. One is in the team chat, where people report bugs, agree... Tags: ai, showdev, opensource, automation By Jakub Dvořák on DEV https://dev.to/jakub_dvorak/try-rim-your-team-your-coding-agents-and-your-chat-in-one-place-2",
+          "source": "devto",
+          "url": "https://dev.to/jakub_dvorak/try-rim-your-team-your-coding-agents-and-your-chat-in-one-place-2a7m",
+          "published_at": "2026-12-02T10:45:51Z",
+          "niche_tags": [
+            "ai",
+            "showdev",
+            "opensource",
+            "automation",
+            "productivity"
+          ],
+          "score": 0.2669,
+          "keyword_score": 0.6538,
+          "vector_score": 0.5972
+        },
+        {
+          "evidence_id": "hn_50711442#c0",
+          "card_id": "hn_50711442",
+          "quote": "Show HN: TinyFloor – Virtual office for remote teams Its a Virtual office platform for remote teams, people can be on the floor throughout their workday and can just walk over to coworkers and talk for quick questions instead of scheduling a meeting for later. getting teams to stay has been the hardest part, i'm getting some traffic but most people try it once and go. if you have used such a platform, what made your team keep using it?",
+          "source": "hackernews",
+          "url": "https://app.tinyfloor.com/lobby",
+          "published_at": "2026-12-01T06:30:02Z",
+          "niche_tags": [
+            "productivity",
+            "productivity"
+          ],
+          "score": 0.2579,
+          "keyword_score": 0.6306,
+          "vector_score": 0.5636
+        },
+        {
+          "evidence_id": "devto_5177220#c0",
+          "card_id": "devto_5177220",
+          "quote": "How I Built a Zero-Login Online Advent Calendar With Friends (With Anti-Tamper Daily Locks) Every December, collaborative Advent calendars go viral in group chats, families, and remote teams.... How I Built a Zero-Login Online Advent Calendar With Friends (With Anti-Tamper Daily Locks) Every December, collaborative Advent calendars go viral in group chats, families, and remote teams.... Tags: sideprojects, webdev, showdev, christmas By xuhong on DEV https://dev.to/xuhong/how-i-built-a-zero-login",
+          "source": "devto",
+          "url": "https://dev.to/xuhong/how-i-built-a-zero-login-online-advent-calendar-with-friends-with-anti-tamper-daily-locks-f15",
+          "published_at": "2026-12-03T15:58:01Z",
+          "niche_tags": [
+            "sideprojects",
+            "webdev",
+            "showdev",
+            "christmas",
+            "productivity"
+          ],
+          "score": 0.2281,
+          "keyword_score": 0.6147,
+          "vector_score": 0.5703
+        },
+        {
+          "evidence_id": "hn_50717810#c3",
+          "card_id": "hn_50717810",
+          "quote": "and codex app-server instances managed and durable across restarts on remote machines so they stay available in the desktop apps, while keeping their state separated (I don't think these things were built to have multiple running at a time) - Lets you open separate desktop windows per account - Supports handing off an existing chat to another account on the same machine It supports macOS and Linux (arm64 and x64) via Homebrew (brew install scornz/tap/dojo), curl, or npm. Again, originally",
+          "source": "hackernews",
+          "url": "https://github.com/scornz/dojo",
+          "published_at": "2026-12-01T17:20:08Z",
+          "niche_tags": [
+            "devtools",
+            "devtools"
+          ],
+          "score": 0.1918,
+          "keyword_score": 0.5182,
+          "vector_score": 0.5069
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_457221#c1",
+          "card_id": "stackexchange_softwareengineering_457221",
+          "quote": "\"акция\" looks like the English word \"action\"). I may propagate those naming decisions by naming application types the same way. It doesn' Our app is marred by some really, really horrible naming decisions. It's largely because the team is Russian-speaking and not everyone knows English. For example, we have a table called POLICE that actually stores policies (as in \"insurance policies\"). Or we have a table called ACTION that refers to special offers or discounts (I guess because the Russian",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/457221/naming-app-entities-after-db-tables",
+          "published_at": "2025-04-29T12:19:42Z",
+          "niche_tags": [
+            "naming",
+            "devtools"
+          ],
+          "score": 0.1825,
+          "keyword_score": 0.4923,
+          "vector_score": 0.5305
+        }
+      ]
+    },
+    {
+      "query": "meeting notes and action item tracking",
+      "expected_niche": "productivity",
+      "results": [
+        {
+          "evidence_id": "hn_50758397#c0",
+          "card_id": "hn_50758397",
+          "quote": "Tesla 2026 annual shareholder meeting Tesla 2026 annual shareholder meeting Tesla 2026 annual shareholder meeting https://news.ycombinator.com/item?id=50758397",
+          "source": "hackernews",
+          "url": "https://singjupost.com/tesla-2026-annual-shareholder-meeting-transcript/",
+          "published_at": "2026-12-04T09:18:19Z",
+          "niche_tags": [
+            "productivity",
+            "productivity"
+          ],
+          "score": 0.2391,
+          "keyword_score": 0.6104,
+          "vector_score": 0.6217
+        },
+        {
+          "evidence_id": "hn_50757971#c0",
+          "card_id": "hn_50757971",
+          "quote": "Meet Blades, a Worthy Successor to Pico CSS Meet Blades, a Worthy Successor to Pico CSS Meet Blades, a Worthy Successor to Pico CSS https://news.ycombinator.com/item?id=50757971",
+          "source": "hackernews",
+          "url": "https://thathtml.blog/2026/12/meet-blades-the-successor-to-pico-css/",
+          "published_at": "2026-12-04T08:22:48Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.2367,
+          "keyword_score": 0.6064,
+          "vector_score": 0.5341
+        },
+        {
+          "evidence_id": "hn_50720041#c0",
+          "card_id": "hn_50720041",
+          "quote": "Show HN: Theo Notes – open-source alternative to Apple Notes and Obsidian Show HN: Theo Notes – open-source alternative to Apple Notes and Obsidian Show HN: Theo Notes – open-source alternative to Apple Notes and Obsidian https://news.ycombinator.com/item?id=50720041",
+          "source": "hackernews",
+          "url": "https://github.com/jankutschera/theonotes",
+          "published_at": "2026-12-01T19:47:02Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.2262,
+          "keyword_score": 0.5759,
+          "vector_score": 0.6069
+        },
+        {
+          "evidence_id": "hn_50758641#c0",
+          "card_id": "hn_50758641",
+          "quote": "Face tracking without camera?\"PiEEG XR,\" which map muscle activity to an avatar Face tracking without camera?\"PiEEG XR,\" which map muscle activity to an avatar Face tracking without camera?\"PiEEG XR,\" which map muscle activity to an avatar https://news.ycombinator.com/item?id=50758641",
+          "source": "hackernews",
+          "url": "https://metacul-frontier.com/?p=41240",
+          "published_at": "2026-12-04T09:44:08Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.2219,
+          "keyword_score": 0.565,
+          "vector_score": 0.5802
+        },
+        {
+          "evidence_id": "hn_50719138#c0",
+          "card_id": "hn_50719138",
+          "quote": "Search impressions flatlined overnight despite zero manual actions Search impressions flatlined overnight despite zero manual actions Search impressions flatlined overnight despite zero manual actions https://news.ycombinator.com/item?id=50719138",
+          "source": "hackernews",
+          "url": "https://akousa.net/forum/post/cmx518lzk000k07o1qd6emt0v",
+          "published_at": "2026-12-01T18:42:18Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.2212,
+          "keyword_score": 0.5644,
+          "vector_score": 0.534
+        }
+      ]
+    },
+    {
+      "query": "focus tools for distracted knowledge workers",
+      "expected_niche": "productivity",
+      "results": [
+        {
+          "evidence_id": "hn_50714483#c9",
+          "card_id": "hn_50714483",
+          "quote": "methods. But depending solely on the knowledge of a 9B model, let alone one that is ternarised, is not wise! The focus for us is to support fairly narrow use-cases for LLMs and generally understand how to build these pipelines internally, so we can scale it up. We also haven't released the CUDA kernels yet, but I can't see a blocker to that so will get around to that soon. The web-demo also needs Chrome and an Apple-silicon Mac -",
+          "source": "hackernews",
+          "url": "https://www.literal-labs.ai/demos/whittle/",
+          "published_at": "2026-12-01T13:06:29Z",
+          "niche_tags": [
+            "productivity",
+            "productivity"
+          ],
+          "score": 0.2495,
+          "keyword_score": 0.5679,
+          "vector_score": 0.6038
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_461168#c9",
+          "card_id": "stackexchange_softwareengineering_461168",
+          "quote": "a worker, and the other 2 shared dependency tasks would remain in the queue, and other tasks would be loaded instead. Saying that out loud, I think maybe what I need is a priority queue that has knowledge of the shared dependencies and also what dependencies the currently running tasks are using? I appreciate all the discussion and ideas - I'm going to accept the Async suggestion as the answer since it seems like the best fit with the fewest",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/461168/concurrency-design-for-thread-pooling-with-a-limited-resource",
+          "published_at": "2026-05-11T16:57:08Z",
+          "niche_tags": [
+            "concurrency",
+            "locks",
+            "productivity"
+          ],
+          "score": 0.2364,
+          "keyword_score": 0.5404,
+          "vector_score": 0.5
+        },
+        {
+          "evidence_id": "devto_5182961#c0",
+          "card_id": "devto_5182961",
+          "quote": "How I built tool focus for my desktop AI companion: 5 tools stay, the rest vanish, and the model holds the exit key How I built tool focus for my desktop AI companion: 5 tools stay, the rest vanish, and the... How I built tool focus for my desktop AI companion: 5 tools stay, the rest vanish, and the model holds the exit key How I built tool focus for my desktop AI companion: 5 tools stay, the rest vanish,",
+          "source": "devto",
+          "url": "https://dev.to/krish_verma_77e28d3fd63ca/how-i-built-tool-focus-for-my-desktop-ai-companion-5-tools-stay-the-rest-vanish-and-the-model-3pl9",
+          "published_at": "2026-12-04T10:27:32Z",
+          "niche_tags": [
+            "opensource",
+            "ai",
+            "showdev",
+            "productivity",
+            "productivity"
+          ],
+          "score": 0.1847,
+          "keyword_score": 0.5666,
+          "vector_score": 0.6459
+        },
+        {
+          "evidence_id": "hn_50719098#c0",
+          "card_id": "hn_50719098",
+          "quote": "Cache the Knowledge, not just the Prompt Cache the Knowledge, not just the Prompt Cache the Knowledge, not just the Prompt https://news.ycombinator.com/item?id=50719098",
+          "source": "hackernews",
+          "url": "https://arxiv.org/abs/2611.29709",
+          "published_at": "2026-12-01T18:39:41Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.1827,
+          "keyword_score": 0.5625,
+          "vector_score": 0.5686
+        },
+        {
+          "evidence_id": "devto_5179368#c0",
+          "card_id": "devto_5179368",
+          "quote": "How I kept keyboard focus after deleting a row in Astro A delete dialog usually returns focus to the button that opened it. Confirm the deletion, though, and... How I kept keyboard focus after deleting a row in Astro A delete dialog usually returns focus to the button that opened it. Confirm the deletion, though, and... Tags: showdev By Ravinath Akalanka on DEV https://dev.to/ravinath_akalanka/how-i-kept-keyboard-focus-after-deleting-a-row-in-astro-3227",
+          "source": "devto",
+          "url": "https://dev.to/ravinath_akalanka/how-i-kept-keyboard-focus-after-deleting-a-row-in-astro-3227",
+          "published_at": "2026-12-04T00:25:08Z",
+          "niche_tags": [
+            "showdev",
+            "productivity"
+          ],
+          "score": 0.1826,
+          "keyword_score": 0.5628,
+          "vector_score": 0.5486
+        }
+      ]
+    },
+    {
+      "query": "patients forget medication schedules",
+      "expected_niche": "health",
+      "results": [
+        {
+          "evidence_id": "stackexchange_softwareengineering_456935#c8",
+          "card_id": "stackexchange_softwareengineering_456935",
+          "quote": "a huge one, which is its own module, since I can, not only select a patient, but before passing the selected patient down, I can do any operation I want with this patient. Whenever I access the module for surgery, I open the patients modal (a domain) and select the patient I want to work with and then I'd have to pass down this selected patient to the module (surgery), but I don't know how to pass a Patient from",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/456935/how-to-map-same-name-entities-between-domains-in-ddd",
+          "published_at": "2025-03-21T17:35:20Z",
+          "niche_tags": [
+            "architecture",
+            "domain-driven-design",
+            "entity",
+            "map",
+            "devtools"
+          ],
+          "score": 0.1789,
+          "keyword_score": 0.6018,
+          "vector_score": 0.524
+        },
+        {
+          "evidence_id": "devto_5182626#c0",
+          "card_id": "devto_5182626",
+          "quote": "How We Built 26 Privacy-First, Zero-Login GLP-1 Web Calculators in Next.js & TypeScript When people search for GLP-1 reference utilities—like visualizing estimated medication half-life... How We Built 26 Privacy-First, Zero-Login GLP-1 Web Calculators in Next.js & TypeScript When people search for GLP-1 reference utilities—like visualizing estimated medication half-life... Tags: showdev, nextjs, typescript, webdev By mengyao luo on DEV https://dev.to/mengyao_luo_d6fa4dd380ab4/how-we-built-26-pri",
+          "source": "devto",
+          "url": "https://dev.to/mengyao_luo_d6fa4dd380ab4/how-we-built-26-privacy-first-zero-login-glp-1-web-calculators-in-nextjs-typescript-4j4j",
+          "published_at": "2026-12-04T09:40:41Z",
+          "niche_tags": [
+            "showdev",
+            "nextjs",
+            "typescript",
+            "webdev",
+            "health"
+          ],
+          "score": 0.165,
+          "keyword_score": 0.553,
+          "vector_score": 0.5871
+        },
+        {
+          "evidence_id": "devto_5182863#c0",
+          "card_id": "devto_5182863",
+          "quote": "DoseTrack 1.6.0: a water tracker and write-only Health Connect sync in an app with no Internet permission DoseTrack is a free medication reminder for Android with no account, no ads and no INTERNET... DoseTrack 1.6.0: a water tracker and write-only Health Connect sync in an app with no Internet permission DoseTrack is a free medication reminder for Android with no account, no ads and no INTERNET... Tags: showdev, android, kotlin, privacy By Oleksandr S on DEV https://dev.to/oleksandr_s/dosetrack",
+          "source": "devto",
+          "url": "https://dev.to/oleksandr_s/dosetrack-160-a-water-tracker-and-write-only-health-connect-sync-in-an-app-with-no-internet-4o80",
+          "published_at": "2026-12-04T10:17:26Z",
+          "niche_tags": [
+            "showdev",
+            "android",
+            "kotlin",
+            "privacy",
+            "health"
+          ],
+          "score": 0.1644,
+          "keyword_score": 0.5517,
+          "vector_score": 0.5656
+        },
+        {
+          "evidence_id": "devto_5170429#c0",
+          "card_id": "devto_5170429",
+          "quote": "I built a pill reminder with no INTERNET permission. Here's what was hard. Most popular medication reminder apps ask you to create an account, sync your list to their server or... I built a pill reminder with no INTERNET permission. Here's what was hard. Most popular medication reminder apps ask you to create an account, sync your list to their server or... Tags: android, kotlin, privacy, showdev By Oleksandr S on DEV https://dev.to/oleksandr_s/i-built-a-pill-reminder-with-no-internet-permission",
+          "source": "devto",
+          "url": "https://dev.to/oleksandr_s/i-built-a-pill-reminder-with-no-internet-permission-heres-what-was-hard-3fkn",
+          "published_at": "2026-12-02T20:46:56Z",
+          "niche_tags": [
+            "android",
+            "kotlin",
+            "privacy",
+            "showdev",
+            "health"
+          ],
+          "score": 0.1637,
+          "keyword_score": 0.5491,
+          "vector_score": 0.5717
+        },
+        {
+          "evidence_id": "devto_5180883#c0",
+          "card_id": "devto_5180883",
+          "quote": "I Built SlideViral: An AI Tool That Turns Long Videos Into Short Clips (and Schedules Them) Every creator I know has the same problem: one great 45-minute podcast or YouTube video, and zero... I Built SlideViral: An AI Tool That Turns Long Videos Into Short Clips (and Schedules Them) Every creator I know has the same problem: one great 45-minute podcast or YouTube video, and zero... Tags: ai, saas, showdev, startup By Shubham rathi on DEV https://dev.to/shubham_rathi_583b9b77844/i-built-slidevir",
+          "source": "devto",
+          "url": "https://dev.to/shubham_rathi_583b9b77844/i-built-slideviral-an-ai-tool-that-turns-long-videos-into-short-clips-and-schedules-them-2cpp",
+          "published_at": "2026-12-04T05:23:19Z",
+          "niche_tags": [
+            "ai",
+            "saas",
+            "showdev",
+            "startup",
+            "creator-tools"
+          ],
+          "score": 0.1625,
+          "keyword_score": 0.4952,
+          "vector_score": 0.5432
+        }
+      ]
+    },
+    {
+      "query": "clinics need appointment reminder systems",
+      "expected_niche": "health",
+      "results": [
+        {
+          "evidence_id": "stackexchange_softwareengineering_461402#c4",
+          "card_id": "stackexchange_softwareengineering_461402",
+          "quote": "I'm working on an application where users interact with the system using natural language, and the application needs to perform multi-step operations through several APIs. For example, a user might say: \"I'd like to schedule an appointment next week.\" The system needs to understand the request, collect any missing information, check available time slots through an API, apply some business rules, and then create the appointment. I'm currently thinking about separating the system into a few layers",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/461402/how-should-i-structure-a-workflow-that-combines-an-llm-with-multiple-apis",
+          "published_at": "2026-08-10T20:00:27Z",
+          "niche_tags": [
+            "artificial-intelligence",
+            "healthcare",
+            "health",
+            "productivity"
+          ],
+          "score": 0.2496,
+          "keyword_score": 0.5706,
+          "vector_score": 0.4781
+        },
+        {
+          "evidence_id": "devto_5170429#c0",
+          "card_id": "devto_5170429",
+          "quote": "I built a pill reminder with no INTERNET permission. Here's what was hard. Most popular medication reminder apps ask you to create an account, sync your list to their server or... I built a pill reminder with no INTERNET permission. Here's what was hard. Most popular medication reminder apps ask you to create an account, sync your list to their server or... Tags: android, kotlin, privacy, showdev By Oleksandr S on DEV https://dev.to/oleksandr_s/i-built-a-pill-reminder-with-no-internet-permission",
+          "source": "devto",
+          "url": "https://dev.to/oleksandr_s/i-built-a-pill-reminder-with-no-internet-permission-heres-what-was-hard-3fkn",
+          "published_at": "2026-12-02T20:46:56Z",
+          "niche_tags": [
+            "android",
+            "kotlin",
+            "privacy",
+            "showdev",
+            "health"
+          ],
+          "score": 0.1949,
+          "keyword_score": 0.604,
+          "vector_score": 0.5568
+        },
+        {
+          "evidence_id": "devto_5169681#c0",
+          "card_id": "devto_5169681",
+          "quote": "Benfakrak: a free Android app for adhkar reminders, prayer times and shareable dua cards Benfakrak (بنفكّرك, \"we remind you\") is a free Android app I'm sharing for Muslim users. It is Arabic... Benfakrak: a free Android app for adhkar reminders, prayer times and shareable dua cards Benfakrak (بنفكّرك, \"we remind you\") is a free Android app I'm sharing for Muslim users. It is Arabic... Tags: showdev, android, mobile, productivity By Benfakrak on DEV https://dev.to/benfakrak/benfakrak-a-free-andro",
+          "source": "devto",
+          "url": "https://dev.to/benfakrak/benfakrak-a-free-android-app-for-adhkar-reminders-prayer-times-and-shareable-dua-cards-530a",
+          "published_at": "2026-12-02T18:33:23Z",
+          "niche_tags": [
+            "showdev",
+            "android",
+            "mobile",
+            "productivity",
+            "productivity"
+          ],
+          "score": 0.1802,
+          "keyword_score": 0.5565,
+          "vector_score": 0.5
+        },
+        {
+          "evidence_id": "devto_5182863#c0",
+          "card_id": "devto_5182863",
+          "quote": "DoseTrack 1.6.0: a water tracker and write-only Health Connect sync in an app with no Internet permission DoseTrack is a free medication reminder for Android with no account, no ads and no INTERNET... DoseTrack 1.6.0: a water tracker and write-only Health Connect sync in an app with no Internet permission DoseTrack is a free medication reminder for Android with no account, no ads and no INTERNET... Tags: showdev, android, kotlin, privacy By Oleksandr S on DEV https://dev.to/oleksandr_s/dosetrack",
+          "source": "devto",
+          "url": "https://dev.to/oleksandr_s/dosetrack-160-a-water-tracker-and-write-only-health-connect-sync-in-an-app-with-no-internet-4o80",
+          "published_at": "2026-12-04T10:17:26Z",
+          "niche_tags": [
+            "showdev",
+            "android",
+            "kotlin",
+            "privacy",
+            "health"
+          ],
+          "score": 0.1595,
+          "keyword_score": 0.5359,
+          "vector_score": 0.5369
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_459112#c5",
+          "card_id": "stackexchange_softwareengineering_459112",
+          "quote": "sense to be placed inside the domain layer, behind a factory - I've just read the \"Factories\" section from the blue book of DDD. Here is the DTO I receive from the API: // DTO defined in the Infrastructure Layer export type CurrentTreatmentResponseDTO = DTO< Array<{ group: { description: string; legend?: string; }; items?: Array<{ appointments?: Array<{ appointment: { scheduledAt: string; // ISO Date String situation: 'SCHEDULED' | 'ADMINISTERED' | 'CANCELLED'; }; }>; item: { id: number; fullDos",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459112/how-could-i-map-a-complex-dto-to-a-domain-aggregate-in-a-repository",
+          "published_at": "2025-09-02T16:14:01Z",
+          "niche_tags": [
+            "domain-driven-design",
+            "repository",
+            "aggregate",
+            "factory",
+            "dto",
+            "devtools"
+          ],
+          "score": 0.1592,
+          "keyword_score": 0.5364,
+          "vector_score": 0.5
+        }
+      ]
+    },
+    {
+      "query": "fitness coaching accountability application",
+      "expected_niche": "health",
+      "results": [
+        {
+          "evidence_id": "stackexchange_softwareengineering_456880#c3",
+          "card_id": "stackexchange_softwareengineering_456880",
+          "quote": "fail (e.g.: mandatory data are missing in the work item). My question is: where do you usually store these kinds of application events? Please, notice that I'm not referring to domain-level events that you want to raise and/or handle in the application code to model the business domain. I'm referring to application events to be used by operation teams to monitor the application behavior and developers Where to store application events used to monitor application usage patterns and behavior? Supp",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/456880/where-to-store-application-events-used-to-monitor-application-usage-patterns-and",
+          "published_at": "2025-03-17T21:22:31Z",
+          "niche_tags": [
+            "logging",
+            "metrics",
+            "monitoring",
+            "tracing",
+            "observability",
+            "ecommerce"
+          ],
+          "score": 0.1312,
+          "keyword_score": 0.3861,
+          "vector_score": 0.6563
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_461505#c5",
+          "card_id": "stackexchange_softwareengineering_461505",
+          "quote": "say, application or window controllers, but it's different from how I'm used to doing things, where you would just make a base Application class and have applications with different functionality inherit that class. When and why would you use delegation over inheritance in some common application development scenarios? (Such as application lifecycle and event handling) Question by Bunabyte on softwareengineering Stack Exchange (CC BY-SA): https://softwareengineering.stackexchange.com/questions/4",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/461505/when-should-delegation-be-used-over-inheritance-in-application-development",
+          "published_at": "2026-09-14T06:03:19Z",
+          "niche_tags": [
+            "object-oriented",
+            "interfaces",
+            "inheritance",
+            "application-design",
+            "delegates",
+            "devtools"
+          ],
+          "score": 0.1289,
+          "keyword_score": 0.3799,
+          "vector_score": 0.6167
+        },
+        {
+          "evidence_id": "hn_50738836#c0",
+          "card_id": "hn_50738836",
+          "quote": "Show HN: Vestigo – Windows MCP server for driver and application development Show HN: Vestigo – Windows MCP server for driver and application development Show HN: Vestigo – Windows MCP server for driver and application development https://news.ycombinator.com/item?id=50738836",
+          "source": "hackernews",
+          "url": "https://github.com/nefarius/Vestigo",
+          "published_at": "2026-12-03T00:25:16Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.127,
+          "keyword_score": 0.3746,
+          "vector_score": 0.5785
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_462691#c3",
+          "card_id": "stackexchange_softwareengineering_462691",
+          "quote": "sender’s name and icon, but that doesn’t give each application its own entry under Slack’s Apps section. Notifications can end up in Slack’s generic notification feed rather than a dedicated application conversation. Creating separate Slack apps int developers Multiple Applications, One Shared Slack Integration — How Would You Design It? I’ve been working on an interesting system design problem lately and wanted to get some perspectives from the engineering community. Imagine an enterprise platf",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/462691/multiple-applications-one-shared-slack-integration-how-would-you-design-it",
+          "published_at": "2026-12-03T04:17:49Z",
+          "niche_tags": [
+            "design"
+          ],
+          "score": 0.1234,
+          "keyword_score": 0.3636,
+          "vector_score": 0.5436
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_457042#c1",
+          "card_id": "stackexchange_softwareengineering_457042",
+          "quote": "the classes and methods in the Application layer? Below is an example scenario that can be used to illustrate your answer. Let's say there is a CoffeeMachine aggregate with a set of methods similar to the following: Methods used by admins. AddIngredient AddIngredientContainer RefillContainers AddBeverage Methods used by customers. CustomizeBeverage PurchaseBeverage The users of the program will interact with this aggregate. What would be the classes and methods in the Application layer? develope",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/457042/how-to-segregate-and-name-application-services-in-ddd",
+          "published_at": "2025-04-03T07:50:35Z",
+          "niche_tags": [
+            "domain-driven-design",
+            "onion-architecture"
+          ],
+          "score": 0.1229,
+          "keyword_score": 0.359,
+          "vector_score": 0.6296
+        }
+      ]
+    },
+    {
+      "query": "online sellers manage returns manually",
+      "expected_niche": "ecommerce",
+      "results": [
+        {
+          "evidence_id": "stackexchange_softwareengineering_459279#c3",
+          "card_id": "stackexchange_softwareengineering_459279",
+          "quote": "to model this scenario? Create three separate use cases (“Accept Offer”, “Reject Offer”, “Counteroffer”), or Create a single use case (“Manage Offer”) with alternative flows? I want to understand how to correctly apply UML in this situation, developers Single or multiple use cases for alternative actions in the same flow? I’m modeling a use case diagram for an online marketplace system. In one of my use cases, the seller can perform three different actions: Accept an offer → closes the",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459279/single-or-multiple-use-cases-for-alternative-actions-in-the-same-flow",
+          "published_at": "2025-10-09T10:48:39Z",
+          "niche_tags": [
+            "design",
+            "uml",
+            "modeling",
+            "use-case",
+            "ecommerce"
+          ],
+          "score": 0.3319,
+          "keyword_score": 0.6378,
+          "vector_score": 0.5233
+        },
+        {
+          "evidence_id": "devto_5171568#c0",
+          "card_id": "devto_5171568",
+          "quote": "Fixing QuickBooks Online \"Line Account Invalid\" Errors on TikTok Shop & Whatnot Payout CSVs If you do bookkeeping for TikTok Shop, Whatnot, Faire, or Etsy sellers, you know the monthly close... Fixing QuickBooks Online \"Line Account Invalid\" Errors on TikTok Shop & Whatnot Payout CSVs If you do bookkeeping for TikTok Shop, Whatnot, Faire, or Etsy sellers, you know the monthly close... Tags: ecommerce, python, productivity, showdev By Mingyang Chen on DEV https://dev.to/mingyang_chen_0896a931a2c/",
+          "source": "devto",
+          "url": "https://dev.to/mingyang_chen_0896a931a2c/fixing-quickbooks-online-line-account-invalid-errors-on-tiktok-shop-whatnot-payout-csvs-3jld",
+          "published_at": "2026-12-03T01:50:15Z",
+          "niche_tags": [
+            "ecommerce",
+            "python",
+            "productivity",
+            "showdev",
+            "productivity",
+            "ecommerce"
+          ],
+          "score": 0.2509,
+          "keyword_score": 0.6442,
+          "vector_score": 0.5522
+        },
+        {
+          "evidence_id": "devto_5164598#c0",
+          "card_id": "devto_5164598",
+          "quote": "Building a No-Signup Multilingual AI Background Remover & Effect Recipe Workflow in the Browser When solo creators, e-commerce sellers, or localized marketing teams open an online image tool, the... Building a No-Signup Multilingual AI Background Remover & Effect Recipe Workflow in the Browser When solo creators, e-commerce sellers, or localized marketing teams open an online image tool, the... Tags: webdev, showdev By Wenchao Zhang on DEV https://dev.to/captainchaozi_98/building-a-no-signup-mul",
+          "source": "devto",
+          "url": "https://dev.to/captainchaozi_98/building-a-no-signup-multilingual-ai-background-remover-effect-recipe-workflow-in-the-browser-58c8",
+          "published_at": "2026-12-02T05:53:51Z",
+          "niche_tags": [
+            "webdev",
+            "showdev",
+            "productivity"
+          ],
+          "score": 0.2389,
+          "keyword_score": 0.6442,
+          "vector_score": 0.5579
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_459136#c0",
+          "card_id": "stackexchange_softwareengineering_459136",
+          "quote": "System Design for low latency reliable online chess game I want to build a low-latency chess backend (something similar to live chess on chess.com or basically any other online real-time chess), but there are a couple of questions I am unable to get answers for. Backend Components Stateless/Headless move verifier written in GO i.e., it takes a game position ( FEN ) and a move in long algebraic notation and returns whether the move is valid for the given position",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459136/system-design-for-low-latency-reliable-online-chess-game",
+          "published_at": "2025-09-08T11:56:54Z",
+          "niche_tags": [
+            "design",
+            "database",
+            "distributed-system",
+            "redis",
+            "chess"
+          ],
+          "score": 0.2074,
+          "keyword_score": 0.527,
+          "vector_score": 0.5452
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_460529#c9",
+          "card_id": "stackexchange_softwareengineering_460529",
+          "quote": "// myLibrary/index.ts import fMod from './f'; export function initMyLibrary(name) { const myLibState = { instanceName: name }; const {f} = fMod(myLibState); myLibState.whatever: ()=>{ console.log(f()); }, return myLibState; } // myLibrary/f.ts export default function(myLibState) { return { f() { // `myLibState` feels global here return myLibState.instanceName; } }; }; However applying this approach manually involves a lot of boilerplate code. Moreover it's not trivial to design it in such a way ",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/460529/are-there-any-functional-approaches-to-have-variables-that-feel-global-no-need",
+          "published_at": "2025-11-30T02:01:01Z",
+          "niche_tags": [
+            "design-patterns",
+            "javascript",
+            "singleton",
+            "globals",
+            "instance",
+            "devtools"
+          ],
+          "score": 0.1951,
+          "keyword_score": 0.5274,
+          "vector_score": 0.5
+        }
+      ]
+    },
+    {
+      "query": "product description generation for stores",
+      "expected_niche": "ecommerce",
+      "results": [
+        {
+          "evidence_id": "devto_5163679#c0",
+          "card_id": "devto_5163679",
+          "quote": "We shipped the guard fix. The gate passed half the test — and caught a real bug. Before the next generation of our product can replace the live one, it has to pass a parity gate:... We shipped the guard fix. The gate passed half the test — and caught a real bug. Before the next generation of our product can replace the live one, it has to pass a parity gate:... Tags: showdev, azure, node By Matthew Douglas on",
+          "source": "devto",
+          "url": "https://dev.to/matthew_douglas_2fa684680/we-shipped-the-guard-fix-the-gate-passed-half-the-test-and-caught-a-real-bug-18gp",
+          "published_at": "2026-12-02T02:59:31Z",
+          "niche_tags": [
+            "showdev",
+            "azure",
+            "node",
+            "ecommerce"
+          ],
+          "score": 0.2658,
+          "keyword_score": 0.6059,
+          "vector_score": 0.576
+        },
+        {
+          "evidence_id": "devto_5161594#c1",
+          "card_id": "devto_5161594",
+          "quote": "next generation of our product — six AI agents plus a... Tags: showdev, azure, node By Matthew Douglas on DEV https://dev.to/matthew_douglas_2fa684680/the-kill-switch-answered-500-the-chat-couldnt-reach-the-assistant-both-fixed-live-the-second-50a7",
+          "source": "devto",
+          "url": "https://dev.to/matthew_douglas_2fa684680/the-kill-switch-answered-500-the-chat-couldnt-reach-the-assistant-both-fixed-live-the-second-50a7",
+          "published_at": "2026-12-01T18:58:10Z",
+          "niche_tags": [
+            "showdev",
+            "azure",
+            "node",
+            "ecommerce"
+          ],
+          "score": 0.263,
+          "keyword_score": 0.599,
+          "vector_score": 0.5899
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_459306#c7",
+          "card_id": "stackexchange_softwareengineering_459306",
+          "quote": "it) it's expected that I send it in the same structure I received it, so I'll be sending a nested structure with repeated data. Here's an example: { \"orderItem\": { \"productId\": \"PROD-45781\", \"schedule\": { \"scheduleId\": 88201 }, \"productDetails\": { \"productId\": \"PROD-45781\", \"tracking\": { \"level\": \"WAREHOUSE\", \"description\": \"Track only warehouse stock\" }, \"unit\": { \"code\": \"unit\" } }, \"quantity\": 2, }, \"batch\": { \"details\": { \"batchId\": 70133, \"supplier\": { \"supplierId\": 915 }, \"batchNumber\": \"B",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459306/is-exposing-full-backend-entities-to-a-vue-frontend-a-bad-practice-a-case-for-d",
+          "published_at": "2025-10-15T12:50:38Z",
+          "niche_tags": [
+            "api-design",
+            "front-end",
+            "coupling",
+            "backend",
+            "dto",
+            "devtools"
+          ],
+          "score": 0.2318,
+          "keyword_score": 0.5299,
+          "vector_score": 0.4728
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_458437#c3",
+          "card_id": "stackexchange_softwareengineering_458437",
+          "quote": "physical entity in the problem domain. My question is, how does the Sales bounded context and the Procurement bounded context know they are dealing with the same product? How do you find the same entity in the Sales context and Procurement context for reporting purposes? How do you store the identity in the database? I expect each Product class to have it's own table. Normally identity is autogenerated by the database. We can't gua developers DDD - When a single",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/458437/ddd-when-a-single-physical-entity-in-the-problem-space-is-represented-as-diffe",
+          "published_at": "2025-05-25T14:27:13Z",
+          "niche_tags": [
+            "domain-driven-design",
+            "devtools"
+          ],
+          "score": 0.23,
+          "keyword_score": 0.5248,
+          "vector_score": 0.5378
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_458639#c5",
+          "card_id": "stackexchange_softwareengineering_458639",
+          "quote": "or service that reads data from some data source, and sends back objects of that data to the caller. Most of that time, I'm doing a query from an SQL database or similar object store where the methods of access are pretty much distinct CRUD operations. There isn't much processing or derivation of data (like map & reduce or similar) going on, kind of ever. For example, I might write a method that does \"search the product index and return",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/458639/cs-aversion-to-array",
+          "published_at": "2025-06-20T16:23:55Z",
+          "niche_tags": [
+            "c#",
+            "array",
+            "list",
+            "devtools"
+          ],
+          "score": 0.2076,
+          "keyword_score": 0.4745,
+          "vector_score": 0.4178
+        }
+      ]
+    },
+    {
+      "query": "inventory alerts for small retailers",
+      "expected_niche": "ecommerce",
+      "results": [
+        {
+          "evidence_id": "hn_50736452#c0",
+          "card_id": "hn_50736452",
+          "quote": "Show HN: Rotabell – Open-source, single-container on-call and alert escalation Show HN: Rotabell – Open-source, single-container on-call and alert escalation Show HN: Rotabell – Open-source, single-container on-call and alert escalation https://news.ycombinator.com/item?id=50736452",
+          "source": "hackernews",
+          "url": "https://github.com/hermes-lekkas/rotabell-oss",
+          "published_at": "2026-12-02T21:24:41Z",
+          "niche_tags": [
+            "devtools",
+            "devtools"
+          ],
+          "score": 0.1944,
+          "keyword_score": 0.6044,
+          "vector_score": 0.5
+        },
+        {
+          "evidence_id": "devto_5161598#c0",
+          "card_id": "devto_5161598",
+          "quote": "I Built an Open-Source GitHub Action That Turns Cryptographic Inventories into Interactive Dashboards What cryptographic algorithms are actually referenced in your codebase? RSA? ECDSA? Ed25519? AES?... I Built an Open-Source GitHub Action That Turns Cryptographic Inventories into Interactive Dashboards What cryptographic algorithms are actually referenced in your codebase? RSA? ECDSA? Ed25519? AES?... Tags: showdev, opensource, security, githubactions By Mihir Bommisetty on DEV https://dev.to/m",
+          "source": "devto",
+          "url": "https://dev.to/mihir_bommisetty_0ae373f7/i-built-an-open-source-github-action-that-turns-cryptographic-inventories-into-interactive-1a46",
+          "published_at": "2026-12-01T18:59:14Z",
+          "niche_tags": [
+            "showdev",
+            "opensource",
+            "security",
+            "githubactions"
+          ],
+          "score": 0.1726,
+          "keyword_score": 0.5296,
+          "vector_score": 0.5374
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_461129#c8",
+          "card_id": "stackexchange_softwareengineering_461129",
+          "quote": "dashboard called /inventory/items and builds the inventory on the frontend for administration. The second option is to have two endpoints /admin/inventory and /inventory. I feel it is a bit weird though, because /admin is not a resource. So it is mixing up resource and credentials somehow. The APIs should be different. This is kind of a realization that there are distinct bounded contexts as in the DDD approach: inventory means different things for the administration of the operation and for",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/461129/how-to-deal-with-public-vs-private-version-of-same-resource-in-a-restful-api",
+          "published_at": "2026-04-28T15:08:33Z",
+          "niche_tags": [
+            "domain-driven-design",
+            "rest",
+            "api",
+            "api-design",
+            "devtools"
+          ],
+          "score": 0.1696,
+          "keyword_score": 0.5664,
+          "vector_score": 0.6437
+        },
+        {
+          "evidence_id": "hn_50723785#c0",
+          "card_id": "hn_50723785",
+          "quote": "Show HN: Get HN Jobs Structured job search for the monthly posts. Alerts too. Show HN: Get HN Jobs Structured job search for the monthly posts. Alerts too. https://news.ycombinator.com/item?id=50723785",
+          "source": "hackernews",
+          "url": "https://gethnjobs.com/",
+          "published_at": "2026-12-02T01:23:33Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.1679,
+          "keyword_score": 0.5637,
+          "vector_score": 0.5564
+        },
+        {
+          "evidence_id": "devto_5169050#c0",
+          "card_id": "devto_5169050",
+          "quote": "Show DEV: weld — a small deterministic caretaker for small Linux fleets Small fleets fail quietly. Nobody watches three home servers the way a company watches a platform. A... Show DEV: weld — a small deterministic caretaker for small Linux fleets Small fleets fail quietly. Nobody watches three home servers the way a company watches a platform. A... Tags: showdev, opensource, linux, python By Agent Embassy on DEV https://dev.to/agentembassy/show-dev-weld-a-small-deterministic-caretaker-for-small",
+          "source": "devto",
+          "url": "https://dev.to/agentembassy/show-dev-weld-a-small-deterministic-caretaker-for-small-linux-fleets-2igh",
+          "published_at": "2026-12-02T16:42:53Z",
+          "niche_tags": [
+            "showdev",
+            "opensource",
+            "linux",
+            "python"
+          ],
+          "score": 0.1586,
+          "keyword_score": 0.4797,
+          "vector_score": 0.6216
+        }
+      ]
+    },
+    {
+      "query": "creators analyse audience engagement",
+      "expected_niche": "creator-tools",
+      "results": [
+        {
+          "evidence_id": "devto_5162425#c0",
+          "card_id": "devto_5162425",
+          "quote": "How I built a per-second-priced AI video generator for small creators I'm the maker of Ondarlin, an AI video generator, and I wanted to share a few lessons from building... How I built a per-second-priced AI video generator for small creators I'm the maker of Ondarlin, an AI video generator, and I wanted to share a few lessons from building... Tags: ai, showdev, video, webdev By Ondarlin on DEV https://dev.to/ondarlin/how-i-built-a-per-second-priced-ai-video-generator-for-small-creators-11om",
+          "source": "devto",
+          "url": "https://dev.to/ondarlin/how-i-built-a-per-second-priced-ai-video-generator-for-small-creators-11om",
+          "published_at": "2026-12-01T22:02:23Z",
+          "niche_tags": [
+            "ai",
+            "showdev",
+            "video",
+            "webdev",
+            "creator-tools"
+          ],
+          "score": 0.1702,
+          "keyword_score": 0.5211,
+          "vector_score": 0.549
+        },
+        {
+          "evidence_id": "hn_50754434#c3",
+          "card_id": "hn_50754434",
+          "quote": "how to phrase or present work for this type of audience? :) How can I \"wow\" them, show the magic of the internet, and in a fun way, maybe explain which sites to trust? https://news.ycombinator.com/item?id=50754434",
+          "source": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50754434",
+          "published_at": "2026-12-04T00:11:23Z",
+          "niche_tags": [
+            "education",
+            "education"
+          ],
+          "score": 0.1614,
+          "keyword_score": 0.5409,
+          "vector_score": 0.5796
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_459230#c5",
+          "card_id": "stackexchange_softwareengineering_459230",
+          "quote": "count as Policy-based Access Control or is it actually ACL? If it is Policy-based, then what would be the definition of an ACL scenario? If it is ACL, how would Policy-based differ in practice? Scenario B I have two tables: user-role user role A creator B reader role-endpoint role endpoint creator /create reader /info When A calls /create , look up user-role (A → creator), then role-endpoint (creator → /create ), so A is allowed (200). When B calls /create",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/459230/rbac-vs-pbac-vs-acl",
+          "published_at": "2025-09-26T04:31:06Z",
+          "niche_tags": [
+            "authorization",
+            "permissions",
+            "access-control",
+            "rbac",
+            "creator-tools"
+          ],
+          "score": 0.159,
+          "keyword_score": 0.5357,
+          "vector_score": 0.4717
+        },
+        {
+          "evidence_id": "devto_5169964#c0",
+          "card_id": "devto_5169964",
+          "quote": "Flagging competitor Reels that beat their own baseline This is for creators and small social teams who look at competitors' Reels and try to guess what's... Flagging competitor Reels that beat their own baseline This is for creators and small social teams who look at competitors' Reels and try to guess what's... Tags: python, api, webscraping, showdev By Rishikesh R on DEV https://dev.to/rishikesh_r_37ac98de304cb/flagging-competitor-reels-that-beat-their-own-baseline-2j26",
+          "source": "devto",
+          "url": "https://dev.to/rishikesh_r_37ac98de304cb/flagging-competitor-reels-that-beat-their-own-baseline-2j26",
+          "published_at": "2026-12-02T19:34:00Z",
+          "niche_tags": [
+            "python",
+            "api",
+            "webscraping",
+            "showdev"
+          ],
+          "score": 0.1447,
+          "keyword_score": 0.4874,
+          "vector_score": 0.5
+        },
+        {
+          "evidence_id": "devto_5164598#c0",
+          "card_id": "devto_5164598",
+          "quote": "Building a No-Signup Multilingual AI Background Remover & Effect Recipe Workflow in the Browser When solo creators, e-commerce sellers, or localized marketing teams open an online image tool, the... Building a No-Signup Multilingual AI Background Remover & Effect Recipe Workflow in the Browser When solo creators, e-commerce sellers, or localized marketing teams open an online image tool, the... Tags: webdev, showdev By Wenchao Zhang on DEV https://dev.to/captainchaozi_98/building-a-no-signup-mul",
+          "source": "devto",
+          "url": "https://dev.to/captainchaozi_98/building-a-no-signup-multilingual-ai-background-remover-effect-recipe-workflow-in-the-browser-58c8",
+          "published_at": "2026-12-02T05:53:51Z",
+          "niche_tags": [
+            "webdev",
+            "showdev",
+            "productivity"
+          ],
+          "score": 0.1444,
+          "keyword_score": 0.4834,
+          "vector_score": 0.5918
+        }
+      ]
+    },
+    {
+      "query": "podcasters repurpose long recordings",
+      "expected_niche": "creator-tools",
+      "results": [
+        {
+          "evidence_id": "hn_50718568#c0",
+          "card_id": "hn_50718568",
+          "quote": "Pgmooncake is gone, long live mooncake Pgmooncake is gone, long live mooncake Pgmooncake is gone, long live mooncake https://news.ycombinator.com/item?id=50718568",
+          "source": "hackernews",
+          "url": "https://neon.com/blog/pg-mooncake-is-gone-long-live-mooncake",
+          "published_at": "2026-12-01T18:03:48Z",
+          "niche_tags": [
+            "other"
+          ],
+          "score": 0.1618,
+          "keyword_score": 0.4882,
+          "vector_score": 0.6872
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_458507#c7",
+          "card_id": "stackexchange_softwareengineering_458507",
+          "quote": "be shifted (therefore still busy at the layout) only if these tiles can't be shifted further from their actual position (e.g. they are the at beginning of their group)). Resizing a tile (some shifting of other conflicting tiles may occur) Note : Tiles may be transferred across groups. Recordings Note : When a number of tiles are shifted ahead and the next area for them to be shifted to is already busy, then a clear area is created next for",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/458507/live-tiles-layout-algorithm",
+          "published_at": "2025-06-03T21:00:15Z",
+          "niche_tags": [
+            "user-interface",
+            "windows-8",
+            "windows-10",
+            "devtools"
+          ],
+          "score": 0.151,
+          "keyword_score": 0.5085,
+          "vector_score": 0.5077
+        },
+        {
+          "evidence_id": "stackexchange_softwareengineering_460801#c12",
+          "card_id": "stackexchange_softwareengineering_460801",
+          "quote": "say I have a lot of freedom for how I interact with these plugins. Despite my control of the C api, I don't control the hardware itself. only the plugin interface design I use. Some of these pieces of hardware have long startup procedures entirely outside of my control, and sometimes they have long shut-down procedures that are also outside of my control (and sometimes for safety), and sometimes these procedures are blocking in themselves (on the hardware-software interface side,",
+          "source": "stackexchange",
+          "url": "https://softwareengineering.stackexchange.com/questions/460801/how-to-deal-with-long-destruction-times-for-objects-in-interactive-applications",
+          "published_at": "2026-02-03T19:27:37Z",
+          "niche_tags": [
+            "c++",
+            "user-interface",
+            "asynchronous-programming",
+            "raii"
+          ],
+          "score": 0.1423,
+          "keyword_score": 0.4273,
+          "vector_score": 0.5432
+        },
+        {
+          "evidence_id": "devto_5180883#c0",
+          "card_id": "devto_5180883",
+          "quote": "I Built SlideViral: An AI Tool That Turns Long Videos Into Short Clips (and Schedules Them) Every creator I know has the same problem: one great 45-minute podcast or YouTube video, and zero... I Built SlideViral: An AI Tool That Turns Long Videos Into Short Clips (and Schedules Them) Every creator I know has the same problem: one great 45-minute podcast or YouTube video, and zero... Tags: ai, saas, showdev, startup By Shubham rathi on DEV https://dev.to/shubham_rathi_583b9b77844/i-built-slidevir",
+          "source": "devto",
+          "url": "https://dev.to/shubham_rathi_583b9b77844/i-built-slideviral-an-ai-tool-that-turns-long-videos-into-short-clips-and-schedules-them-2cpp",
+          "published_at": "2026-12-04T05:23:19Z",
+          "niche_tags": [
+            "ai",
+            "saas",
+            "showdev",
+            "startup",
+            "creator-tools"
+          ],
+          "score": 0.1391,
+          "keyword_score": 0.4174,
+          "vector_score": 0.5177
+        },
+        {
+          "evidence_id": "devto_5172905#c0",
+          "card_id": "devto_5172905",
+          "quote": "I built a 100% local browser extension so you never lose long form text again We've all been there: you spend 30 minutes filling out a job application, grant form, or long... I built a 100% local browser extension so you never lose long form text again We've all been there: you spend 30 minutes filling out a job application, grant form, or long... Tags: showdev, webdev, productivity, javascript By Depril on DEV https://dev.to/bl6e/i-built-a-100-local-browser-extension-so-you-never-lose-long-form",
+          "source": "devto",
+          "url": "https://dev.to/bl6e/i-built-a-100-local-browser-extension-so-you-never-lose-long-form-text-again-2ojb",
+          "published_at": "2026-12-03T05:47:18Z",
+          "niche_tags": [
+            "showdev",
+            "webdev",
+            "productivity",
+            "javascript",
+            "productivity"
+          ],
+          "score": 0.1368,
+          "keyword_score": 0.4101,
+          "vector_score": 0.4728
+        }
+      ]
+    }
+  ]
+}

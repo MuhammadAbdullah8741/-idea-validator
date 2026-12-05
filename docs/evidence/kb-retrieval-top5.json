@@ -1,0 +1,52 @@
+{
+  "query": "campus student study group scheduling",
+  "retrieval_version": "bm25-card-v2",
+  "total_candidates": 58,
+  "results": [
+    {
+      "card_id": "devto_5172246",
+      "evidence_id": "devto_5172246#c0",
+      "card_name": "Three Ways AI Can Make Studying More Interactive with Gauth",
+      "quote": "Three Ways AI Can Make Studying More Interactive with Gauth Students often move between several tools when they study: one for solving a question, another for... Three Ways AI Can Make Studying More Interactive with Gauth Students often move between several tools when they study: one for solving a question, another for... Tags: ai, learning, showdev, saas By konor xu on DEV https://dev.to/konor_xu_82bdd353ee34694a/three-ways-ai-can-make-studying-more-interactive-with-gauth-n5j",
+      "source": "devto",
+      "url": "https://dev.to/konor_xu_82bdd353ee34694a/three-ways-ai-can-make-studying-more-interactive-with-gauth-n5j",
+      "score": 0.2651
+    },
+    {
+      "card_id": "stackexchange_softwareengineering_457345",
+      "evidence_id": "stackexchange_softwareengineering_457345#c3",
+      "card_name": "How to code properly when you're used to relying on ChatGPT for solutions?",
+      "quote": "syntax or logic of the language. I feel like I\u2019ve \"forgotten how to code,\" even though I might not have truly started in the first place. I realize the right approach is to sit down, study the API documentation, analyze examples, and write code manually. developers How to code properly when you're used to relying on ChatGPT for solutions? I\u2019m a programming student, and I have a problem that\u2019s holding me back. In my first year, we coded in Pascal,",
+      "source": "stackexchange",
+      "url": "https://softwareengineering.stackexchange.com/questions/457345/how-to-code-properly-when-youre-used-to-relying-on-chatgpt-for-solutions",
+      "score": 0.2143
+    },
+    {
+      "card_id": "stackexchange_softwareengineering_457231",
+      "evidence_id": "stackexchange_softwareengineering_457231#c0",
+      "card_name": "System Evaluation using ISO 25010",
+      "quote": "System Evaluation using ISO 25010 We are currently undertaking our thesis writing as a 4th year computer science student and part of our study is developing a system. Now, during our deployment phase, we are actually task to measure the quality of the software using based from the ISO 25010 software quality standards. What we are trying to ask is, \"Is it really necessary to adapt all of the characteristics in measuring the quality of our system or we can",
+      "source": "stackexchange",
+      "url": "https://softwareengineering.stackexchange.com/questions/457231/system-evaluation-using-iso-25010",
+      "score": 0.2129
+    },
+    {
+      "card_id": "devto_5188761",
+      "evidence_id": "devto_5188761#c0",
+      "card_name": "I'm a high school student and built a Python course. Here's how it works",
+      "quote": "I'm a high school student and built a Python course. Here's how it works I'm an IB student in Dubai. A few months ago I started teaching a small weekly Python class to... I'm a high school student and built a Python course. Here's how it works I'm an IB student in Dubai. A few months ago I started teaching a small weekly Python class to... Tags: python, webdev, beginners, showdev By Paul Nercessian on DEV https://dev.to/bouwles/im-19-and-built-a-python-course-that-runs-entirely-in-the-browser-he",
+      "source": "devto",
+      "url": "https://dev.to/bouwles/im-19-and-built-a-python-course-that-runs-entirely-in-the-browser-heres-how-it-works-2fij",
+      "score": 0.1716
+    },
+    {
+      "card_id": "hn_50714721",
+      "evidence_id": "hn_50714721#c0",
+      "card_name": "Neurix \u2013 Train Your Mind. It studies how you play",
+      "quote": "Neurix \u2013 Train Your Mind. It studies how you play Neurix \u2013 Train Your Mind. It studies how you play Neurix \u2013 Train Your Mind. It studies how you play https://news.ycombinator.com/item?id=50714721",
+      "source": "hackernews",
+      "url": "https://play.google.com/store/apps/details?id=com.cognify.braintraining&hl=en_US",
+      "score": 0.1678
+    }
+  ]
+}
