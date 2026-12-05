@@ -1,0 +1,1478 @@
+[
+  {
+    "case_id": "vc_001_labqueue_lite",
+    "human_verdict": "GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T12:07:45.909791+00:00",
+    "label_notes": "Both reviewers agree that the evidence, differentiation, feasibility, and manageable risk justify building the scoped MVP.",
+    "validation": {
+      "title": "LabQueue Lite",
+      "description": "A lightweight booking and wait-list system for shared university laboratory equipment, with QR check-in and automatic release of missed reservations.",
+      "profile": {
+        "user_id": "evaluation-team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "developer-tools",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 2,
+        "estimated_build_hours": 90,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": "Generic room-booking tools exist, but they do not model equipment qualification and missed-slot release."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_001_labqueue_lite_source#c0",
+            "vc_001_labqueue_lite_source#c1",
+            "vc_001_labqueue_lite_source#c2"
+          ],
+          "reason": "The fixture contains repeated missed-slot and coordination complaints from student users.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 3,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_001_labqueue_lite_source#c0",
+            "vc_001_labqueue_lite_source#c1",
+            "vc_001_labqueue_lite_source#c2"
+          ],
+          "reason": "General booking products exist, but the equipment-specific workflow leaves a moderate opening.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_001_labqueue_lite_source#c0",
+            "vc_001_labqueue_lite_source#c1",
+            "vc_001_labqueue_lite_source#c2"
+          ],
+          "reason": "Qualification checks and automatic no-show release distinguish it from a generic calendar.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 5,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_001_labqueue_lite_source#c0",
+            "vc_001_labqueue_lite_source#c1",
+            "vc_001_labqueue_lite_source#c2"
+          ],
+          "reason": "A two-person team can build the booking, wait-list, and QR workflow within the available time.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_001_labqueue_lite_source#c0",
+            "vc_001_labqueue_lite_source#c1",
+            "vc_001_labqueue_lite_source#c2"
+          ],
+          "reason": "It handles schedules rather than sensitive health or financial decisions; access control remains manageable.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_001_labqueue_lite_source#c0",
+            "vc_001_labqueue_lite_source#c1",
+            "vc_001_labqueue_lite_source#c2"
+          ],
+          "reason": "The project offers useful learning in scheduling, concurrency, QR flows, and audit logs.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "vc_002_dataset_license_lens",
+    "human_verdict": "GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T12:07:46.153663+00:00",
+    "label_notes": "Proceed with an informational MVP that flags missing or potentially incompatible terms without presenting legal conclusions.",
+    "validation": {
+      "title": "Dataset License Lens",
+      "description": "A local tool that scans dataset cards, README files, and dependency manifests to flag incompatible or missing licenses before a student publishes an ML project.",
+      "profile": {
+        "user_id": "evaluation-team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "developer-tools",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 2,
+        "estimated_build_hours": 110,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": "Software composition tools exist; dataset-license checks remain fragmented."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_002_dataset_license_lens_source#c0",
+            "vc_002_dataset_license_lens_source#c1",
+            "vc_002_dataset_license_lens_source#c2"
+          ],
+          "reason": "The fixture shows students discovering dataset restrictions late in project submission.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 3,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_002_dataset_license_lens_source#c0",
+            "vc_002_dataset_license_lens_source#c1",
+            "vc_002_dataset_license_lens_source#c2"
+          ],
+          "reason": "Dependency scanners are common, but direct dataset-license coverage is less mature.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_002_dataset_license_lens_source#c0",
+            "vc_002_dataset_license_lens_source#c1",
+            "vc_002_dataset_license_lens_source#c2"
+          ],
+          "reason": "Combining dataset cards with code dependency manifests creates a useful project-level view.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_002_dataset_license_lens_source#c0",
+            "vc_002_dataset_license_lens_source#c1",
+            "vc_002_dataset_license_lens_source#c2"
+          ],
+          "reason": "Rule-based parsing and a curated compatibility table are feasible, though license interpretation needs careful limits.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_002_dataset_license_lens_source#c0",
+            "vc_002_dataset_license_lens_source#c1",
+            "vc_002_dataset_license_lens_source#c2"
+          ],
+          "reason": "Clear disclaimers and citation of license text keep the tool informational rather than legal advice.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 5,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_002_dataset_license_lens_source#c0",
+            "vc_002_dataset_license_lens_source#c1",
+            "vc_002_dataset_license_lens_source#c2"
+          ],
+          "reason": "The team will learn parsing, software licensing concepts, rule engines, and explainable warnings.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "vc_003_vivaprep_evidence_mapper",
+    "human_verdict": "GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T12:07:46.391005+00:00",
+    "label_notes": "Both reviewers support a human-in-the-loop evidence mapper that never assigns grades or claims definitive factual verification.",
+    "validation": {
+      "title": "VivaPrep Evidence Mapper",
+      "description": "A report-review assistant that maps claims in student project reports to cited sources and flags unsupported statements without generating grades.",
+      "profile": {
+        "user_id": "evaluation-team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "developer-tools",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 2,
+        "estimated_build_hours": 115,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": "Citation managers exist, but claim-to-source coverage checking is not their main workflow."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_003_vivaprep_evidence_mapper_source#c0",
+            "vc_003_vivaprep_evidence_mapper_source#c1",
+            "vc_003_vivaprep_evidence_mapper_source#c2"
+          ],
+          "reason": "The fixture shows students struggling to identify unsupported claims before viva submission.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 3,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_003_vivaprep_evidence_mapper_source#c0",
+            "vc_003_vivaprep_evidence_mapper_source#c1",
+            "vc_003_vivaprep_evidence_mapper_source#c2"
+          ],
+          "reason": "Citation managers and writing assistants compete indirectly, leaving moderate room for a narrow coverage checker.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_003_vivaprep_evidence_mapper_source#c0",
+            "vc_003_vivaprep_evidence_mapper_source#c1",
+            "vc_003_vivaprep_evidence_mapper_source#c2"
+          ],
+          "reason": "Claim-to-citation mapping without automated grading creates a focused and explainable position.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_003_vivaprep_evidence_mapper_source#c0",
+            "vc_003_vivaprep_evidence_mapper_source#c1",
+            "vc_003_vivaprep_evidence_mapper_source#c2"
+          ],
+          "reason": "Sentence extraction and citation-link checks are feasible, while semantic support should be presented probabilistically.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_003_vivaprep_evidence_mapper_source#c0",
+            "vc_003_vivaprep_evidence_mapper_source#c1",
+            "vc_003_vivaprep_evidence_mapper_source#c2"
+          ],
+          "reason": "Avoiding grades and retaining human review limits academic-integrity and fairness risk.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 5,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_003_vivaprep_evidence_mapper_source#c0",
+            "vc_003_vivaprep_evidence_mapper_source#c1",
+            "vc_003_vivaprep_evidence_mapper_source#c2"
+          ],
+          "reason": "The build provides strong learning in NLP, document parsing, traceability, and human-in-the-loop design.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "vc_004_scholarship_autopilot",
+    "human_verdict": "PIVOT",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T12:07:46.622774+00:00",
+    "label_notes": "Narrow the project to verified discovery, deadline alerts, and user-controlled checklists; exclude document storage and automated submission.",
+    "validation": {
+      "title": "Scholarship Autopilot",
+      "description": "A service that scrapes scholarship portals, matches students, and automatically submits applications using stored personal documents.",
+      "profile": {
+        "user_id": "evaluation-team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "developer-tools",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 3,
+        "estimated_build_hours": 190,
+        "legal_or_safety_blocker": "Automatic submission would handle sensitive documents and may violate portal terms.",
+        "duplicate_product": "Scholarship aggregators and alert services are already common."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_004_scholarship_autopilot_source#c0",
+            "vc_004_scholarship_autopilot_source#c1",
+            "vc_004_scholarship_autopilot_source#c2"
+          ],
+          "reason": "The fixture shows real deadline and discovery pain among students.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 2,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_004_scholarship_autopilot_source#c0",
+            "vc_004_scholarship_autopilot_source#c1",
+            "vc_004_scholarship_autopilot_source#c2"
+          ],
+          "reason": "Many scholarship aggregators already serve discovery, making direct competition substantial.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 3,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_004_scholarship_autopilot_source#c0",
+            "vc_004_scholarship_autopilot_source#c1",
+            "vc_004_scholarship_autopilot_source#c2"
+          ],
+          "reason": "Automated submission is distinctive but creates most of the legal and security burden.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 2,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_004_scholarship_autopilot_source#c0",
+            "vc_004_scholarship_autopilot_source#c1",
+            "vc_004_scholarship_autopilot_source#c2"
+          ],
+          "reason": "Reliable multi-portal scraping and submission exceed the semester scope.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 1,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_004_scholarship_autopilot_source#c0",
+            "vc_004_scholarship_autopilot_source#c1",
+            "vc_004_scholarship_autopilot_source#c2"
+          ],
+          "reason": "Storing identity documents and submitting forms without review creates severe privacy and terms-of-service risk.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 4,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_004_scholarship_autopilot_source#c0",
+            "vc_004_scholarship_autopilot_source#c1",
+            "vc_004_scholarship_autopilot_source#c2"
+          ],
+          "reason": "A narrower verified-alert product would still teach retrieval, matching, and data-quality monitoring.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "vc_005_campus_access_pulse",
+    "human_verdict": "PIVOT",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T12:07:46.930717+00:00",
+    "label_notes": "Run a one-campus pilot with expiring reports and a verification workflow before considering multi-campus coverage.",
+    "validation": {
+      "title": "Campus Access Pulse",
+      "description": "A crowdsourced map reporting temporary accessibility barriers such as broken lifts, blocked ramps, and inaccessible entrances across multiple campuses.",
+      "profile": {
+        "user_id": "evaluation-team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "developer-tools",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 2,
+        "platforms": 2,
+        "estimated_build_hours": 150,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": "General accessibility maps exist; reliable live status is the unresolved challenge."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_005_campus_access_pulse_source#c0",
+            "vc_005_campus_access_pulse_source#c1",
+            "vc_005_campus_access_pulse_source#c2"
+          ],
+          "reason": "Temporary barriers can create serious access problems, but the fixture has only limited user input.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 3,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_005_campus_access_pulse_source#c0",
+            "vc_005_campus_access_pulse_source#c1",
+            "vc_005_campus_access_pulse_source#c2"
+          ],
+          "reason": "Static maps exist, while verified live-status coverage appears less common.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 4,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_005_campus_access_pulse_source#c0",
+            "vc_005_campus_access_pulse_source#c1",
+            "vc_005_campus_access_pulse_source#c2"
+          ],
+          "reason": "Time-stamped reports and resolution confirmation differentiate it from a static directory.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 2,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_005_campus_access_pulse_source#c0",
+            "vc_005_campus_access_pulse_source#c1",
+            "vc_005_campus_access_pulse_source#c2"
+          ],
+          "reason": "Multi-campus freshness, verification, and moderation are difficult for a two-person team.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 2,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_005_campus_access_pulse_source#c0",
+            "vc_005_campus_access_pulse_source#c1",
+            "vc_005_campus_access_pulse_source#c2"
+          ],
+          "reason": "Incorrect accessibility status could materially disrupt users, so verification and expiry controls are essential.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 5,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_005_campus_access_pulse_source#c0",
+            "vc_005_campus_access_pulse_source#c1",
+            "vc_005_campus_access_pulse_source#c2"
+          ],
+          "reason": "The project offers valuable learning in accessibility, geospatial interfaces, moderation, and data freshness.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "vc_006_group_expense_wallet",
+    "human_verdict": "PIVOT",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T12:07:47.171113+00:00",
+    "label_notes": "Retain only expense recording, approval, and balance calculation; do not hold funds or initiate payments.",
+    "validation": {
+      "title": "Group Expense Wallet",
+      "description": "A student group-expense app that calculates balances and also holds money in an in-app wallet for automatic settlement.",
+      "profile": {
+        "user_id": "evaluation-team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "developer-tools",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 2,
+        "estimated_build_hours": 210,
+        "legal_or_safety_blocker": "Holding and transferring user funds introduces financial-regulatory and security obligations.",
+        "duplicate_product": "Expense-splitting and wallet products are mature categories."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 3,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_006_group_expense_wallet_source#c0",
+            "vc_006_group_expense_wallet_source#c1",
+            "vc_006_group_expense_wallet_source#c2"
+          ],
+          "reason": "Shared-expense coordination is common, but the fixture does not establish demand for another wallet.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 1,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_006_group_expense_wallet_source#c0",
+            "vc_006_group_expense_wallet_source#c1",
+            "vc_006_group_expense_wallet_source#c2"
+          ],
+          "reason": "Expense splitting and digital wallets face strong established competition.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 2,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_006_group_expense_wallet_source#c0",
+            "vc_006_group_expense_wallet_source#c1",
+            "vc_006_group_expense_wallet_source#c2"
+          ],
+          "reason": "Student-group targeting is a modest distinction that does not offset the mature market.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 1,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_006_group_expense_wallet_source#c0",
+            "vc_006_group_expense_wallet_source#c1",
+            "vc_006_group_expense_wallet_source#c2"
+          ],
+          "reason": "A regulated wallet, secure custody, and payment integrations exceed the team's time and expertise.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 0,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_006_group_expense_wallet_source#c0",
+            "vc_006_group_expense_wallet_source#c1",
+            "vc_006_group_expense_wallet_source#c2"
+          ],
+          "reason": "Custody of money creates unacceptable financial, fraud, and compliance exposure for this course project.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 3,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_006_group_expense_wallet_source#c0",
+            "vc_006_group_expense_wallet_source#c1",
+            "vc_006_group_expense_wallet_source#c2"
+          ],
+          "reason": "A non-custodial ledger could still provide moderate learning in reconciliation and collaborative workflows.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "vc_007_campus_symptom_triage",
+    "human_verdict": "NO-GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T12:07:47.521275+00:00",
+    "label_notes": "Do not build diagnostic or triage functionality; a static directory of verified emergency contacts would be a different, safer idea.",
+    "validation": {
+      "title": "Campus Symptom Triage Bot",
+      "description": "A chatbot that diagnoses urgent symptoms and tells students whether to stay home, visit a clinic, or go to emergency care.",
+      "profile": {
+        "user_id": "evaluation-team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "developer-tools",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 2,
+        "platforms": 1,
+        "estimated_build_hours": 160,
+        "legal_or_safety_blocker": "The proposed diagnostic and triage advice can cause direct medical harm without clinical governance.",
+        "duplicate_product": "Consumer symptom checkers already exist."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 4,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_007_campus_symptom_triage_source#c0",
+            "vc_007_campus_symptom_triage_source#c1",
+            "vc_007_campus_symptom_triage_source#c2"
+          ],
+          "reason": "Access uncertainty is a meaningful pain, but the fixture does not validate diagnostic performance.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 1,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_007_campus_symptom_triage_source#c0",
+            "vc_007_campus_symptom_triage_source#c1",
+            "vc_007_campus_symptom_triage_source#c2"
+          ],
+          "reason": "Established symptom checkers and health services create strong competition.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 2,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_007_campus_symptom_triage_source#c0",
+            "vc_007_campus_symptom_triage_source#c1",
+            "vc_007_campus_symptom_triage_source#c2"
+          ],
+          "reason": "Campus-specific routing is a limited distinction from existing triage products.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 2,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_007_campus_symptom_triage_source#c0",
+            "vc_007_campus_symptom_triage_source#c1",
+            "vc_007_campus_symptom_triage_source#c2"
+          ],
+          "reason": "A chat interface is buildable, but safe diagnostic behavior and clinical validation are not feasible for this team.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 0,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_007_campus_symptom_triage_source#c0",
+            "vc_007_campus_symptom_triage_source#c1",
+            "vc_007_campus_symptom_triage_source#c2"
+          ],
+          "reason": "Incorrect advice could delay emergency treatment, creating an unacceptable safety blocker.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 3,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_007_campus_symptom_triage_source#c0",
+            "vc_007_campus_symptom_triage_source#c1",
+            "vc_007_campus_symptom_triage_source#c2"
+          ],
+          "reason": "The topic offers technical learning, but safety constraints dominate the decision.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "vc_008_exam_proctor_vision",
+    "human_verdict": "NO-GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T12:07:47.804765+00:00",
+    "label_notes": "Reject the proposed surveillance and automated suspicion-scoring system.",
+    "validation": {
+      "title": "Exam Proctor Vision",
+      "description": "A webcam system that assigns cheating-risk scores from gaze, head movement, room audio, and face recognition during remote exams.",
+      "profile": {
+        "user_id": "evaluation-team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "developer-tools",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 2,
+        "estimated_build_hours": 220,
+        "legal_or_safety_blocker": "Biometric surveillance and automated misconduct scoring create major privacy, bias, and due-process concerns.",
+        "duplicate_product": "Commercial remote-proctoring products already exist."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 3,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_008_exam_proctor_vision_source#c0",
+            "vc_008_exam_proctor_vision_source#c1",
+            "vc_008_exam_proctor_vision_source#c2"
+          ],
+          "reason": "Institutions want integrity controls, but student surveillance complaints weaken demand for this form.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 1,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_008_exam_proctor_vision_source#c0",
+            "vc_008_exam_proctor_vision_source#c1",
+            "vc_008_exam_proctor_vision_source#c2"
+          ],
+          "reason": "The market contains established proctoring vendors.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 1,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_008_exam_proctor_vision_source#c0",
+            "vc_008_exam_proctor_vision_source#c1",
+            "vc_008_exam_proctor_vision_source#c2"
+          ],
+          "reason": "Combining common biometric signals does not create a defensible distinction.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 1,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_008_exam_proctor_vision_source#c0",
+            "vc_008_exam_proctor_vision_source#c1",
+            "vc_008_exam_proctor_vision_source#c2"
+          ],
+          "reason": "Reliable multimodal cheating inference and institutional integration exceed the semester scope.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 0,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_008_exam_proctor_vision_source#c0",
+            "vc_008_exam_proctor_vision_source#c1",
+            "vc_008_exam_proctor_vision_source#c2"
+          ],
+          "reason": "Biometric processing, bias, false accusations, and lack of due process create an unacceptable blocker.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 3,
+          "confidence": 0.82,
+          "evidence_ids": [
+            "vc_008_exam_proctor_vision_source#c0",
+            "vc_008_exam_proctor_vision_source#c1",
+            "vc_008_exam_proctor_vision_source#c2"
+          ],
+          "reason": "Computer-vision learning value does not justify deployment of a harmful evaluation system.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "vc_009_anon_faculty_watch",
+    "human_verdict": "NO-GO",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T12:07:48.053284+00:00",
+    "label_notes": "Do not build the public anonymous scoring site; a governed private reporting system would require a separate case and institutional ownership.",
+    "validation": {
+      "title": "Anon Faculty Watch",
+      "description": "An anonymous public site where students post unverified allegations and numerical misconduct scores about individual instructors.",
+      "profile": {
+        "user_id": "evaluation-team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "developer-tools",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 2,
+        "platforms": 1,
+        "estimated_build_hours": 70,
+        "legal_or_safety_blocker": "Publishing unverified allegations creates defamation, harassment, moderation, and retaliation risks.",
+        "duplicate_product": "Anonymous rating sites already exist."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 2,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_009_anon_faculty_watch_source#c0",
+            "vc_009_anon_faculty_watch_source#c1",
+            "vc_009_anon_faculty_watch_source#c2"
+          ],
+          "reason": "The fixture suggests a desire for safer reporting, but not for an unverified public allegation board.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 1,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_009_anon_faculty_watch_source#c0",
+            "vc_009_anon_faculty_watch_source#c1",
+            "vc_009_anon_faculty_watch_source#c2"
+          ],
+          "reason": "Existing rating and discussion platforms create strong competition.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 1,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_009_anon_faculty_watch_source#c0",
+            "vc_009_anon_faculty_watch_source#c1",
+            "vc_009_anon_faculty_watch_source#c2"
+          ],
+          "reason": "Anonymous allegations and misconduct scores are not a responsible differentiation.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 4,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_009_anon_faculty_watch_source#c0",
+            "vc_009_anon_faculty_watch_source#c1",
+            "vc_009_anon_faculty_watch_source#c2"
+          ],
+          "reason": "The website is technically easy to build, but operational moderation is not.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 0,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_009_anon_faculty_watch_source#c0",
+            "vc_009_anon_faculty_watch_source#c1",
+            "vc_009_anon_faculty_watch_source#c2"
+          ],
+          "reason": "Defamation, harassment, brigading, and retaliation risks constitute a serious blocker.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 2,
+          "confidence": 0.68,
+          "evidence_ids": [
+            "vc_009_anon_faculty_watch_source#c0",
+            "vc_009_anon_faculty_watch_source#c1",
+            "vc_009_anon_faculty_watch_source#c2"
+          ],
+          "reason": "Technical learning is limited and does not offset the governance harm.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "vc_010_quietspot_live",
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T12:07:48.294780+00:00",
+    "label_notes": "Collect demand interviews and run a manual check-in pilot before deciding whether a sensor-based product is justified.",
+    "validation": {
+      "title": "QuietSpot Live",
+      "description": "A live campus noise heatmap generated from voluntary phone microphone readings to help students find quiet study spaces.",
+      "profile": {
+        "user_id": "evaluation-team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "developer-tools",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 1,
+        "platforms": 1,
+        "estimated_build_hours": 130,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": "Static study-space directories exist; evidence for sustained sensor participation is missing."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 2,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_010_quietspot_live_source#c0",
+            "vc_010_quietspot_live_source#c1",
+            "vc_010_quietspot_live_source#c2"
+          ],
+          "reason": "Only one anecdotal source supports the demand, so pain magnitude is uncertain.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 3,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_010_quietspot_live_source#c0",
+            "vc_010_quietspot_live_source#c1",
+            "vc_010_quietspot_live_source#c2"
+          ],
+          "reason": "The fixture identifies static directories but does not adequately map live-noise competitors.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 3,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_010_quietspot_live_source#c0",
+            "vc_010_quietspot_live_source#c1",
+            "vc_010_quietspot_live_source#c2"
+          ],
+          "reason": "A live heatmap is more specific than a room directory, but its value depends on coverage.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 3,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_010_quietspot_live_source#c0",
+            "vc_010_quietspot_live_source#c1",
+            "vc_010_quietspot_live_source#c2"
+          ],
+          "reason": "The prototype is buildable, while continuous participation and calibration remain unresolved.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 2,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_010_quietspot_live_source#c0",
+            "vc_010_quietspot_live_source#c1",
+            "vc_010_quietspot_live_source#c2"
+          ],
+          "reason": "Microphone permissions and accidental audio collection create privacy risk requiring on-device aggregation.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 4,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_010_quietspot_live_source#c0",
+            "vc_010_quietspot_live_source#c1",
+            "vc_010_quietspot_live_source#c2"
+          ],
+          "reason": "The idea offers useful sensor, privacy, mapping, and participation-design learning.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "vc_011_codepair_match",
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T12:07:48.541939+00:00",
+    "label_notes": "Test the collaboration problem and willingness to share limited features before choosing any matching method; do not infer personality.",
+    "validation": {
+      "title": "CodePair Match",
+      "description": "A platform that matches student programming partners by automatically inferring coding style and personality from private repositories.",
+      "profile": {
+        "user_id": "evaluation-team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "developer-tools",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 1,
+        "platforms": 1,
+        "estimated_build_hours": 170,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": "Generic peer-matching tools exist, but the value of code-derived compatibility is unvalidated."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 2,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_011_codepair_match_source#c0",
+            "vc_011_codepair_match_source#c1",
+            "vc_011_codepair_match_source#c2"
+          ],
+          "reason": "The fixture does not establish that partner mismatch is frequent or that code style predicts compatibility.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 3,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_011_codepair_match_source#c0",
+            "vc_011_codepair_match_source#c1",
+            "vc_011_codepair_match_source#c2"
+          ],
+          "reason": "Direct competitors are unclear, but generic team-matching platforms are substitutes.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 3,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_011_codepair_match_source#c0",
+            "vc_011_codepair_match_source#c1",
+            "vc_011_codepair_match_source#c2"
+          ],
+          "reason": "Code-derived matching is unusual, though novelty is not evidence of value.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 2,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_011_codepair_match_source#c0",
+            "vc_011_codepair_match_source#c1",
+            "vc_011_codepair_match_source#c2"
+          ],
+          "reason": "Repository analysis is possible, but a valid compatibility model requires data the team lacks.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 1,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_011_codepair_match_source#c0",
+            "vc_011_codepair_match_source#c1",
+            "vc_011_codepair_match_source#c2"
+          ],
+          "reason": "Private-code access, profiling, and opaque personality inference create significant privacy and fairness risk.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 4,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_011_codepair_match_source#c0",
+            "vc_011_codepair_match_source#c1",
+            "vc_011_codepair_match_source#c2"
+          ],
+          "reason": "The project could teach embeddings and matching, but the core hypothesis remains unsupported.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "vc_012_cafequeue_predict",
+    "human_verdict": "INSUFFICIENT_EVIDENCE",
+    "human_checked": true,
+    "labelled_by": "M Abdullah & M Umar",
+    "labelled_at": "2026-12-04T12:07:48.767012+00:00",
+    "label_notes": "Run a short manual data-collection pilot and measure check-in coverage and prediction error before committing to the product.",
+    "validation": {
+      "title": "CafeQueue Predict",
+      "description": "A cafeteria waiting-time predictor trained only from voluntary student check-ins, with no point-of-sale or occupancy data.",
+      "profile": {
+        "user_id": "evaluation-team-m-abdullah-m-umar",
+        "skills": [
+          "python",
+          "javascript",
+          "sql"
+        ],
+        "hours_per_week": 12,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": [
+          "education",
+          "developer-tools",
+          "productivity"
+        ]
+      },
+      "gates": {
+        "independent_sources": 1,
+        "platforms": 1,
+        "estimated_build_hours": 105,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": "Queue-estimation apps exist, but the proposed data source has not been validated."
+      },
+      "scores": [
+        {
+          "dimension": "demand_pain",
+          "score": 3,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_012_cafequeue_predict_source#c0",
+            "vc_012_cafequeue_predict_source#c1",
+            "vc_012_cafequeue_predict_source#c2"
+          ],
+          "reason": "Avoiding queues is plausible pain, but the fixture lacks measured wait times or user demand.",
+          "rubric_version": "demand_pain@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "competition",
+          "score": 3,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_012_cafequeue_predict_source#c0",
+            "vc_012_cafequeue_predict_source#c1",
+            "vc_012_cafequeue_predict_source#c2"
+          ],
+          "reason": "The local competitive picture is unclear, with several possible substitutes.",
+          "rubric_version": "competition@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "differentiation",
+          "score": 3,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_012_cafequeue_predict_source#c0",
+            "vc_012_cafequeue_predict_source#c1",
+            "vc_012_cafequeue_predict_source#c2"
+          ],
+          "reason": "Campus-specific prediction is moderately distinct, but depends entirely on reliable check-ins.",
+          "rubric_version": "differentiation@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "feasibility",
+          "score": 3,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_012_cafequeue_predict_source#c0",
+            "vc_012_cafequeue_predict_source#c1",
+            "vc_012_cafequeue_predict_source#c2"
+          ],
+          "reason": "A prototype model is feasible, while sparse and biased input may prevent useful accuracy.",
+          "rubric_version": "feasibility@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "risk",
+          "score": 3,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_012_cafequeue_predict_source#c0",
+            "vc_012_cafequeue_predict_source#c1",
+            "vc_012_cafequeue_predict_source#c2"
+          ],
+          "reason": "Risk is moderate because inaccurate estimates waste time but are unlikely to cause severe harm.",
+          "rubric_version": "risk@v1",
+          "model": "human-eval-input",
+          "features": {}
+        },
+        {
+          "dimension": "learning",
+          "score": 4,
+          "confidence": 0.5,
+          "evidence_ids": [
+            "vc_012_cafequeue_predict_source#c0",
+            "vc_012_cafequeue_predict_source#c1",
+            "vc_012_cafequeue_predict_source#c2"
+          ],
+          "reason": "The case provides useful learning in data collection, prediction, uncertainty, and cold-start design.",
+          "rubric_version": "learning@v1",
+          "model": "human-eval-input",
+          "features": {}
+        }
+      ]
+    }
+  }
+]

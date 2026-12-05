@@ -1,0 +1,22 @@
+[
+  {"query":"students struggle to find study groups","expected_niche":"education"},
+  {"query":"tools for planning university assignments","expected_niche":"education"},
+  {"query":"teachers need faster feedback workflows","expected_niche":"education"},
+  {"query":"developers complain about slow CI pipelines","expected_niche":"devtools"},
+  {"query":"container image vulnerability scanning","expected_niche":"devtools"},
+  {"query":"API debugging and request inspection","expected_niche":"devtools"},
+  {"query":"small businesses need invoice automation","expected_niche":"fintech"},
+  {"query":"freelancers tracking late payments","expected_niche":"fintech"},
+  {"query":"personal expense categorisation problems","expected_niche":"fintech"},
+  {"query":"remote teams lose decisions in chat","expected_niche":"productivity"},
+  {"query":"meeting notes and action item tracking","expected_niche":"productivity"},
+  {"query":"focus tools for distracted knowledge workers","expected_niche":"productivity"},
+  {"query":"patients forget medication schedules","expected_niche":"health"},
+  {"query":"clinics need appointment reminder systems","expected_niche":"health"},
+  {"query":"fitness coaching accountability application","expected_niche":"health"},
+  {"query":"online sellers manage returns manually","expected_niche":"ecommerce"},
+  {"query":"product description generation for stores","expected_niche":"ecommerce"},
+  {"query":"inventory alerts for small retailers","expected_niche":"ecommerce"},
+  {"query":"creators analyse audience engagement","expected_niche":"creator-tools"},
+  {"query":"podcasters repurpose long recordings","expected_niche":"creator-tools"}
+]

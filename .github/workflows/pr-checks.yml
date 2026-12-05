@@ -26,3 +26,14 @@ jobs:
       - run: python -m pip install -r services/api/requirements-dev.txt
       - run: python -m pip install -r services/verdict/requirements.txt
       - run: PYTHONPATH=services/verdict:. python -m pytest services/verdict/tests -q
+
+  evaluation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pytest==9.0.1
+      - run: python -m pytest eval/tests jobs/finetune/tests scripts/tests -q
+      - run: python -m eval.validate_human_review eval

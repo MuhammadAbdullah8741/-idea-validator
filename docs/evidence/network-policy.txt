@@ -1,0 +1,4 @@
+﻿NetworkPolicy test 2026-12-04T16:08:43.4137112+05:00
+destination=https://hacker-news.firebaseio.com/v0/maxitem.json
+ordinary_pod=network-check exit=1 result=urllib.error.URLError: <urlopen error [Errno 101] Network is unreachable>
+tool_layer_pod=tool-layer-664d7d9ffb-dk57g exit=0 result=200

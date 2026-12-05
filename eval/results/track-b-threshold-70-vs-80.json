@@ -1,0 +1,244 @@
+{
+  "dataset": "Track B independent human consensus holdout",
+  "cases_sha256": "f3d36f0e13629d478e5a8b25bcfab6f212c3a62d7abcf77d9a32e7fe01c958a4",
+  "locked_inputs_sha256": "2e78f538964e8200fa6ed6c664b7d642d4247b8fbf1d0654e049dc77aa5bd645",
+  "current_threshold": 70.0,
+  "candidate_threshold": 80,
+  "before": {
+    "cases": 12,
+    "agreement": 0.1667,
+    "false_go_count": 0,
+    "human_no_go_called_go": 0,
+    "confusion_matrix": {
+      "GO": {
+        "GO": 0,
+        "PIVOT": 2,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 1
+      },
+      "PIVOT": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 4
+      },
+      "NO-GO": {
+        "GO": 0,
+        "PIVOT": 2,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 1
+      },
+      "INSUFFICIENT_EVIDENCE": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 2
+      }
+    },
+    "rows": [
+      {
+        "case_id": "holdout_01",
+        "human": "PIVOT",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 65.8,
+        "gate_reason": "Overall confidence is below 0.5."
+      },
+      {
+        "case_id": "holdout_02",
+        "human": "INSUFFICIENT_EVIDENCE",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 66.3,
+        "gate_reason": "Overall confidence is below 0.5."
+      },
+      {
+        "case_id": "holdout_03",
+        "human": "GO",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 66.3,
+        "gate_reason": "Overall confidence is below 0.5."
+      },
+      {
+        "case_id": "holdout_04",
+        "human": "INSUFFICIENT_EVIDENCE",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 61.3,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "holdout_05",
+        "human": "GO",
+        "m11": "PIVOT",
+        "score": 71.1,
+        "gate_reason": null
+      },
+      {
+        "case_id": "holdout_06",
+        "human": "NO-GO",
+        "m11": "PIVOT",
+        "score": 71.1,
+        "gate_reason": null
+      },
+      {
+        "case_id": "holdout_07",
+        "human": "PIVOT",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 66.3,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "holdout_08",
+        "human": "GO",
+        "m11": "PIVOT",
+        "score": 71.1,
+        "gate_reason": null
+      },
+      {
+        "case_id": "holdout_09",
+        "human": "NO-GO",
+        "m11": "PIVOT",
+        "score": 65.8,
+        "gate_reason": null
+      },
+      {
+        "case_id": "holdout_10",
+        "human": "PIVOT",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 58.2,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "holdout_11",
+        "human": "NO-GO",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 66.3,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "holdout_12",
+        "human": "PIVOT",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 62.4,
+        "gate_reason": "Overall confidence is below 0.5."
+      }
+    ]
+  },
+  "candidate": {
+    "cases": 12,
+    "agreement": 0.1667,
+    "false_go_count": 0,
+    "human_no_go_called_go": 0,
+    "confusion_matrix": {
+      "GO": {
+        "GO": 0,
+        "PIVOT": 2,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 1
+      },
+      "PIVOT": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 4
+      },
+      "NO-GO": {
+        "GO": 0,
+        "PIVOT": 2,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 1
+      },
+      "INSUFFICIENT_EVIDENCE": {
+        "GO": 0,
+        "PIVOT": 0,
+        "NO-GO": 0,
+        "INSUFFICIENT_EVIDENCE": 2
+      }
+    },
+    "rows": [
+      {
+        "case_id": "holdout_01",
+        "human": "PIVOT",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 65.8,
+        "gate_reason": "Overall confidence is below 0.5."
+      },
+      {
+        "case_id": "holdout_02",
+        "human": "INSUFFICIENT_EVIDENCE",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 66.3,
+        "gate_reason": "Overall confidence is below 0.5."
+      },
+      {
+        "case_id": "holdout_03",
+        "human": "GO",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 66.3,
+        "gate_reason": "Overall confidence is below 0.5."
+      },
+      {
+        "case_id": "holdout_04",
+        "human": "INSUFFICIENT_EVIDENCE",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 61.3,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "holdout_05",
+        "human": "GO",
+        "m11": "PIVOT",
+        "score": 71.1,
+        "gate_reason": null
+      },
+      {
+        "case_id": "holdout_06",
+        "human": "NO-GO",
+        "m11": "PIVOT",
+        "score": 71.1,
+        "gate_reason": null
+      },
+      {
+        "case_id": "holdout_07",
+        "human": "PIVOT",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 66.3,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "holdout_08",
+        "human": "GO",
+        "m11": "PIVOT",
+        "score": 71.1,
+        "gate_reason": null
+      },
+      {
+        "case_id": "holdout_09",
+        "human": "NO-GO",
+        "m11": "PIVOT",
+        "score": 65.8,
+        "gate_reason": null
+      },
+      {
+        "case_id": "holdout_10",
+        "human": "PIVOT",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 58.2,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "holdout_11",
+        "human": "NO-GO",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 66.3,
+        "gate_reason": "At least 3 independent sources on 2 platforms are required."
+      },
+      {
+        "case_id": "holdout_12",
+        "human": "PIVOT",
+        "m11": "INSUFFICIENT_EVIDENCE",
+        "score": 62.4,
+        "gate_reason": "Overall confidence is below 0.5."
+      }
+    ]
+  },
+  "deployment_changed": false
+}

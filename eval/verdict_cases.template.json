@@ -1,0 +1,39 @@
+[
+  {
+    "case_id": "replace-with-case-id",
+    "human_verdict": null,
+    "human_checked": false,
+    "labelled_by": null,
+    "labelled_at": null,
+    "label_notes": null,
+    "validation": {
+      "title": "Replace with an independently labelled idea",
+      "description": "Do not reuse an idea from the scorer training dataset.",
+      "profile": {
+        "user_id": "evaluation-user",
+        "skills": ["python"],
+        "hours_per_week": 10,
+        "weeks_available": 12,
+        "team_size": 2,
+        "compute": "laptop",
+        "goal": "course_project",
+        "interests": ["education"]
+      },
+      "gates": {
+        "independent_sources": 3,
+        "platforms": 2,
+        "estimated_build_hours": 120,
+        "legal_or_safety_blocker": null,
+        "duplicate_product": null
+      },
+      "scores": [
+        {"dimension": "demand_pain", "score": 3, "confidence": 0.8, "evidence_ids": ["case_source#c0"], "reason": "Replace with reviewed evidence.", "rubric_version": "demand_pain@v1", "model": "human-eval-input", "features": {}},
+        {"dimension": "competition", "score": 3, "confidence": 0.8, "evidence_ids": ["case_source#c0"], "reason": "Replace with reviewed evidence.", "rubric_version": "competition@v1", "model": "human-eval-input", "features": {}},
+        {"dimension": "differentiation", "score": 3, "confidence": 0.8, "evidence_ids": ["case_source#c0"], "reason": "Replace with reviewed evidence.", "rubric_version": "differentiation@v1", "model": "human-eval-input", "features": {}},
+        {"dimension": "feasibility", "score": 3, "confidence": 0.8, "evidence_ids": ["case_source#c0"], "reason": "Replace with reviewed evidence.", "rubric_version": "feasibility@v1", "model": "human-eval-input", "features": {}},
+        {"dimension": "risk", "score": 3, "confidence": 0.8, "evidence_ids": ["case_source#c0"], "reason": "Replace with reviewed evidence.", "rubric_version": "risk@v1", "model": "human-eval-input", "features": {}},
+        {"dimension": "learning", "score": 3, "confidence": 0.8, "evidence_ids": ["case_source#c0"], "reason": "Replace with reviewed evidence.", "rubric_version": "learning@v1", "model": "human-eval-input", "features": {}}
+      ]
+    }
+  }
+]

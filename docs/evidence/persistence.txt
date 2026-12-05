@@ -1,0 +1,3 @@
+﻿2026-12-04T16:05:53.9573240+05:00 created profile user_id=user_O8IguCufZNY skills=python,docker
+2026-12-04T16:06:16.6893191+05:00 profile persisted after API rollout
+2026-12-04T16:06:18.7529579+05:00 profile persisted after PostgreSQL restart; pvc=Bound

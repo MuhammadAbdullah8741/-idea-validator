@@ -1,0 +1,1629 @@
+{
+  "reviewers": [
+    "M Abdullah",
+    "M Umar"
+  ],
+  "review_standard": "Yes = directly answers the query intent; No = unrelated or keyword-only; Unsure = genuinely ambiguous from the supplied title/snippet.",
+  "queries": [
+    {
+      "review_order": 1,
+      "query": "students struggle to find study groups",
+      "original_expected_niche": "education",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Study-group discovery is directly an education problem."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "The intended users and setting are students and study groups."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "education",
+          "reason": "Education is the direct domain."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Live tiles layout algorithm",
+            "card_id": "stackexchange_softwareengineering_458507",
+            "evidence_id": "stackexchange_softwareengineering_458507#c2",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Windows Start Menu tile groups do not address student study-group discovery."
+          },
+          {
+            "rank": 2,
+            "title": "Async-ifying WPF Window.Show()?",
+            "card_id": "stackexchange_softwareengineering_460499",
+            "evidence_id": "stackexchange_softwareengineering_460499#c10",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Async WPF window setup is unrelated to forming study groups."
+          },
+          {
+            "rank": 3,
+            "title": "Show HN: Fast and Fable – Drifting racing game in half a megabyte",
+            "card_id": "hn_50713782",
+            "evidence_id": "hn_50713782#c2",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A small racing-game demo is unrelated to student groups."
+          },
+          {
+            "rank": 4,
+            "title": "What function would give me seed based random outputs with 2 numerical input values",
+            "card_id": "stackexchange_softwareengineering_460982",
+            "evidence_id": "stackexchange_softwareengineering_460982#c6",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Coordinate-based random generation is unrelated to study groups."
+          },
+          {
+            "rank": 5,
+            "title": "Show HN: Fast and Fable – Drifting racing game in half a megabyte",
+            "card_id": "hn_50713782",
+            "evidence_id": "hn_50713782#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The racing-game result does not answer the education query."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 2,
+      "query": "tools for planning university assignments",
+      "original_expected_niche": "education",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "University assignment planning belongs to education."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "The workflow is specific to university study."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "education",
+          "reason": "Education is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "How I built tool focus for my desktop AI companion: 5 tools stay, the rest vanish, and the model holds the exit key",
+            "card_id": "devto_5182961",
+            "evidence_id": "devto_5182961#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Desktop AI tool focus is not university assignment planning."
+          },
+          {
+            "rank": 2,
+            "title": "Show HN: Whittle 9B – 2.1GB Ternary Vision-Language Model – Browser Demo",
+            "card_id": "hn_50714483",
+            "evidence_id": "hn_50714483#c8",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A compact vision-language model does not provide assignment planning."
+          },
+          {
+            "rank": 3,
+            "title": "Is it still a code smell if a class knows all subtypes but not using instanceof and downcasting?",
+            "card_id": "stackexchange_softwareengineering_456993",
+            "evidence_id": "stackexchange_softwareengineering_456993#c7",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Object-oriented subtype design is unrelated to assignment planning."
+          },
+          {
+            "rank": 4,
+            "title": "Can a language be sound if it doesn't promise safety?",
+            "card_id": "stackexchange_softwareengineering_459033",
+            "evidence_id": "stackexchange_softwareengineering_459033#c2",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Programming-language soundness lecture material is not a planning tool."
+          },
+          {
+            "rank": 5,
+            "title": "Can a language be sound if it doesn't promise safety?",
+            "card_id": "stackexchange_softwareengineering_459033",
+            "evidence_id": "stackexchange_softwareengineering_459033#c5",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The duplicate type-safety result is unrelated to planning assignments."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 3,
+      "query": "teachers need faster feedback workflows",
+      "original_expected_niche": "education",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Teacher feedback is an educational workflow."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "Teachers and student feedback make the domain unambiguous."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "education",
+          "reason": "Education is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Show HN: 3–5x faster inference for computer vision models, fastforks",
+            "card_id": "hn_50748159",
+            "evidence_id": "hn_50748159#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Faster computer-vision inference is not a teacher feedback workflow."
+          },
+          {
+            "rank": 2,
+            "title": "Why is short polling considered an antipattern for event-sourced systems?",
+            "card_id": "stackexchange_softwareengineering_459364",
+            "evidence_id": "stackexchange_softwareengineering_459364#c17",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Short polling in event-sourced systems is unrelated to teacher feedback."
+          },
+          {
+            "rank": 3,
+            "title": "I have a system that's part of an event-driven architecture. Need some advice on refactoring",
+            "card_id": "stackexchange_softwareengineering_458517",
+            "evidence_id": "stackexchange_softwareengineering_458517#c3",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Event-driven refactoring does not address educational feedback."
+          },
+          {
+            "rank": 4,
+            "title": "I have a system that's part of an event-driven architecture. Need some advice on refactoring",
+            "card_id": "stackexchange_softwareengineering_458517",
+            "evidence_id": "stackexchange_softwareengineering_458517#c6",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The duplicate refactoring result is unrelated to teacher feedback."
+          },
+          {
+            "rank": 5,
+            "title": "Why is short polling considered an antipattern for event-sourced systems?",
+            "card_id": "stackexchange_softwareengineering_459364",
+            "evidence_id": "stackexchange_softwareengineering_459364#c18",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Transactional workflow convergence does not address teacher feedback."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 4,
+      "query": "developers complain about slow CI pipelines",
+      "original_expected_niche": "devtools",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "CI performance is a developer-tooling problem."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "Developers and CI/CD pipelines directly map to devtools."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "devtools",
+          "reason": "Devtools is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Should release/deployment builds run tests again?",
+            "card_id": "stackexchange_softwareengineering_457017",
+            "evidence_id": "stackexchange_softwareengineering_457017#c2",
+            "m_abdullah": "Yes",
+            "m_umar": "Yes",
+            "agreed": "Yes",
+            "discussion": "The result explicitly discusses developers complaining that repeated CI tests slow deployment."
+          },
+          {
+            "rank": 2,
+            "title": "Should release/deployment builds run tests again?",
+            "card_id": "stackexchange_softwareengineering_457017",
+            "evidence_id": "stackexchange_softwareengineering_457017#c1",
+            "m_abdullah": "Yes",
+            "m_umar": "Yes",
+            "agreed": "Yes",
+            "discussion": "The result directly describes CI/CD tests slowing the process."
+          },
+          {
+            "rank": 3,
+            "title": "How do organizations manage AI-generated code created by non-developers?",
+            "card_id": "stackexchange_softwareengineering_461547",
+            "evidence_id": "stackexchange_softwareengineering_461547#c3",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "It mentions CI/CD practices but concerns governance of AI-generated code, not pipeline speed."
+          },
+          {
+            "rank": 4,
+            "title": "What is the current definition of a Mono-Repo",
+            "card_id": "stackexchange_softwareengineering_458564",
+            "evidence_id": "stackexchange_softwareengineering_458564#c4",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A monorepo definition does not answer complaints about slow CI."
+          },
+          {
+            "rank": 5,
+            "title": "does task affinity still matter when worker processes frequently change execution pipelines?",
+            "card_id": "stackexchange_softwareengineering_460953",
+            "evidence_id": "stackexchange_softwareengineering_460953#c3",
+            "m_abdullah": "No",
+            "m_umar": "Unsure",
+            "agreed": "No",
+            "discussion": "Execution-worker scheduling is adjacent to pipeline performance, but it is not about CI/CD and therefore fails exact intent."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 3
+          },
+          {
+            "label": "Yes",
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 5,
+      "query": "container image vulnerability scanning",
+      "original_expected_niche": "devtools",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Container scanning is normally embedded in build and deployment tooling."
+        },
+        "m_umar": {
+          "label": "No",
+          "reason": "Cybersecurity would be more precise if it were an available primary niche."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "devtools",
+          "reason": "Keep devtools in the supplied taxonomy; security can be a secondary tag."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+            "card_id": "hn_50740889",
+            "evidence_id": "hn_50740889#c0",
+            "m_abdullah": "Unsure",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A Docker registry is adjacent infrastructure, but no vulnerability scanning is described."
+          },
+          {
+            "rank": 2,
+            "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+            "card_id": "hn_50740889",
+            "evidence_id": "hn_50740889#c1",
+            "m_abdullah": "Unsure",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Registry authentication is not container-image vulnerability scanning."
+          },
+          {
+            "rank": 3,
+            "title": "Naming convenience wrappers",
+            "card_id": "stackexchange_softwareengineering_458713",
+            "evidence_id": "stackexchange_softwareengineering_458713#c6",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The word container refers to a UI object, not a container image."
+          },
+          {
+            "rank": 4,
+            "title": "Show HN: Imgt – Self-hosted image optimization on Cloudflare",
+            "card_id": "hn_50718644",
+            "evidence_id": "hn_50718644#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Image optimization concerns media images, not software container images."
+          },
+          {
+            "rank": 5,
+            "title": "Friends Fill Advent: Free Friends Advent Calendar Online",
+            "card_id": "hn_50718456",
+            "evidence_id": "hn_50718456#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "An online advent calendar is wholly unrelated."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 6,
+      "query": "API debugging and request inspection",
+      "original_expected_niche": "devtools",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "API inspection is a core developer workflow."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "Debugging requests and APIs directly maps to devtools."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "devtools",
+          "reason": "Devtools is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "When should session be created? Just after user identity confirmed? Or before returning result to frontend?",
+            "card_id": "stackexchange_softwareengineering_461257",
+            "evidence_id": "stackexchange_softwareengineering_461257#c2",
+            "m_abdullah": "Unsure",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The result discusses API session design, not debugging or inspecting requests."
+          },
+          {
+            "rank": 2,
+            "title": "When should session be created? Just after user identity confirmed? Or before returning result to frontend?",
+            "card_id": "stackexchange_softwareengineering_461257",
+            "evidence_id": "stackexchange_softwareengineering_461257#c4",
+            "m_abdullah": "Unsure",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The duplicate API session question lacks request-inspection or debugging workflow evidence."
+          },
+          {
+            "rank": 3,
+            "title": "Microservices blindly trusting anything due to network segmentation?",
+            "card_id": "stackexchange_softwareengineering_458460",
+            "evidence_id": "stackexchange_softwareengineering_458460#c6",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "API gateway authorization architecture is not request inspection."
+          },
+          {
+            "rank": 4,
+            "title": "How should I structure a workflow that combines an LLM with multiple APIs?",
+            "card_id": "stackexchange_softwareengineering_461402",
+            "evidence_id": "stackexchange_softwareengineering_461402#c6",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "An LLM workflow calling APIs does not address API debugging."
+          },
+          {
+            "rank": 5,
+            "title": "Handling authorization and authentication with an API gateway",
+            "card_id": "stackexchange_softwareengineering_458873",
+            "evidence_id": "stackexchange_softwareengineering_458873#c6",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Authentication architecture is related to APIs generally but not debugging or request inspection."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 7,
+      "query": "small businesses need invoice automation",
+      "original_expected_niche": "fintech",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Invoices and receivables are financial workflows."
+        },
+        "m_umar": {
+          "label": "Unsure",
+          "reason": "Accounting could also fit, but it is not supplied as a niche."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "fintech",
+          "reason": "Fintech is the closest available primary niche."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Invoice Pro, Debt Book Pro and Smart POS: three small-business web apps that run as static files",
+            "card_id": "devto_5163179",
+            "evidence_id": "devto_5163179#c0",
+            "m_abdullah": "Yes",
+            "m_umar": "Yes",
+            "agreed": "Yes",
+            "discussion": "Invoice Pro directly supports small shops sending invoices and tracking money owed."
+          },
+          {
+            "rank": 2,
+            "title": "Your Small Business Does Not Need a $39/Month Website Builder. It Needs One Page That Sells.",
+            "card_id": "devto_5180344",
+            "evidence_id": "devto_5180344#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A one-page website builder is ecommerce marketing, not invoice automation."
+          },
+          {
+            "rank": 3,
+            "title": "When should I extract a shared module instead of duplicating a small piece of logic?",
+            "card_id": "stackexchange_softwareengineering_462674",
+            "evidence_id": "stackexchange_softwareengineering_462674#c3",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Shared-code extraction is unrelated to invoicing."
+          },
+          {
+            "rank": 4,
+            "title": "Is it valid for two small aggregates to have the same root in DDD?",
+            "card_id": "stackexchange_softwareengineering_456874",
+            "evidence_id": "stackexchange_softwareengineering_456874#c11",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "DDD aggregate design is unrelated to small-business invoice automation."
+          },
+          {
+            "rank": 5,
+            "title": "Designing offline-first sync for a multi-user desktop app that must keep working through network outages",
+            "card_id": "stackexchange_softwareengineering_460701",
+            "evidence_id": "stackexchange_softwareengineering_460701#c6",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Offline synchronization architecture does not answer the invoice query."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 4
+          },
+          {
+            "label": "Yes",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 8,
+      "query": "freelancers tracking late payments",
+      "original_expected_niche": "fintech",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Late-payment tracking concerns receivables and money collection."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "The financial relationship makes fintech appropriate."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "fintech",
+          "reason": "Fintech is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "What type of authentication/identification is needed?",
+            "card_id": "stackexchange_softwareengineering_458538",
+            "evidence_id": "stackexchange_softwareengineering_458538#c5",
+            "m_abdullah": "No",
+            "m_umar": "Unsure",
+            "agreed": "No",
+            "discussion": "Payment token authentication does not address freelancers identifying or chasing late invoices."
+          },
+          {
+            "rank": 2,
+            "title": "You Are Not Late (2014)",
+            "card_id": "hn_50759043",
+            "evidence_id": "hn_50759043#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The phrase 'You Are Not Late' is a lexical false match."
+          },
+          {
+            "rank": 3,
+            "title": "What type of authentication/identification is needed?",
+            "card_id": "stackexchange_softwareengineering_458538",
+            "evidence_id": "stackexchange_softwareengineering_458538#c3",
+            "m_abdullah": "No",
+            "m_umar": "Unsure",
+            "agreed": "No",
+            "discussion": "Payment authentication is adjacent to fintech but not late-payment tracking."
+          },
+          {
+            "rank": 4,
+            "title": "Dividing an HR Application into Bounded Contexts: Understanding How to Split a Domain into Multiple Models",
+            "card_id": "stackexchange_softwareengineering_458588",
+            "evidence_id": "stackexchange_softwareengineering_458588#c7",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Employee attendance and leave tracking are unrelated."
+          },
+          {
+            "rank": 5,
+            "title": "I Built FinCalcHub Marketing: 15 Free, Privacy-First Financial & Marketing Calculators That Run in Your Browser",
+            "card_id": "devto_5165497",
+            "evidence_id": "devto_5165497#c0",
+            "m_abdullah": "Unsure",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Financial calculators target freelancers, but no late-payment tracking is shown."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 9,
+      "query": "personal expense categorisation problems",
+      "original_expected_niche": "fintech",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Personal expense categorisation is personal finance."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "The problem directly concerns financial records."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "fintech",
+          "reason": "Fintech is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "More Blatant FAA Fraud",
+            "card_id": "hn_50718066",
+            "evidence_id": "hn_50718066#c2",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Connection outages and security monitors are unrelated to expense categorisation."
+          },
+          {
+            "rank": 2,
+            "title": "Source-control backed trial and error setting up CI/CD",
+            "card_id": "stackexchange_softwareengineering_460889",
+            "evidence_id": "stackexchange_softwareengineering_460889#c8",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "CI/CD sandbox problems are unrelated to personal expenses."
+          },
+          {
+            "rank": 3,
+            "title": "A Breadth-First Search for Industry Problems Worth Solving (Retail Edition)",
+            "card_id": "hn_50730078",
+            "evidence_id": "hn_50730078#c5",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A list of market problems does not address expense categorisation."
+          },
+          {
+            "rank": 4,
+            "title": "Did social media kill personal spaces on the internet?",
+            "card_id": "hn_50721503",
+            "evidence_id": "hn_50721503#c3",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Personal spaces on the internet are unrelated to personal finance."
+          },
+          {
+            "rank": 5,
+            "title": "Show HN: Rowel – An on-device secrets manager with no account and no server",
+            "card_id": "hn_50735725",
+            "evidence_id": "hn_50735725#c4",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A cross-platform security tool is unrelated to categorising expenses."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 10,
+      "query": "remote teams lose decisions in chat",
+      "original_expected_niche": "productivity",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Recovering team decisions is a productivity and knowledge-management workflow."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "The query concerns remote-work coordination rather than chat infrastructure."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "productivity",
+          "reason": "Productivity is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Try RIM: your team, your coding agents and your chat in one place",
+            "card_id": "devto_5166551",
+            "evidence_id": "devto_5166551#c0",
+            "m_abdullah": "Yes",
+            "m_umar": "Unsure",
+            "agreed": "Unsure",
+            "discussion": "The product combines team chat and agents and mentions agreements, but the snippet does not clearly show recovery of lost decisions."
+          },
+          {
+            "rank": 2,
+            "title": "How should small but highly requested features be prioritized in technically driven B2B products?",
+            "card_id": "stackexchange_softwareengineering_458854",
+            "evidence_id": "stackexchange_softwareengineering_458854#c2",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Long-standing product feature requests are not decisions lost in chat."
+          },
+          {
+            "rank": 3,
+            "title": "TelaCap: bilingual live captions for Google Meet, Zoom web and Teams web — what it does and what it can't",
+            "card_id": "devto_5166184",
+            "evidence_id": "devto_5166184#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Live caption translation does not recover team decisions."
+          },
+          {
+            "rank": 4,
+            "title": "How Messengers like Telegram handles big chats",
+            "card_id": "stackexchange_softwareengineering_460862",
+            "evidence_id": "stackexchange_softwareengineering_460862#c7",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Large-chat storage architecture is unrelated to decision capture."
+          },
+          {
+            "rank": 5,
+            "title": "Strip the > From a Pasted Quote, Then Put It Back: Everyday Vim Moves in a Notepad-Style Editor",
+            "card_id": "devto_5167290",
+            "evidence_id": "devto_5167290#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A text-editor quote operation does not address remote-team decisions."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 4
+          },
+          {
+            "label": "Unsure",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 11,
+      "query": "meeting notes and action item tracking",
+      "original_expected_niche": "productivity",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Meeting notes and action items are productivity workflows."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "The task is work organization and follow-through."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "productivity",
+          "reason": "Productivity is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Show HN: GS-Calc v25 – Edit 4GB+ CSV and multi-million-row XLSX files",
+            "card_id": "hn_50699418",
+            "evidence_id": "hn_50699418#c4",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Spreadsheet and Linux release notes are unrelated to meeting action items."
+          },
+          {
+            "rank": 2,
+            "title": "Show HN: Footnote – A project tracker that updates itself from notes and Git",
+            "card_id": "hn_50724683",
+            "evidence_id": "hn_50724683#c0",
+            "m_abdullah": "Yes",
+            "m_umar": "Yes",
+            "agreed": "Yes",
+            "discussion": "A project tracker that updates from notes directly supports turning notes into tracked work."
+          },
+          {
+            "rank": 3,
+            "title": "Show HN: Rowel – An on-device secrets manager with no account and no server",
+            "card_id": "hn_50735725",
+            "evidence_id": "hn_50735725#c3",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "An encrypted password lockbox is unrelated to meeting notes."
+          },
+          {
+            "rank": 4,
+            "title": "Holding state in a service class in MVVM",
+            "card_id": "stackexchange_softwareengineering_456802",
+            "evidence_id": "stackexchange_softwareengineering_456802#c6",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "MVVM audio-service architecture is unrelated to meetings."
+          },
+          {
+            "rank": 5,
+            "title": "Show HN: Theo Notes – open-source alternative to Apple Notes and Obsidian",
+            "card_id": "hn_50720041",
+            "evidence_id": "hn_50720041#c0",
+            "m_abdullah": "Unsure",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A general notes app may store meeting notes but the result provides no action-item tracking."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 4
+          },
+          {
+            "label": "Yes",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 12,
+      "query": "focus tools for distracted knowledge workers",
+      "original_expected_niche": "productivity",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Attention and focus tools belong to productivity."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "The target is knowledge-worker concentration."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "productivity",
+          "reason": "Productivity is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Show HN: Whittle 9B – 2.1GB Ternary Vision-Language Model – Browser Demo",
+            "card_id": "hn_50714483",
+            "evidence_id": "hn_50714483#c8",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The Whittle model discussion uses 'focus' in a model-use sense, not attention management."
+          },
+          {
+            "rank": 2,
+            "title": "How I built tool focus for my desktop AI companion: 5 tools stay, the rest vanish, and the model holds the exit key",
+            "card_id": "devto_5182961",
+            "evidence_id": "devto_5182961#c0",
+            "m_abdullah": "Yes",
+            "m_umar": "Yes",
+            "agreed": "Yes",
+            "discussion": "Reducing visible tools to five is directly relevant to limiting distraction and maintaining focus."
+          },
+          {
+            "rank": 3,
+            "title": "How I built tool focus for my desktop AI companion: 5 tools stay, the rest vanish, and the model holds the exit key",
+            "card_id": "devto_5182961",
+            "evidence_id": "devto_5182961#c1",
+            "m_abdullah": "Yes",
+            "m_umar": "Yes",
+            "agreed": "Yes",
+            "discussion": "The detailed tool-focus result directly describes hiding distracting tools."
+          },
+          {
+            "rank": 4,
+            "title": "In an enterprise software team, is it recommended for developers to maintain a business knowledge wiki to understand domain concepts and processes?",
+            "card_id": "stackexchange_softwareengineering_459257",
+            "evidence_id": "stackexchange_softwareengineering_459257#c2",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A team knowledge base is knowledge management, not a distraction-reduction tool."
+          },
+          {
+            "rank": 5,
+            "title": "Show HN: Whittle 9B – 2.1GB Ternary Vision-Language Model – Browser Demo",
+            "card_id": "hn_50714483",
+            "evidence_id": "hn_50714483#c9",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Narrow LLM use cases do not address distracted knowledge workers."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 3
+          },
+          {
+            "label": "Yes",
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 13,
+      "query": "patients forget medication schedules",
+      "original_expected_niche": "health",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Medication adherence is a patient-health problem."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "The query directly involves patients and medication."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "health",
+          "reason": "Health is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Recommended data structures/algorithms for checking peoples' availability schedules",
+            "card_id": "stackexchange_softwareengineering_460518",
+            "evidence_id": "stackexchange_softwareengineering_460518#c4",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "General event availability scheduling is not medication adherence."
+          },
+          {
+            "rank": 2,
+            "title": "How We Built 26 Privacy-First, Zero-Login GLP-1 Web Calculators in Next.js & TypeScript",
+            "card_id": "devto_5182626",
+            "evidence_id": "devto_5182626#c0",
+            "m_abdullah": "Unsure",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Medication calculators are health-related but do not remind patients to take scheduled doses."
+          },
+          {
+            "rank": 3,
+            "title": "does task affinity still matter when worker processes frequently change execution pipelines?",
+            "card_id": "stackexchange_softwareengineering_460953",
+            "evidence_id": "stackexchange_softwareengineering_460953#c6",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Worker-process scheduling is unrelated to patients."
+          },
+          {
+            "rank": 4,
+            "title": "Recommended data structures/algorithms for checking peoples' availability schedules",
+            "card_id": "stackexchange_softwareengineering_460518",
+            "evidence_id": "stackexchange_softwareengineering_460518#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The repeated availability-schedule result is unrelated to medication."
+          },
+          {
+            "rank": 5,
+            "title": "Recommended data structures/algorithms for checking peoples' availability schedules",
+            "card_id": "stackexchange_softwareengineering_460518",
+            "evidence_id": "stackexchange_softwareengineering_460518#c3",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Scheduling people for events is not medication scheduling."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 14,
+      "query": "clinics need appointment reminder systems",
+      "original_expected_niche": "health",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Clinic appointment reminders are healthcare operations."
+        },
+        "m_umar": {
+          "label": "Unsure",
+          "reason": "Scheduling is a productivity mechanism, but the domain is clinical care."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "health",
+          "reason": "Health is the correct primary domain."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "does task affinity still matter when worker processes frequently change execution pipelines?",
+            "card_id": "stackexchange_softwareengineering_460953",
+            "evidence_id": "stackexchange_softwareengineering_460953#c7",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Worker execution pipelines are unrelated to clinic appointments."
+          },
+          {
+            "rank": 2,
+            "title": "Choosing an approach to collaborative inter-process resource allocation",
+            "card_id": "stackexchange_softwareengineering_460993",
+            "evidence_id": "stackexchange_softwareengineering_460993#c7",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Operating-system resource allocation is unrelated to appointment reminders."
+          },
+          {
+            "rank": 3,
+            "title": "Should the frontend maintain its own semantic domain model or bind directly to backend DTOs in large-scale legacy migrations?",
+            "card_id": "stackexchange_softwareengineering_460843",
+            "evidence_id": "stackexchange_softwareengineering_460843#c15",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Frontend migration concerns do not address clinic reminders."
+          },
+          {
+            "rank": 4,
+            "title": "How to select between different high level programming languages for the backend of a web application?",
+            "card_id": "stackexchange_softwareengineering_461544",
+            "evidence_id": "stackexchange_softwareengineering_461544#c7",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Choosing a backend language is unrelated to appointment reminders."
+          },
+          {
+            "rank": 5,
+            "title": "What's the difference between embedded systems and other software systems?",
+            "card_id": "stackexchange_softwareengineering_456948",
+            "evidence_id": "stackexchange_softwareengineering_456948#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Embedded-system terminology is unrelated to clinics."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 15,
+      "query": "fitness coaching accountability application",
+      "original_expected_niche": "health",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Fitness coaching is a health and wellness workflow."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "Accountability does not change the health domain."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "health",
+          "reason": "Health is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "ASP.NET MVC and Web API Together vs. ASP.NET MVC with JSON-Returning Action Methods",
+            "card_id": "stackexchange_softwareengineering_456783",
+            "evidence_id": "stackexchange_softwareengineering_456783#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "ASP.NET controller selection does not address fitness accountability."
+          },
+          {
+            "rank": 2,
+            "title": "ASP.NET MVC and Web API Together vs. ASP.NET MVC with JSON-Returning Action Methods",
+            "card_id": "stackexchange_softwareengineering_456783",
+            "evidence_id": "stackexchange_softwareengineering_456783#c2",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The duplicate MVC/API result is unrelated to coaching."
+          },
+          {
+            "rank": 3,
+            "title": "Where to store application events used to monitor application usage patterns and behavior?",
+            "card_id": "stackexchange_softwareengineering_456880",
+            "evidence_id": "stackexchange_softwareengineering_456880#c3",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Application observability events are not fitness accountability."
+          },
+          {
+            "rank": 4,
+            "title": "Where to store application events used to monitor application usage patterns and behavior?",
+            "card_id": "stackexchange_softwareengineering_456880",
+            "evidence_id": "stackexchange_softwareengineering_456880#c4",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Usage monitoring storage does not provide fitness coaching."
+          },
+          {
+            "rank": 5,
+            "title": "Where to store application events used to monitor application usage patterns and behavior?",
+            "card_id": "stackexchange_softwareengineering_456880",
+            "evidence_id": "stackexchange_softwareengineering_456880#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The duplicate observability result is unrelated to fitness."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 16,
+      "query": "online sellers manage returns manually",
+      "original_expected_niche": "ecommerce",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Seller returns are an ecommerce operation."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "The users are online sellers managing post-purchase workflows."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "ecommerce",
+          "reason": "Ecommerce is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Why use Docker for Data Science Projects?",
+            "card_id": "stackexchange_softwareengineering_461403",
+            "evidence_id": "stackexchange_softwareengineering_461403#c1",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Python dependency management and Docker are unrelated to seller returns."
+          },
+          {
+            "rank": 2,
+            "title": "Clean Architecture - Interactor, controller and presenter",
+            "card_id": "stackexchange_softwareengineering_460866",
+            "evidence_id": "stackexchange_softwareengineering_460866#c5",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Clean-architecture presenter design is unrelated to returns management."
+          },
+          {
+            "rank": 3,
+            "title": "Building a No-Signup Multilingual AI Background Remover & Effect Recipe Workflow in the Browser",
+            "card_id": "devto_5164598",
+            "evidence_id": "devto_5164598#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "An image background-removal workflow does not manage product returns."
+          },
+          {
+            "rank": 4,
+            "title": "Fixing QuickBooks Online \"Line Account Invalid\" Errors on TikTok Shop & Whatnot Payout CSVs",
+            "card_id": "devto_5171568",
+            "evidence_id": "devto_5171568#c0",
+            "m_abdullah": "No",
+            "m_umar": "Unsure",
+            "agreed": "No",
+            "discussion": "Seller bookkeeping is ecommerce-adjacent, but payout CSV errors are not manual returns processing."
+          },
+          {
+            "rank": 5,
+            "title": "System Design for low latency reliable online chess game",
+            "card_id": "stackexchange_softwareengineering_459136",
+            "evidence_id": "stackexchange_softwareengineering_459136#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Online chess system design is unrelated to ecommerce returns."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 17,
+      "query": "product description generation for stores",
+      "original_expected_niche": "ecommerce",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Store product descriptions are an ecommerce merchandising task."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "The query is specific to online-store content."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "ecommerce",
+          "reason": "Ecommerce is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Building an Open-Source Safety Checker for Public AI Generation",
+            "card_id": "devto_5174047",
+            "evidence_id": "devto_5174047#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "An AI safety checker does not generate store product descriptions."
+          },
+          {
+            "rank": 2,
+            "title": "How should I regression-test a combinatorial configuration space when an exhaustive sweep has grown to ~90 hours?",
+            "card_id": "stackexchange_softwareengineering_461453",
+            "evidence_id": "stackexchange_softwareengineering_461453#c1",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Testing product configuration combinations is not description generation."
+          },
+          {
+            "rank": 3,
+            "title": "How should I regression-test a combinatorial configuration space when an exhaustive sweep has grown to ~90 hours?",
+            "card_id": "stackexchange_softwareengineering_461453",
+            "evidence_id": "stackexchange_softwareengineering_461453#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The regression-testing result does not create product copy."
+          },
+          {
+            "rank": 4,
+            "title": "How should I regression-test a combinatorial configuration space when an exhaustive sweep has grown to ~90 hours?",
+            "card_id": "stackexchange_softwareengineering_461453",
+            "evidence_id": "stackexchange_softwareengineering_461453#c4",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Product construction options are a lexical match, not store-description generation."
+          },
+          {
+            "rank": 5,
+            "title": "Show HN: Marble3 – a 3D game engine for the web",
+            "card_id": "hn_50752947",
+            "evidence_id": "hn_50752947#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A web game engine is unrelated to ecommerce descriptions."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 18,
+      "query": "inventory alerts for small retailers",
+      "original_expected_niche": "ecommerce",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Retail inventory alerts support ecommerce and retail operations."
+        },
+        "m_umar": {
+          "label": "Unsure",
+          "reason": "Retail-operations would be more precise, but it is not in the supplied niche set."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "ecommerce",
+          "reason": "Keep ecommerce as the closest supplied primary niche."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Inti: A small capability-based microkernel OS for 32-bit x86, written from scratch in Rust.",
+            "card_id": "devto_5163248",
+            "evidence_id": "devto_5163248#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A microkernel operating system is unrelated to retail inventory."
+          },
+          {
+            "rank": 2,
+            "title": "How to deal with public vs private version of same resource in a RESTFul API?",
+            "card_id": "stackexchange_softwareengineering_461129",
+            "evidence_id": "stackexchange_softwareengineering_461129#c8",
+            "m_abdullah": "Unsure",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The result discusses an inventory API, but not low-stock alerts or small retailers."
+          },
+          {
+            "rank": 3,
+            "title": "Show DEV: weld — a small deterministic caretaker for small Linux fleets",
+            "card_id": "devto_5169050",
+            "evidence_id": "devto_5169050#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Linux fleet care is unrelated to retail stock."
+          },
+          {
+            "rank": 4,
+            "title": "How to deal with public vs private version of same resource in a RESTFul API?",
+            "card_id": "stackexchange_softwareengineering_461129",
+            "evidence_id": "stackexchange_softwareengineering_461129#c9",
+            "m_abdullah": "Unsure",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Inventory API domain design is adjacent but does not address alerts or retailer workflows."
+          },
+          {
+            "rank": 5,
+            "title": "Small Mac App for encrypted journals with optional AI reflections",
+            "card_id": "hn_50719200",
+            "evidence_id": "hn_50719200#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "An encrypted journal app is unrelated to inventory."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 19,
+      "query": "creators analyse audience engagement",
+      "original_expected_niche": "creator-tools",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Audience analytics is a creator-tool workflow."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "The user is a creator analysing content performance."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "creator-tools",
+          "reason": "Creator-tools is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Building a No-Signup Multilingual AI Background Remover & Effect Recipe Workflow in the Browser",
+            "card_id": "devto_5164598",
+            "evidence_id": "devto_5164598#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A creator image workflow does not analyse audience engagement."
+          },
+          {
+            "rank": 2,
+            "title": "Ask HN: How to present my work (Internet and Software) to 3rd graders?",
+            "card_id": "hn_50754434",
+            "evidence_id": "hn_50754434#c2",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Presenting engineering work to children is unrelated to creator analytics."
+          },
+          {
+            "rank": 3,
+            "title": "Ask HN: How to present my work (Internet and Software) to 3rd graders?",
+            "card_id": "hn_50754434",
+            "evidence_id": "hn_50754434#c1",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The online-safety presentation question does not analyse audiences."
+          },
+          {
+            "rank": 4,
+            "title": "Ask HN: How to present my work (Internet and Software) to 3rd graders?",
+            "card_id": "hn_50754434",
+            "evidence_id": "hn_50754434#c3",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "The duplicate classroom-presentation snippet is unrelated to engagement analytics."
+          },
+          {
+            "rank": 5,
+            "title": "How I built a per-second-priced AI video generator for small creators",
+            "card_id": "devto_5162425",
+            "evidence_id": "devto_5162425#c0",
+            "m_abdullah": "Unsure",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "An AI video generator serves creators, but it does not show audience-engagement analysis."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "review_order": 20,
+      "query": "podcasters repurpose long recordings",
+      "original_expected_niche": "creator-tools",
+      "niche_review": {
+        "m_abdullah": {
+          "label": "Yes",
+          "reason": "Repurposing podcast recordings is a creator production workflow."
+        },
+        "m_umar": {
+          "label": "Yes",
+          "reason": "The task is directly for podcasters and content reuse."
+        },
+        "agreed": {
+          "label": "Yes",
+          "expected_niche": "creator-tools",
+          "reason": "Creator-tools is correct."
+        }
+      },
+      "top_five_review": {
+        "results": [
+          {
+            "rank": 1,
+            "title": "Pgmooncake is gone, long live mooncake",
+            "card_id": "hn_50718568",
+            "evidence_id": "hn_50718568#c0",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "A database product announcement is unrelated to podcast repurposing."
+          },
+          {
+            "rank": 2,
+            "title": "What design to extend a framework",
+            "card_id": "stackexchange_softwareengineering_460949",
+            "evidence_id": "stackexchange_softwareengineering_460949#c6",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Duplicating framework source code is unrelated to recordings."
+          },
+          {
+            "rank": 3,
+            "title": "Should the frontend maintain its own semantic domain model or bind directly to backend DTOs in large-scale legacy migrations?",
+            "card_id": "stackexchange_softwareengineering_460843",
+            "evidence_id": "stackexchange_softwareengineering_460843#c17",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Frontend semantic models are unrelated to podcasts."
+          },
+          {
+            "rank": 4,
+            "title": "How could I map a complex DTO to a Domain Aggregate in a Repository?",
+            "card_id": "stackexchange_softwareengineering_459112",
+            "evidence_id": "stackexchange_softwareengineering_459112#c11",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "DTO-to-domain mapping is unrelated to content repurposing."
+          },
+          {
+            "rank": 5,
+            "title": "Designing offline-first sync for a multi-user desktop app that must keep working through network outages",
+            "card_id": "stackexchange_softwareengineering_460701",
+            "evidence_id": "stackexchange_softwareengineering_460701#c11",
+            "m_abdullah": "No",
+            "m_umar": "No",
+            "agreed": "No",
+            "discussion": "Offline database synchronization is unrelated to long recordings."
+          }
+        ],
+        "agreed_counts": [
+          {
+            "label": "No",
+            "count": 5
+          }
+        ]
+      }
+    }
+  ]
+}

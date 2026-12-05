@@ -1,0 +1,255 @@
+{
+  "capture": "eval/results/retrieval-top5-bm25-v2.json",
+  "new_review": "eval/retrieval-bm25-v2-labels.json",
+  "queries": 20,
+  "results": 100,
+  "reused_prior_labels": 25,
+  "newly_reviewed": 75,
+  "reviewer_counts_on_new": {
+    "m_abdullah": {
+      "No": 64,
+      "Unsure": 4,
+      "Yes": 7
+    },
+    "m_umar": {
+      "No": 69,
+      "Yes": 6
+    }
+  },
+  "consensus_counts_on_new": {
+    "No": 68,
+    "Yes": 6,
+    "Unsure": 1
+  },
+  "combined_consensus_counts": {
+    "No": 89,
+    "Yes": 9,
+    "Unsure": 2
+  },
+  "niche_hit_rate_at_5": 0.85,
+  "human_hit_rate_at_5": 0.35,
+  "human_precision_at_5": 0.09,
+  "human_mrr": 0.2083,
+  "per_query": [
+    {
+      "query": "students struggle to find study groups",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": null
+    },
+    {
+      "query": "tools for planning university assignments",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": null
+    },
+    {
+      "query": "teachers need faster feedback workflows",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": null
+    },
+    {
+      "query": "developers complain about slow CI pipelines",
+      "labels_by_rank": [
+        "Yes",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": 1
+    },
+    {
+      "query": "container image vulnerability scanning",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": null
+    },
+    {
+      "query": "API debugging and request inspection",
+      "labels_by_rank": [
+        "Yes",
+        "No",
+        "Unsure",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": 1
+    },
+    {
+      "query": "small businesses need invoice automation",
+      "labels_by_rank": [
+        "Yes",
+        "Yes",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": 1
+    },
+    {
+      "query": "freelancers tracking late payments",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": null
+    },
+    {
+      "query": "personal expense categorisation problems",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": null
+    },
+    {
+      "query": "remote teams lose decisions in chat",
+      "labels_by_rank": [
+        "Unsure",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": null
+    },
+    {
+      "query": "meeting notes and action item tracking",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": null
+    },
+    {
+      "query": "focus tools for distracted knowledge workers",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "Yes",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": 3
+    },
+    {
+      "query": "patients forget medication schedules",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "Yes",
+        "Yes",
+        "No"
+      ],
+      "first_yes_rank": 3
+    },
+    {
+      "query": "clinics need appointment reminder systems",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": null
+    },
+    {
+      "query": "fitness coaching accountability application",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": null
+    },
+    {
+      "query": "online sellers manage returns manually",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": null
+    },
+    {
+      "query": "product description generation for stores",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": null
+    },
+    {
+      "query": "inventory alerts for small retailers",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "No",
+        "No"
+      ],
+      "first_yes_rank": null
+    },
+    {
+      "query": "creators analyse audience engagement",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "No"
+      ],
+      "first_yes_rank": 4
+    },
+    {
+      "query": "podcasters repurpose long recordings",
+      "labels_by_rank": [
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "No"
+      ],
+      "first_yes_rank": 4
+    }
+  ]
+}
